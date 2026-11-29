@@ -12,7 +12,7 @@ Granny's grandmother Anastasia was born a Trepov. The name is also spelled Trepo
 ## Anastasia's brothers
 
 * [Fyodor Fyodorovich Trepov](../Wiki/Fyodor-Fyodorovich-Trepov-1854-1938/README-Fyodor-Fyodorovich-Trepov-1854-1938.md), junior (1854–1938)
-* [Dmitri Feodorovich Trepov](<../Wiki/Dmitri Feodorovich Trepov-1850-1906/README-Dmitri-Feodorovich-Trepov-1850-1906.md>) (died 1906) ~ his folder says born 1850, his biography says 1855
+* [Dmitri Feodorovich Trepov](<../Wiki/Dmitri-Feodorovich-Trepov-1855-1906/README-Dmitri-Feodorovich-Trepov-1855-1906.md>) (died 1906) ~ his folder says born 1850, his biography says 1855
 * [Alexander Fyodorovich Trepov](../Wiki/Alexander-Fyodorovich-Trepov-1862-1928/README-Alexander-Fyodorovich-Trepov-1862-1928.md) (1862–1928) ~ Prime Minister of the Russian Empire, November 1916 to January 1917
 * [Vladimir Fyodorovich Trepov](<../Wiki/Vladimir Fyodorovich Trepov-1863-1918/README-Vladimir-Fyodorovich-Trepov-1863-1918.md>) (1863–1918)
 

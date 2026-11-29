@@ -1644,7 +1644,7 @@ Un Finlandais très russophile. Il mourut au printemps 1921.
 
 ### À propos de cette transcription
 
-Cette édition de lecture réunit le texte de la préface et des quarante-deux chapitres. Les en-têtes courants, les numéros de page, les pages blanches, les marques de bibliothèque et les publicités ont été écartés. Les lignes et les mots coupés ont été raccordés ; les paragraphes ont été reconstitués lorsque la mise en page le permettait. Les notes de bas de page sont réunies en fin de texte. Il ne s’agit pas d’une édition corrigée : des erreurs de reconnaissance optique peuvent subsister. Les 366 fichiers sources restent disponibles dans le [dossier de transcription](souvenirs-de-russie/).
+Cette édition de lecture réunit le texte de la préface et des quarante-deux chapitres. Les en-têtes courants, les numéros de page, les pages blanches, les marques de bibliothèque et les publicités ont été écartés. Les lignes et les mots coupés ont été raccordés ; les paragraphes ont été reconstitués lorsque la mise en page le permettait. Les notes de bas de page sont réunies en fin de texte. Il ne s’agit pas d’une édition corrigée : des erreurs de reconnaissance optique peuvent subsister. Les 366 fichiers sources restent disponibles dans le [dossier de transcription](sdr-text-files/).
 
 ### Édition originale
 

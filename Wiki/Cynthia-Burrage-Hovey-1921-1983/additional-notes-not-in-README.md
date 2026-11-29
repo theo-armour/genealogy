@@ -4,7 +4,7 @@ Extracted on 2026-11-21 from `Cynthia-Burrage-Hovey-1921-1983.md` by comparison 
 
 ## Additional Biographical & Family Details
 
-- **Children (from Geni listing):** [Norman](../Norman-Theo-Armour-III-1947-/Norman-Theo-Armour-III-1947-.md), `<Private>` and `<Private>` — the README states she was the mother of Theo Armour and had three children, but does not include this listing, his profile link, the given name `Norman`, or the `1947-` birth year shown in the profile path `Norman-Theo-Armour-III-1947-`.
+- **Children (from Geni listing):** [Norman](../Norman-Theo-Armour-III-1947-/README-Norman-Theo-Armour-III-1947-.md), `<Private>` and `<Private>` — the README states she was the mother of Theo Armour and had three children, but does not include this listing, his profile link, the given name `Norman`, or the `1947-` birth year shown in the profile path `Norman-Theo-Armour-III-1947-`.
 
 ## Alternate Names, Spellings & Locations
 
@@ -13,4 +13,4 @@ Extracted on 2026-11-21 from `Cynthia-Burrage-Hovey-1921-1983.md` by comparison 
 
 ## Additional Links & Images
 
-- **Child profile (omitted from README):** [Norman](../Norman-Theo-Armour-III-1947-/Norman-Theo-Armour-III-1947-.md)
+- **Child profile (omitted from README):** [Norman](../Norman-Theo-Armour-III-1947-/README-Norman-Theo-Armour-III-1947-.md)

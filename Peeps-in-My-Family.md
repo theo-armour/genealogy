@@ -267,7 +267,7 @@ She comes into the family through her eldest daughter, Olga Erikovna von Pistohl
 
 * 📁 [Family wiki: Princess Olga Valerianovna Paley](https://theo-armour.github.io/genealogy/#Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md)
 * 📁 [Family wiki: Olga Erikovna von Pistohlkors](https://theo-armour.github.io/genealogy/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md) — her daughter
-* [Souvenirs de Russie / Memories of Russia](https://theo-armour.github.io/genealogy/#Kudashev/souvenirs-de-russie/README.md) — her memoir, French and English
+* [Souvenirs de Russie / Memories of Russia](https://theo-armour.github.io/genealogy/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/README.md) — her memoir, French and English
 * <https://en.wikipedia.org/wiki/Princess_Olga_Paley>
 
 

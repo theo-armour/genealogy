@@ -1,6 +1,6 @@
 # General Dmitri Fyodorovich Trepov
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Dmitri%20Feodorovich%20Trepov-1850-1906)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Dmitri-Feodorovich-Trepov-1855-1906)
 
 ![Dmitri Fyodorovich Trepov, 1905](images/dmitri-trepov-1905.jpg)
 
@@ -76,7 +76,7 @@ He is said to be the model for "General T." in [Joseph Conrad](https://en.wikipe
 
 ## Discrepancies and unverified claims
 
-* **Birth year.** Russian Wikipedia gives 2 (14) December 1855. The folder for this page and the Wikimedia Commons caption give 1850.[1][3]
+* **Birth year.** Russian Wikipedia gives 2 (14) December 1855. The Wikimedia Commons caption gives 1850.[1][3] The folder for this page was renamed from 1850 to 1855 on 2026-11-29.
 * **The illegitimate son.** This is stated by Russian Wikipedia; its source has not been checked.[1]
 
 ## References

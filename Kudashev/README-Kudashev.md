@@ -15,8 +15,6 @@ Sergei and Vera married in 1894. Their children were Granny and her brother [Ser
 
 Sergei's second wife was [Olga Ericovna von Pistohlkors](../Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md) (1888–1963). Granny also had a half-sister, Olga, Sergei's daughter.
 
-My full line back is in [Theo Armour-Lineage.md](<Theo Armour-Lineage.md>).
-
 ## The Kudashevs
 
 The Kudashevs were a princely family of Tatar origin.
@@ -54,7 +52,7 @@ More on the family's origins is in [Neroths.md](Neroths.md).
 
 Anastasia's brothers:
 
-* [Dmitri Feodorovich Trepov](<../Wiki/Dmitri Feodorovich Trepov-1850-1906/README-Dmitri-Feodorovich-Trepov-1850-1906.md>) (1850–1906)
+* [Dmitri Feodorovich Trepov](<../Wiki/Dmitri-Feodorovich-Trepov-1855-1906/README-Dmitri-Feodorovich-Trepov-1855-1906.md>) (1850–1906)
 * [Fyodor Fyodorovich Trepov](../Wiki/Fyodor-Fyodorovich-Trepov-1854-1938/README-Fyodor-Fyodorovich-Trepov-1854-1938.md), junior (1854–1938)
 * [Alexander Fyodorovich Trepov](../Wiki/Alexander-Fyodorovich-Trepov-1862-1928/README-Alexander-Fyodorovich-Trepov-1862-1928.md) (1862–1928) ~ Prime Minister of the Russian Empire
 * [Vladimir Fyodorovich Trepov](<../Wiki/Vladimir Fyodorovich Trepov-1863-1918/README-Vladimir-Fyodorovich-Trepov-1863-1918.md>) (1863–1918)
@@ -70,9 +68,7 @@ Anastasia's brothers:
 ## In this folder
 
 * [kudashev-lineage-chart.html](kudashev-lineage-chart.html) ~ chart of Granny's ancestors, with portraits and dates
-* [Theo Armour-Lineage.md](<Theo Armour-Lineage.md>) ~ my line back through the Kudashevs
-* [souvenirs-de-russie/](souvenirs-de-russie/) ~ [Princess Paley](../Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md)'s memoir, French and English
+* [souvenirs-de-russie/](../Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/README.md) ~ [Princess Paley](../Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md)'s memoir, French and English
 * [The Kudashev-von Nieroth Family.jpg](<The Kudashev-von Nieroth Family.jpg>) ~ family chart
 * [Neroths.md](Neroths.md) and [Trepov.md](Trepov.md) ~ notes on the related families
 * [kudashev-research-notes.md](kudashev-research-notes.md) ~ working links and loose ends
-* [background/](background/) ~ Dutch Masters and Russian timelines

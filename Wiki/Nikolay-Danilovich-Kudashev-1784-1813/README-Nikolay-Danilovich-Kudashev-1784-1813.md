@@ -33,7 +33,7 @@
 
 Nikolay Danilovich Kudashev was born in 1784 into the Kudashev princely family of Tatar origin. The family traced its descent from Murza Chepai Kudashev, who took part in the defence of Moscow in 1618.[1][2] His father was Colonel [Prince Daniil (Danila) Ivanovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Daniil-Ivanovich-Kudashev-1737-1816/README-Daniil-Ivanovich-Kudashev-1737-1816.md), who received a large grant of land from Catherine II. Reznik's local history of Beletskovka, near Kremenchuk, calls Nikolay his eldest son.[2][4] His mother was [Princess Yekaterina Sergeyevna](https://theo-armour.github.io/genealogy/#Wiki/Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847/README-Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847.md), born Baratova (born 1764).[2][5] Sources disagree on his father's dates: 1737–c. 1840 (Kobyakov, VGD), 1737–1816 (Reznik) and 1760–1845 (Russian Wikipedia, Geni).[2][4][5]
 
-His younger brother Sergei Danilovich (1795–1862) became Vice-Governor of Kiev. Through him Nikolay was the great-great-great-great-uncle of Theo Armour.[4][11]
+His younger brother Sergei Danilovich (1795–1862) became Vice-Governor of Kiev. Through him Nikolay was the great-great-great-great-uncle of Theo Armour.[4]
 
 ## Military career
 
@@ -72,7 +72,7 @@ He died of his wounds on 28 October (9 November) 1813, near Leipzig, aged about 
 
 ## Marriage and descendants
 
-Kudashev married **Yekaterina Mikhailovna Golenishcheva-Kutuzova** (26 July 1787 – 31 December 1826), the youngest daughter of Field Marshal Mikhail Kutuzov.[1][2] A 2010 newspaper article describes Kudashev as a close friend of Kutuzov, who "отдал ему в жены свою дочь Екатерину Михайловну" (gave him his daughter Yekaterina Mikhailovna as wife).[12] The date of the marriage is not given in the sources consulted. Their only child was:
+Kudashev married **Yekaterina Mikhailovna Golenishcheva-Kutuzova** (26 July 1787 – 31 December 1826), the youngest daughter of Field Marshal Mikhail Kutuzov.[1][2] A 2010 newspaper article describes Kudashev as a close friend of Kutuzov, who "отдал ему в жены свою дочь Екатерину Михайловну" (gave him his daughter Yekaterina Mikhailovna as wife).[11] The date of the marriage is not given in the sources consulted. Their only child was:
 
 * **Yekaterina Nikolayevna Kudasheva** (11 August 1811 – 14 September 1872). She married first K. F. Pilar von Pilchau and second Baron Napoleon von Heuningen-Hune.[1][2]
 
@@ -87,13 +87,13 @@ After Kudashev's death his widow married Major General I. S. Sorochinsky in 1815
 
 ## Residences
 
-No residence of Nikolay's own has been documented. He served from 1801 in the Life Guards Horse Regiment, which was stationed in St. Petersburg. His father's estates were at Beletskovka, near Kremenchuk in Poltava Governorate, and, from 1804, Veselyi Kut in Chigirin Uyezd, Kiev Governorate.[4][14] It is not known whether he lived on either estate.
+No residence of Nikolay's own has been documented. He served from 1801 in the Life Guards Horse Regiment, which was stationed in St. Petersburg. His father's estates were at Beletskovka, near Kremenchuk in Poltava Governorate, and, from 1804, Veselyi Kut in Chigirin Uyezd, Kiev Governorate.[4][13] It is not known whether he lived on either estate.
 
 ## Discrepancies and unverified claims
 
 * **Birthplace and exact birth date.** These are not given in any source consulted.
 * **More than one Nikolay?** Geni gives this Nikolay's birth as 1786, not 1784. There may have been more than one Nikolay Kudashev of this generation, and some of the dates and family details gathered here may belong to another man. See [Daniil Ivanovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Daniil-Ivanovich-Kudashev-1737-1816/README-Daniil-Ivanovich-Kudashev-1737-1816.md), whose dates are also disputed.
-* **Date of Kuortane.** Kobyakov dates the ford episode 19–21 August 1809.[2] The Battle of Kuortane (Ruona–Salmi) was fought on 1–2 September 1808 (New Style).[15] The year 1809 is probably an error.
+* **Date of Kuortane.** Kobyakov dates the ford episode 19–21 August 1809.[2] The Battle of Kuortane (Ruona–Salmi) was fought on 1–2 September 1808 (New Style).[14] The year 1809 is probably an error.
 * **Date of the mortal wound.** Kobyakov gives 6 October 1813.[2] Runivers dates the action at Altenburg to 16 (28) September 1813.[8] Another online account says he died of wounds on 18 October 1813. Russian Wikipedia and Kobyakov give the date of death as 28 October (9 November) 1813.[1][2]
 * **First burial.** The directory *Война 1812 года* (brdn.ru) is reported to say he was first buried in St. John's cemetery (*Johannisfriedhof*) in Leipzig and reburied in 1913. The page could not be loaded to confirm this.[9]
 * **His father's dates and his mother's surname.** See "Family background". The mother is Baratova in Kobyakov and VGD, and Baranova in earlier pages of this wiki.
@@ -111,11 +111,10 @@ No residence of Nikolay's own has been documented. He served from 1801 in the Li
 8. "28 сентября (16 сентября) 1813 года". *Руниверс: Календарь событий 1813 года*. <https://runivers.ru/russianhistory/zagranichnye-pokhody/calendar-sobytiy-1813/09/28-sentyabrya-16-sentyabrya-1813-goda-473634/>
 9. "Кудашев Николай Данилович". *Война 1812 года. Биографический справочник* (brdn.ru). <https://www.brdn.ru/person/272.html> *(Known only from a search-result summary; the page could not be loaded.)*
 10. "File:Kudashev Nikolay Danilovich.jpg" (workshop of George Dawe, 1825) and "File:Kudashev Nikolay Danilovich by Mikhail Rundaltzov - Hermitage.jpg". *Wikimedia Commons*. Public domain. <https://commons.wikimedia.org/wiki/File:Kudashev_Nikolay_Danilovich.jpg>; <https://commons.wikimedia.org/wiki/File:Kudashev_Nikolay_Danilovich_by_Mikhail_Rundaltzov_-_Hermitage.jpg>
-11. "Theo Armour – Lineage". Theo Armour Genealogy. [Kudashev/Theo Armour-Lineage.md](https://theo-armour.github.io/genealogy/#Kudashev/Theo%20Armour-Lineage.md)
-12. Згуровский, Михаил. "Первопроходец воздухоплавания в России. К 100-летию полета первого российского самолета" [A pioneer of aeronautics in Russia]. *Зеркало недели* (ZN.ua), 21 May 2010. <https://zn.ua/SOCIUM/pervoprohodets_vozduhoplavaniya_v_rossii__k_100-letiyu_poleta_pervogo_rossiyskogo_samoleta.html>
-13. Колпакиди, А.; Север, А. *Спецназ ГРУ*. Moscow: Яуза, Эксмо, 2008. pp. 81–82. ISBN 978-5-699-28983-7. Listed as literature in [1]. *(Not checked; not cited in the text.)*
-14. Pokhilevich, Lavrenty (1864). *Сказания о населенных местностях Киевской губернии*. Entry "Веселый Кут". Summarised at <http://otkudarodom.ua/ru/veselyy-kut>
-15. "Battle of Ruona–Salmi" (Battle of Kuortane). *Wikipedia*. <https://en.wikipedia.org/wiki/Battle_of_Ruona%E2%80%93Salmi>
+11. Згуровский, Михаил. "Первопроходец воздухоплавания в России. К 100-летию полета первого российского самолета" [A pioneer of aeronautics in Russia]. *Зеркало недели* (ZN.ua), 21 May 2010. <https://zn.ua/SOCIUM/pervoprohodets_vozduhoplavaniya_v_rossii__k_100-letiyu_poleta_pervogo_rossiyskogo_samoleta.html>
+12. Колпакиди, А.; Север, А. *Спецназ ГРУ*. Moscow: Яуза, Эксмо, 2008. pp. 81–82. ISBN 978-5-699-28983-7. Listed as literature in [1]. *(Not checked; not cited in the text.)*
+13. Pokhilevich, Lavrenty (1864). *Сказания о населенных местностях Киевской губернии*. Entry "Веселый Кут". Summarised at <http://otkudarodom.ua/ru/veselyy-kut>
+14. "Battle of Ruona–Salmi" (Battle of Kuortane). *Wikipedia*. <https://en.wikipedia.org/wiki/Battle_of_Ruona%E2%80%93Salmi>
 
 ## Further reading
 

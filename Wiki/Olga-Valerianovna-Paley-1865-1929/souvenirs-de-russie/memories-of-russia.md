@@ -2583,7 +2583,7 @@ The forty-two chapters use the historical English translation transcribed by the
 
 Paul Bourget’s four-part preface, the seventeen author’s notes, and the French publication details have been newly translated into English from the accompanying 1923 French text with AI assistance. They are not presented as part of the historical English translation. The chapter subtitles follow the online English transcription. The original book text is public domain in the United States; rights may differ elsewhere.
 
-The historical authors’ opinions and terminology have been retained as source material, not endorsed. References to dates, people and current events reflect the period of writing. The original [French Markdown](souvenirs-de-russie.md), [French HTML](souvenirs-de-russie.html), and [numbered French OCR files](souvenirs-de-russie/) remain unchanged.
+The historical authors’ opinions and terminology have been retained as source material, not endorsed. References to dates, people and current events reflect the period of writing. The original [French Markdown](souvenirs-de-russie.md), [French HTML](souvenirs-de-russie.html), and [numbered French OCR files](sdr-text-files/) remain unchanged.
 
 ### Original French Publication
 

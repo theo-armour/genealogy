@@ -17,6 +17,8 @@ Every connector in the master tree now has a page, working with Claude.
   * Each page is linked from its relatives' pages and has its own record in the master tree.
 * **Geni links.** 67 of the 76 biographies now link to the person's own Geni profile, and the master tree carries 15 more Geni ids. No match was found for Francis Whitehouse, the two Fultons, Sophia Fulton Watkins or Katherine Weems, and living people are left out.
 * **Broken links fixed.** The family pages in `Armour/`, `Burrage/`, `Shirk/` and `Kudashev/` still pointed at the biographies' old file names from before the README rename. 24 links now work again.
+* **Dmitri Trepov was born in 1855, not 1850.** His folder is now `Dmitri-Feodorovich-Trepov-1855-1906`, with dashes like every other folder, and every link to it follows.
+* **Dead links gone.** References to files that no longer exist, such as `Theo Armour-Lineage.md` and the Kudashev `background/` folder, are deleted. Links to files that had only moved now point to where they are, including Princess Paley's memoir. `Documents/` and the archives are left as they were.
 * **The GEDCOM Viewer knows everyone.** Its list of Wiki folders was missing Sergio's line from last week as well as today's ten. It now has all 76.
 
 ## 2026-11-22

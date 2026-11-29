@@ -41,7 +41,7 @@ Conventions for the person pages in this folder. One folder per person, one main
 
 ## The Headings
 
-* **Genealogy** ~ the structured facts: Geni URL first, then birth, death, parents, partner, children. Link relatives to their pages with relative links: `[Name](../Folder-Name/Folder-Name.md)`
+* **Genealogy** ~ the structured facts: Geni URL first, then birth, death, parents, partner, children. Link relatives to their pages with relative links: `[Name](../Folder-Name/README-Folder-Name.md)`
 * **Names and Spellings** ~ Cyrillic original, transliterations (modern, French, German), "also recorded as" variants, titles. Keep even if it is a single line ~ it helps searching
 * **Life** ~ the narrative. Free-form `###` subsections as needed: Early life, Career, Marriage and family, Death
 * **Residences** ~ one bullet per address with dates. Add period images where available and a Google Maps / Street View link where the building survives
