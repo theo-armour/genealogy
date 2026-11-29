@@ -19,6 +19,10 @@
 | **Spouse** | Yevgenia Alexeyevna Siritsa (1858–1904) |
 | **Children** | Fyodor (1883–1915), Boris (1885–1964) |
 
+## Genealogy
+
+* Geni: <https://www.geni.com/family-tree/index/6000000018118317772>
+
 ## Career
 
 Trepov graduated from the Imperial Alexander Lyceum in 1881 and entered the Ministry of the Interior.[1]

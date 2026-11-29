@@ -18,6 +18,10 @@
 | **Father** | General Fyodor Fyodorovich Trepov (1812–1889) |
 | **Mother** | Vera Vasilyevna Lukashevich (1817 or 1821 – 1866) |
 
+## Genealogy
+
+* Geni: <https://www.geni.com/family-tree/index/6000000018118673343>
+
 ## Family
 
 Anastasia Fyodorovna Trepova was born in Kiev on 15 May 1849, according to the genealogical record in this folder.[1] She was the eldest of the nine children of Fyodor Fyodorovich Trepov, then a gendarme officer, and Vera Vasilyevna Lukashevich.[2][3] Her mother died in 1866, the year her father was called to St. Petersburg as chief of police and the family was confirmed in the hereditary nobility.[2][3]

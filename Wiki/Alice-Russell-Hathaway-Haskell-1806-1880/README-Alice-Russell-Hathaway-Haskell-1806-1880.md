@@ -35,7 +35,7 @@ No portrait of her is held in this folder.
 
 *Representative Men and Old Families of Southeastern Massachusetts* (1912) lists her among the children of Humphrey Hathaway (1765–1821) and his wife Abigail Smith: "Alice, born in 1806, married in 1826 Elisha Haskell, and died in 1880". It says that her brothers Francis S. and Thomas S. Hathaway "were rich merchants of New Bedford".[1] Geni dates her parents' marriage 27 December 1787.[4]
 
-Elisha Haskell was a widower whose first wife, Sally Tobey, had died in 1823, leaving a son, George Lewis. Their intention to marry was published at New Bedford on 1 July 1826, when he was "Elisha of Boston".[1] They lived in Boston, where he was a partner in the auction house of Coolidge & Haskell, and their house was at 2 Tremont Place from 1830 to at least 1845, later in Ashburton Place and Mount Vernon Street.[1]
+Elisha Haskell was a widower whose first wife, Sally Tobey, had died in 1823, leaving a son, George Lewis. Their intention to marry was published at New Bedford on 1 July 1826, when he was "Elisha of Boston".[1] They lived in Boston, where he was a partner in the auction house of Coolidge & Haskell, and their house was at 2 Tremont Place from 1830 to at least 1845, then at 12 Ashburton and, in the 1850s, on Mount Vernon.[1]
 
 The *Chronicles of the Haskell Family* (1943) gives the couple six children. With dates from Geni, which cites no sources for them, they were Alice Hathaway, Francis Hathaway, Caroline Watts, Thomas Hathaway, Frederick E. and Charlotte.[1] Caroline married George Cabot Lee at Boston in 1857; his Harvard class report calls her "dau. of Elisha Haskell and Alice Russell Hathaway". The Lees' daughter Alice Hathaway Lee married Theodore Roosevelt.[1] Francis, the second child, became a shipmaster and later a steamer captain in south China, and is said to have died in 1868.[2]
 
@@ -46,7 +46,7 @@ She died on 17 April 1880. A Boston weekly printed the notice: "In New Bedford, 
 ## Open questions
 
 * **Date of birth.** *Representative Men* and Geni give 1806.[1][4] Two Ancestry-based trees give July 1806.[6] The MyHeritage export gives "about 3 March 1806".[5] Her age at death as printed in 1880, 74 years 1 month 17 days, works out to about 28 February to 1 March 1806, which fits the MyHeritage date and not July.[1]
-* **Place of birth.** Acushnet in the MyHeritage and Ancestry-based trees; New Bedford in Geni.[4][5][6] Acushnet was then part of New Bedford, so these may not conflict.
+* **Place of birth.** Acushnet in the MyHeritage and Ancestry-based trees; New Bedford in Geni.[4][5][6] These may describe the same place under different town boundaries; this has not been checked.
 * **Date of death.** The 1880 notice and the Ancestry-based trees give 17 April.[1][6] The MyHeritage export gives 7 April.[5] Geni gives the year only.[4]
 * **Place of death.** The notice says New Bedford.[1] The family's house was at the Head of the River in Acushnet, a separate town by 1880.[1] Her death record has not been seen.
 * **Date of marriage.** The intention was published on 1 July 1826, and *Representative Men* says "married in 1826"; Geni gives 27 July 1827 at New Bedford.[1][4]

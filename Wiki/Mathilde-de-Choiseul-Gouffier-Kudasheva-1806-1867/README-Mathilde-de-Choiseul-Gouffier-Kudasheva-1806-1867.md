@@ -16,6 +16,7 @@ No portrait of her is held in this folder. A portrait of her grandfather is on h
 
 ## Genealogy
 
+* Geni: <https://www.geni.com/family-tree/index/364586940370002462>
 * Birth: 19 March 1806 ~ Vilnius (Geni, from a baptismal record)
 * Death: 1867 (her husband's page; Geni); October 1867 (a genealogy of the Praslin branch, quoted on Geni)
 * Parents: Count Octave de Choiseul-Gouffier and Wiktoria Potocka (Geni; her husband's page, from her patronymic)

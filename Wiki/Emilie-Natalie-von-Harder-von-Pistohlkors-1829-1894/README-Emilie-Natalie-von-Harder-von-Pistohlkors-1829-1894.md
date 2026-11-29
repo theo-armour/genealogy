@@ -16,6 +16,7 @@ No portrait of her is held in this folder.
 
 ## Genealogy
 
+* Geni: <https://www.geni.com/family-tree/index/6000000010695252921>
 * Birth: 18 February 1829 ~ St. Petersburg (Geni)
 * Death: 12 April 1894 ~ Lappier, today Ozolmuiža, Latvia (Geni)
 * Parents: David Johann von Harder and Nathalie von Stieglitz (Geni)

@@ -17,6 +17,7 @@ No portrait of him is held in this folder.
 
 ## Genealogy
 
+* Geni: <https://www.geni.com/family-tree/index/3967018815730030193>
 * Birth: 7 November 1921 ~ Milan, Italy (Geni)
 * Death: 1986 (my notes)
 * Marriage: 1955, to Olga Sergeyevna Kudasheva ~ Geni gives the place as the United States

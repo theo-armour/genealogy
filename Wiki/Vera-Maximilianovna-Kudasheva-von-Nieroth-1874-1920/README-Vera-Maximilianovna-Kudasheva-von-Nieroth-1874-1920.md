@@ -19,6 +19,10 @@
 | **Mother** | Anastasia Fyodorovna Trepova |
 | **Court Appointment** | Maid of Honor (*Freilina*) to Empress Alexandra Feodorovna |
 
+## Genealogy
+
+* Geni: <https://www.geni.com/family-tree/index/6000000019323779328>
+
 ---
 
 ## Early life and family background

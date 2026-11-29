@@ -17,6 +17,7 @@ No portrait of her is held in this folder.
 
 ## Genealogy
 
+* Geni: <https://www.geni.com/family-tree/index/3967013963140078758>
 * Birth: 1926 (Geni); the place isn't recorded, but her parents were living in Florence
 * Death: not recorded
 * Parents: Prince Sergei Vladimirovich Kudashev and Olga Erikovna von Pistohlkors

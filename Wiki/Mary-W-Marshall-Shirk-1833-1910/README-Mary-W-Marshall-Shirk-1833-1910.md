@@ -17,6 +17,7 @@ No portrait of her is held in this folder.
 
 ## Genealogy
 
+* Geni: <https://www.geni.com/family-tree/index/6000000220990842605>
 * Birth: 19 August 1833 ~ Girard, Pennsylvania (the trees)
 * Death: 8 August 1910
 * Burial: Erie Cemetery, in the same lot as her husband

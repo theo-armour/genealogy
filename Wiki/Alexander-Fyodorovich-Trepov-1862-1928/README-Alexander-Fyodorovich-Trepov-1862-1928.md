@@ -22,6 +22,10 @@
 | **Spouse** | Sofia Dmitrievna Kazina |
 | **Children** | Sofia, Yelena |
 
+## Genealogy
+
+* Geni: <https://www.geni.com/family-tree/index/6000000018117679635>
+
 ## Early career
 
 Trepov was born in Kiev and educated in the Page Corps. He served in the Life Guards Jäger Regiment, went onto the reserve in 1889, and joined the Ministry of the Interior as an official for special assignments. He owned 2,922 *desyatinas* of land (about 3,200 hectares) in Pereyaslav Uyezd of Poltava Governorate, and was marshal of the nobility of that district from 1892 to 1896.[1]

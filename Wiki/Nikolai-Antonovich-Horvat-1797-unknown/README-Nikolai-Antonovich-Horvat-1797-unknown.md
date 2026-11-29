@@ -16,6 +16,7 @@ No portrait of him is held in this folder.
 
 ## Genealogy
 
+* Geni: <https://www.geni.com/family-tree/index/6000000019185989815>
 * Birth: 26 May 1797 (Geni). The family-tree template on the Russian Wikipedia article about his great-grandson Nikolai Alexandrovich Kudashev gives 1797, without a source
 * Death: not recorded
 * Parents: Anton Samuilovich Horvat and Yekaterina Ivanovna, married at Mironovka, Yekaterinoslav Governorate, on 24 February 1796 (Geni)

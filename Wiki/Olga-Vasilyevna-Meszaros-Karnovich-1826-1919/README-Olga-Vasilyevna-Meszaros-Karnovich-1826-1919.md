@@ -16,6 +16,7 @@ No portrait of her is held in this folder. A photograph of a portrait of her is 
 
 ## Genealogy
 
+* Geni: <https://www.geni.com/family-tree/index/6000000006796046558>
 * Birth: 1826 ~ Hungary (Geni); 1830 (the Russian Genealogical Foundation and the Pushkin Museum catalogue, quoted on Geni)
 * Death: August 1919 (Geni; Princess Paley's page)
 * Parents: Vasily Meszaros and Ulyana Yegorovna Paley-Gurkovskaya (the Russian Genealogical Foundation, quoted on Geni)

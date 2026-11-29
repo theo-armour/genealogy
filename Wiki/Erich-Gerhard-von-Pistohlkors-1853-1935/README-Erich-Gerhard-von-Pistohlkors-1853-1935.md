@@ -17,6 +17,7 @@ No portrait of him is held in this folder.
 
 ## Genealogy
 
+* Geni: <https://www.geni.com/family-tree/index/6000000011060757551>
 * Birth: 25 November 1853 ~ Frankfurt am Main, Prussia (Geni)
 * Death: 8 November 1935 ~ Riga, Latvia (Geni)
 * Parents: August Friedrich Woldemar von Pistohlkors and Emilie Natalie von Harder (Geni)

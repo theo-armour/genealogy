@@ -22,6 +22,10 @@ She belongs in this family history through her eldest daughter, [Olga Erikovna v
 | **Father** | [Valerian Gavrilovich Karnovich](https://theo-armour.github.io/genealogy/#Wiki/Valerian-Gavrilovich-Karnovich-1823-1891/README-Valerian-Gavrilovich-Karnovich-1823-1891.md) (d. 1891) |
 | **Mother** | [Olga Vasilyevna Meszaros](https://theo-armour.github.io/genealogy/#Wiki/Olga-Vasilyevna-Meszaros-Karnovich-1826-1919/README-Olga-Vasilyevna-Meszaros-Karnovich-1826-1919.md) (d. 1919) |
 
+## Genealogy
+
+* Geni: <https://www.geni.com/family-tree/index/6000000003232549827>
+
 ## Family background
 
 Olga Valerianovna Karnovich was born in St. Petersburg.[2][3] Her father, Valerian Gavrilovich Karnovich, was a chamberlain of the Imperial court and an official of the Ministry of State Property; he died on 17 April 1891.[1][2][3] Her mother, Olga Vasilyevna Meszaros, was of Hungarian and German descent and died in August 1919.[1][2][6] The Karnovich family held the village of Pyatnitskaya Gora in Yaroslavl Governorate.[3]

@@ -16,6 +16,7 @@ No portrait of her is held in this folder.
 
 ## Genealogy
 
+* Geni: <https://www.geni.com/family-tree/index/364525773500002461>
 * Birth: 1800 (Geni)
 * Death: 13 November 1849 ~ Odessa (Geni)
 * Burial: 15 November 1849 (Geni)

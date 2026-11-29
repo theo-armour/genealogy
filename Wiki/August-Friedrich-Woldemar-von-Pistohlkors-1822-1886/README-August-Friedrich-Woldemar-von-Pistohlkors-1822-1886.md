@@ -16,6 +16,7 @@ No portrait of him is held in this folder.
 
 ## Genealogy
 
+* Geni: <https://www.geni.com/family-tree/index/6000000014913582345>
 * Birth: 4 August 1822 ~ Riga (Geni)
 * Death: 15 November 1886 ~ Koltzen, today Biriņi, Latvia (Geni)
 * Parents: Alexis Jöran Erich von Pistohlkors and Anna Auguste Henriette von Mellin, married at Koltzen on 15 October 1818 (Geni)

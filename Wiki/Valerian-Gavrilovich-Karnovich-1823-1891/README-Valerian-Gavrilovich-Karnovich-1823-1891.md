@@ -17,6 +17,7 @@ No portrait of him is held in this folder.
 
 ## Genealogy
 
+* Geni: <https://www.geni.com/family-tree/index/6000000000307287341>
 * Birth: 1 April 1823 ~ Moscow, in the house of his great-aunt Nadezhda Ivanovna Kurmanaleyeva. He was baptised the same day with a twin sister, Maria (Moscow parish register, quoted on Geni)
 * Death: 17 April 1891 ~ St. Petersburg (Malorossiysky rodoslovnik), "in his 68th year" (*Provintsialny nekropol*)
 * Burial: Gora-Pyatnitskaya, Yaroslavl Uyezd (*Provintsialny nekropol*)
