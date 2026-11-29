@@ -4,7 +4,7 @@
 
 No portrait of her is held in this folder.
 
-**Lubov Alexandrovna Horvat**, born **Pishchevich** (Russian: Любовь Александровна Хорват, урождённая Пищевич; 1800 – 13 November 1849), is recorded on Geni as the wife of [Nikolai Antonovich Horvat](https://theo-armour.github.io/genealogy/#Wiki/Nikolai-Antonovich-Horvat-1797-unknown/README-Nikolai-Antonovich-Horvat-1797-unknown.md) and the mother of [Princess Olga Nikolaevna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Olga-Nikolaevna-Kudasheva-1840-1907/README-Olga-Nikolaevna-Kudasheva-1840-1907.md). That would make her my great-great-great-grandmother, and a great-great-grandmother of [Sergio Pelà](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957-/README-Sergio-Pela-1957-.md).[1][2] Everything here comes from Geni. No record naming her as Olga's mother has been seen.
+**Lubov Alexandrovna Horvat**, born **Pishchevich** (Russian: Любовь Александровна Хорват, урождённая Пищевич; 1800 – 13 November 1849), is recorded on Geni as the wife of [Nikolai Antonovich Horvat](https://theo-armour.github.io/genealogy/#Wiki/Nikolai-Antonovich-Horvat-1797-unknown/README-Nikolai-Antonovich-Horvat-1797-unknown.md) and the mother of [Princess Olga Nikolaevna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Olga-Nikolaevna-Kudasheva-1840-1907/README-Olga-Nikolaevna-Kudasheva-1840-1907.md). That would make her my great-great-great-grandmother, and a great-great-grandmother of [Sergio Pelà](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md).[1][2] Everything here comes from Geni. No record naming her as Olga's mother has been seen.
 
 | **Lubov Alexandrovna Horvat** | |
 | :--- | :--- |

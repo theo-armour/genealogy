@@ -20,6 +20,11 @@ Every connector in the master tree now has a page, working with Claude.
 * **Dmitri Trepov was born in 1855, not 1850.** His folder is now `Dmitri-Feodorovich-Trepov-1855-1906`, with dashes like every other folder, and every link to it follows.
 * **Dead links gone.** References to files that no longer exist, such as `Theo Armour-Lineage.md` and the Kudashev `background/` folder, are deleted. Links to files that had only moved now point to where they are, including Princess Paley's memoir. `Documents/` and the archives are left as they were.
 * **The GEDCOM Viewer knows everyone.** Its list of Wiki folders was missing Sergio's line from last week as well as today's ten. It now has all 76.
+* **Vladimir Fyodorovich Trepov's folder has dashes.** It was the last folder with spaces in its name.
+* **Meredyth Whitehouse (1891–1916).** Find a Grave has Francis and Mary's son, born at Chicago in March 1891 and died in April 1916 at 25, buried at Green-Wood. So the 1916 *Chicago Tribune* obituary Wikipedia cites was his, and Meredyth was a son, not a daughter. Added to both his parents' pages. The memorial itself refused automated access, so it still needs reading in a browser.
+* **Copse Hill.** The owner of The Old Stables at Copse Hill, Upper Slaughter, Gloucestershire, wrote to say that Francis and Mary Whitehouse lived at Copse Hill around 1899 to 1902. A web search had found nothing of them in England.
+* **My own page rewritten** in the style of the others, with the GEDCOM Viewer added to my works. The master tree's link to it was missing `README-`.
+* **No trailing hyphen for the living.** The folders of living people now end with the birth year: `Allison-Armour-1951`, `Norman-Theo-Armour-III-1947` and `Sergio-Pela-1957`. Links, the master tree, the viewer's list and the naming rules all follow.
 
 ## 2026-11-22
 

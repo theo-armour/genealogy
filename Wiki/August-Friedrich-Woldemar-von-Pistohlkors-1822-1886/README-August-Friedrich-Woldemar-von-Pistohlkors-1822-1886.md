@@ -4,7 +4,7 @@
 
 No portrait of him is held in this folder.
 
-**August Friedrich Woldemar von Pistohlkors** (Russian: Август фон Пистолькорс; 4 August 1822 – 15 November 1886) was a Baltic-German nobleman of Livonia, born in Riga and recorded on Geni as a baron. He was the father of Major General [Erich Gerhard von Pistohlkors](https://theo-armour.github.io/genealogy/#Wiki/Erich-Gerhard-von-Pistohlkors-1853-1935/README-Erich-Gerhard-von-Pistohlkors-1853-1935.md), and so a great-great-grandfather of [Sergio Pelà](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957-/README-Sergio-Pela-1957-.md).[1] Everything here comes from a single family tree.
+**August Friedrich Woldemar von Pistohlkors** (Russian: Август фон Пистолькорс; 4 August 1822 – 15 November 1886) was a Baltic-German nobleman of Livonia, born in Riga and recorded on Geni as a baron. He was the father of Major General [Erich Gerhard von Pistohlkors](https://theo-armour.github.io/genealogy/#Wiki/Erich-Gerhard-von-Pistohlkors-1853-1935/README-Erich-Gerhard-von-Pistohlkors-1853-1935.md), and so a great-great-grandfather of [Sergio Pelà](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md).[1] Everything here comes from a single family tree.
 
 | **August Friedrich Woldemar von Pistohlkors** | |
 | :--- | :--- |

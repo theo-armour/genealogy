@@ -10,13 +10,13 @@ The [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) shows my maste
 
 ## 🌳 My ancestors at a glance
 
-[![A fan chart of Theo Armour's ancestors back to his great-great-grandparents](GEDCOM-files/theo-armour-ancestors-fan.png)](https://theo-armour.github.io/gedcom-viewer/#wiki=Norman-Theo-Armour-III-1947-&layout=fan)
+[![A fan chart of Theo Armour's ancestors back to his great-great-grandparents](GEDCOM-files/theo-armour-ancestors-fan.png)](https://theo-armour.github.io/gedcom-viewer/#wiki=Norman-Theo-Armour-III-1947&layout=fan)
 
-Four colors for my four grandparents' lines: Armour, Kudashev, Burrage and Shirk. Click the fan to open it in the [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Norman-Theo-Armour-III-1947-&layout=fan), where every name links to its biography.
+Four colors for my four grandparents' lines: Armour, Kudashev, Burrage and Shirk. Click the fan to open it in the [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Norman-Theo-Armour-III-1947&layout=fan), where every name links to its biography.
 
 ## ✨ Did you know?
 
-* 🚢 My 10th great-grandfather, John Howland, came over on the *Mayflower*. ~ [Theo Armour](Wiki/Norman-Theo-Armour-III-1947-/README-Norman-Theo-Armour-III-1947-.md)
+* 🚢 My 10th great-grandfather, John Howland, came over on the *Mayflower*. ~ [Theo Armour](Wiki/Norman-Theo-Armour-III-1947/README-Norman-Theo-Armour-III-1947.md)
 * ⚔️ Prince Nikolay Kudashev, a general of the Napoleonic Wars, married the daughter of Field Marshal Kutuzov. ~ [Nikolay Danilovich Kudashev](Wiki/Nikolay-Danilovich-Kudashev-1784-1813/README-Nikolay-Danilovich-Kudashev-1784-1813.md)
 * 🕵️ During the Russian Revolution my grandfather got back into Petrograd disguised as a dispatch bearer for the Norwegian Government. He married a Russian princess, my Granny. ~ [Norman Armour](Wiki/Norman-Armour-Sr-1887-1982/README-Norman-Armour-Sr-1887-1982.md)
 * 🖼️ My great-grandfather Prince Sergei Kudashev collected 17th-century Dutch and Flemish Old Masters, including a *Peasant Wedding* attributed to Pieter Brueghel the Younger. In 1905 he sold them at auction in Amsterdam under a pseudonym, "Prince Tatarsky". ~ [Sergei Vladimirovich Kudashev](Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) · [the collection](Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/Koudacheff-Collection/koudacheff-collection.md)

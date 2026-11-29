@@ -4,7 +4,7 @@
 
 No portrait of her is held in this folder.
 
-**Emilie Natalie von Pistohlkors**, born **von Harder** (18 February 1829 – 12 April 1894), known as Emily, was born in St. Petersburg into a family of the Baltic-German and Petersburg nobility. She was the wife of [August Friedrich Woldemar von Pistohlkors](https://theo-armour.github.io/genealogy/#Wiki/August-Friedrich-Woldemar-von-Pistohlkors-1822-1886/README-August-Friedrich-Woldemar-von-Pistohlkors-1822-1886.md) and the mother of Major General [Erich Gerhard von Pistohlkors](https://theo-armour.github.io/genealogy/#Wiki/Erich-Gerhard-von-Pistohlkors-1853-1935/README-Erich-Gerhard-von-Pistohlkors-1853-1935.md), and so a great-great-grandmother of [Sergio Pelà](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957-/README-Sergio-Pela-1957-.md).[1] Everything here comes from a single family tree.
+**Emilie Natalie von Pistohlkors**, born **von Harder** (18 February 1829 – 12 April 1894), known as Emily, was born in St. Petersburg into a family of the Baltic-German and Petersburg nobility. She was the wife of [August Friedrich Woldemar von Pistohlkors](https://theo-armour.github.io/genealogy/#Wiki/August-Friedrich-Woldemar-von-Pistohlkors-1822-1886/README-August-Friedrich-Woldemar-von-Pistohlkors-1822-1886.md) and the mother of Major General [Erich Gerhard von Pistohlkors](https://theo-armour.github.io/genealogy/#Wiki/Erich-Gerhard-von-Pistohlkors-1853-1935/README-Erich-Gerhard-von-Pistohlkors-1853-1935.md), and so a great-great-grandmother of [Sergio Pelà](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md).[1] Everything here comes from a single family tree.
 
 | **Emilie Natalie von Pistohlkors** | |
 | :--- | :--- |

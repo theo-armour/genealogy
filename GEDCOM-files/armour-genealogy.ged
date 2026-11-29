@@ -36,10 +36,10 @@
 1 FAMC @F01@
 1 REFN geni:6000000004118029730
 2 TYPE Geni
-1 REFN Norman-Theo-Armour-III-1947-
+1 REFN Norman-Theo-Armour-III-1947
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Norman-Theo-Armour-III-1947-/Norman-Theo-Armour-III-1947-.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Norman-Theo-Armour-III-1947/README-Norman-Theo-Armour-III-1947.md
 0 @I02@ INDI
 1 NAME Norman /Armour/ Jr
 2 GIVN Norman
@@ -94,10 +94,10 @@
 1 SEX F
 1 NOTE Living. Personal details are omitted.
 1 FAMC @F01@
-1 REFN Allison-Armour-1951-
+1 REFN Allison-Armour-1951
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Allison-Armour-1951-/README-Allison-Armour-1951-.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Allison-Armour-1951/README-Allison-Armour-1951.md
 0 @I05@ INDI
 1 NAME Norman /Armour/ Sr
 2 GIVN Norman
@@ -1254,10 +1254,10 @@
 1 SEX M
 1 NOTE Living. Personal details are omitted.
 1 FAMC @F29@
-1 REFN Sergio-Pela-1957-
+1 REFN Sergio-Pela-1957
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957-/README-Sergio-Pela-1957-.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md
 0 @I55@ INDI
 1 NAME Katharine Lane /Weems/
 2 GIVN Katharine Lane

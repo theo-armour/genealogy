@@ -4,7 +4,7 @@
 
 No portrait of him is held in this folder.
 
-**Nikolai Antonovich Horvat** (Russian: Николай Антонович Хорват; born 1797, death not recorded) is recorded in family trees as the father of [Princess Olga Nikolaevna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Olga-Nikolaevna-Kudasheva-1840-1907/README-Olga-Nikolaevna-Kudasheva-1840-1907.md), born Horvat. That would make him my great-great-great-grandfather, and a great-great-grandfather of [Sergio Pelà](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957-/README-Sergio-Pela-1957-.md).[1][2] No record naming him as her father has been seen. Everything here comes from Geni and from a family-tree template without sources.
+**Nikolai Antonovich Horvat** (Russian: Николай Антонович Хорват; born 1797, death not recorded) is recorded in family trees as the father of [Princess Olga Nikolaevna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Olga-Nikolaevna-Kudasheva-1840-1907/README-Olga-Nikolaevna-Kudasheva-1840-1907.md), born Horvat. That would make him my great-great-great-grandfather, and a great-great-grandfather of [Sergio Pelà](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md).[1][2] No record naming him as her father has been seen. Everything here comes from Geni and from a family-tree template without sources.
 
 | **Nikolai Antonovich Horvat** | |
 | :--- | :--- |

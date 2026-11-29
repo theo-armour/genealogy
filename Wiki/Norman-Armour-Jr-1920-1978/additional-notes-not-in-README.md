@@ -4,7 +4,7 @@ Extracted on 2026-11-21 from `Norman-Armour-Jr-1920-1978.md` by comparison again
 
 ## Additional Biographical & Family Details
 
-* **Children:** `Norman-Armour-Jr-1920-1978.md` lists his children as [Norman](../Norman-Theo-Armour-III-1947-/README-Norman-Theo-Armour-III-1947-.md), `<Private>`, `<Private>` and `<Private>` (naming his son Norman and linking to his profile page, whereas `README-Norman-Armour-Jr-1920-1978.md` refers only to Theo Armour and four children total).
+* **Children:** `Norman-Armour-Jr-1920-1978.md` lists his children as [Norman](../Norman-Theo-Armour-III-1947/README-Norman-Theo-Armour-III-1947.md), `<Private>`, `<Private>` and `<Private>` (naming his son Norman and linking to his profile page, whereas `README-Norman-Armour-Jr-1920-1978.md` refers only to Theo Armour and four children total).
 
 ## Alternate Names, Spellings & Locations
 
@@ -16,4 +16,4 @@ Extracted on 2026-11-21 from `Norman-Armour-Jr-1920-1978.md` by comparison again
 ## Additional Links & Images
 
 * Geni profile: [https://www.geni.com/family-tree/index/6000000002789967025](https://www.geni.com/family-tree/index/6000000002789967025)
-* Son's wiki profile: [Norman](../Norman-Theo-Armour-III-1947-/README-Norman-Theo-Armour-III-1947-.md)
+* Son's wiki profile: [Norman](../Norman-Theo-Armour-III-1947/README-Norman-Theo-Armour-III-1947.md)

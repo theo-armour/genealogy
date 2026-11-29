@@ -4,14 +4,14 @@
 
 No portrait of him is held in this folder.
 
-**Achille Pelà** (7 November 1921 – 1986) was an Italian translator, born in Milan. In 1955 he married Olga Sergeyevna Kudasheva, the only child of Prince [Sergei Vladimirovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) and his second wife, [Olga Erikovna von Pistohlkors](https://theo-armour.github.io/genealogy/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md). He was the father of [Sergio Pelà](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957-/README-Sergio-Pela-1957-.md).[1][2][3] Almost nothing else about him is recorded here.
+**Achille Pelà** (7 November 1921 – 1986) was an Italian translator, born in Milan. In 1955 he married Olga Sergeyevna Kudasheva, the only child of Prince [Sergei Vladimirovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) and his second wife, [Olga Erikovna von Pistohlkors](https://theo-armour.github.io/genealogy/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md). He was the father of [Sergio Pelà](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md).[1][2][3] Almost nothing else about him is recorded here.
 
 | **Achille Pelà** | |
 | :--- | :--- |
 | **Born** | 7 November 1921, Milan, Italy[1] |
 | **Died** | 1986[2] |
 | **Spouse** | Olga Sergeyevna Kudasheva (born 1926; married 1955)[1][3] |
-| **Children** | Alexandra (born 1956), [Sergio](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957-/README-Sergio-Pela-1957-.md) (born 1957), Olga (born 1964)[1] |
+| **Children** | Alexandra (born 1956), [Sergio](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md) (born 1957), Olga (born 1964)[1] |
 | **Parents** | Not recorded |
 | **Occupation** | Translator[2] |
 
@@ -47,8 +47,8 @@ My notes record him, with a Rosanna Pelà, as the translator of Eddy Bauer's *Hi
 ## References
 
 1. Geni GEDCOM export, records for Achille Pela (geni:3967018815730030193), Olga Koudachev, Mrs Pela (geni:3967013963140078758), and their children. `GEDCOM-files/2025/2025-08-18-export-geni/export-BloodTree.ged`
-2. Armour, Theo. Notes on Sergio Pelà, September–October 2026. [serge-pela.md](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957-/serge-pela.md)
-3. "Sergio Pelà". Biography in this repository. [README-Sergio-Pela-1957-.md](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957-/README-Sergio-Pela-1957-.md)
+2. Armour, Theo. Notes on Sergio Pelà, September–October 2026. [serge-pela.md](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957/serge-pela.md)
+3. "Sergio Pelà". Biography in this repository. [README-Sergio-Pela-1957.md](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md)
 4. "Additional notes not in README", Prince Sergei Vladimirovich Kudashev. [additional-notes-not-in-README.md](https://theo-armour.github.io/genealogy/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/additional-notes-not-in-README.md)
 
 ## Further research

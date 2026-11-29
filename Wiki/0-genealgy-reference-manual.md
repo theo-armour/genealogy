@@ -5,7 +5,7 @@
 
 * Wikipedia-style hyphenated name plus dates: `First-Middle-Last-YYYY-YYYY/`
 * The markdown file inside matches the folder name exactly: `First-Middle-Last-YYYY-YYYY.md`
-* Living people: birth year plus trailing dash: `Allison-Armour-1951-`
+* Living people: birth year only, with no trailing hyphen: `Allison-Armour-1951`
 * Images go in an `images/` subfolder
 * No parentheses, spaces, quotes, or en dashes in names; hyphens only
 

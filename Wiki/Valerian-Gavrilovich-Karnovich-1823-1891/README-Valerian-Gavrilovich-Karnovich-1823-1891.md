@@ -4,7 +4,7 @@
 
 No portrait of him is held in this folder.
 
-**Valerian Gavrilovich Karnovich** (Russian: Валериан Гаврилович Карнович; 1 April 1823 – 17 April 1891) was a Russian official and courtier. He rose from a cavalry cornet to the rank of Actual State Councillor in the Ministry of State Property, and held the court rank of chamberlain.[1][2] He was the father of [Princess Olga Paley](https://theo-armour.github.io/genealogy/#Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md), and so a great-great-grandfather of [Sergio Pelà](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957-/README-Sergio-Pela-1957-.md).[1][2]
+**Valerian Gavrilovich Karnovich** (Russian: Валериан Гаврилович Карнович; 1 April 1823 – 17 April 1891) was a Russian official and courtier. He rose from a cavalry cornet to the rank of Actual State Councillor in the Ministry of State Property, and held the court rank of chamberlain.[1][2] He was the father of [Princess Olga Paley](https://theo-armour.github.io/genealogy/#Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md), and so a great-great-grandfather of [Sergio Pelà](https://theo-armour.github.io/genealogy/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md).[1][2]
 
 | **Valerian Gavrilovich Karnovich** | |
 | :--- | :--- |
