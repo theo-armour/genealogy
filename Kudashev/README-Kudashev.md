@@ -55,7 +55,7 @@ Anastasia's brothers:
 * [Dmitri Feodorovich Trepov](<../Wiki/Dmitri-Feodorovich-Trepov-1855-1906/README-Dmitri-Feodorovich-Trepov-1855-1906.md>) (1850–1906)
 * [Fyodor Fyodorovich Trepov](../Wiki/Fyodor-Fyodorovich-Trepov-1854-1938/README-Fyodor-Fyodorovich-Trepov-1854-1938.md), junior (1854–1938)
 * [Alexander Fyodorovich Trepov](../Wiki/Alexander-Fyodorovich-Trepov-1862-1928/README-Alexander-Fyodorovich-Trepov-1862-1928.md) (1862–1928) ~ Prime Minister of the Russian Empire
-* [Vladimir Fyodorovich Trepov](<../Wiki/Vladimir Fyodorovich Trepov-1863-1918/README-Vladimir-Fyodorovich-Trepov-1863-1918.md>) (1863–1918)
+* [Vladimir Fyodorovich Trepov](../Wiki/Vladimir-Fyodorovich-Trepov-1863-1918/README-Vladimir-Fyodorovich-Trepov-1863-1918.md) (1863–1918)
 
 [Theo: the house in Poland paced out in a field; Alexander as a claim to fame]
 

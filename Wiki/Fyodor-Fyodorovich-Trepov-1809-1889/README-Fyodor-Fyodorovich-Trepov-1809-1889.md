@@ -53,7 +53,7 @@ He married **[Vera Vasilyevna Lukashevich](https://theo-armour.github.io/genealo
 * **[Dmitri](https://theo-armour.github.io/genealogy/#Wiki/Dmitri-Feodorovich-Trepov-1855-1906/README-Dmitri-Feodorovich-Trepov-1855-1906.md)** (1855–1906), Governor-General of St. Petersburg in 1905.
 * **Yelizaveta** (1858–1920), maid of honour, who married General A. A. Mosolov, head of the chancellery of the Ministry of the Imperial Court.
 * **[Alexander](https://theo-armour.github.io/genealogy/#Wiki/Alexander-Fyodorovich-Trepov-1862-1928/README-Alexander-Fyodorovich-Trepov-1862-1928.md)** (1862–1928), Prime Minister in 1916.
-* **[Vladimir](https://theo-armour.github.io/genealogy/#Wiki/Vladimir%20Fyodorovich%20Trepov-1863-1918/README-Vladimir-Fyodorovich-Trepov-1863-1918.md)** (1863–1918), Governor of Taurida.
+* **[Vladimir](https://theo-armour.github.io/genealogy/#Wiki/Vladimir-Fyodorovich-Trepov-1863-1918/README-Vladimir-Fyodorovich-Trepov-1863-1918.md)** (1863–1918), Governor of Taurida.
 
 ## Residences
 
