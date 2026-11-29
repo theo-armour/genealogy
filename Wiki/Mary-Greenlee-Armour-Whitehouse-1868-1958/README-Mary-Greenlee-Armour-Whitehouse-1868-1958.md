@@ -10,7 +10,7 @@ No portrait of her is held in this folder.
 | :--- | :--- |
 | **Born** | 16 March 1868<br>Chicago, Illinois (year questioned; see Open questions) |
 | **Died** | 16 May 1958 (aged 90)<br>Winter Park, Florida |
-| **Buried** | Green-Wood Cemetery, Brooklyn, New York, according to one family tree |
+| **Buried** | Green-Wood Cemetery, Brooklyn, New York<br>Lot 14912, Section 23 |
 | **Spouse** | [Francis Meredyth Whitehouse](https://theo-armour.github.io/genealogy/#Wiki/Francis-Meredyth-Whitehouse-1848-1938/README-Francis-Meredyth-Whitehouse-1848-1938.md) (1848–1938) |
 | **Children** | Meredyth Whitehouse (see Open questions) |
 | **Parents** | [George Armour](https://theo-armour.github.io/genealogy/#Wiki/George-Armour-1812-1881/README-George-Armour-1812-1881.md) (1812–1881)<br>[Barbara Allison](https://theo-armour.github.io/genealogy/#Wiki/Barbara-Allison-Armour-1826-1898/README-Barbara-Allison-Armour-1826-1898.md) (1826–1898) |
@@ -18,7 +18,7 @@ No portrait of her is held in this folder.
 ## Genealogy
 
 * Geni: <https://www.geni.com/family-tree/index/6000000156285149822>
-* Find a Grave: memorial 57230118 (cited by one tree; not read)
+* Find a Grave: <https://www.findagrave.com/memorial/57230118/mary-whitehouse>
 * Birth: 16 March 1868 ~ Chicago, Cook County, Illinois
 * Death: 16 May 1958 ~ Winter Park, Orange County, Florida
 * Parents: George Armour and Barbara Allison
@@ -41,7 +41,7 @@ A page about the couple's bookplate says that Whitehouse retired in 1893 and tha
 
 She and her husband were frequent guests of her brother Allison Vincent Armour on his research yacht *Utowana*, according to Thomas Barbour's memoir of him.[6]
 
-Her husband died at Winter Park, Florida, on 8 March 1938. When Allison died in March 1941, the Yale *Obituary Record* named his sister, Mrs Francis Meredith Whitehouse of Winter Park, Florida, as his survivor.[3][7] She died at Winter Park on 16 May 1958, according to the family trees, and one tree gives her burial at "Greenwood Heights, Kings County, New York", which is the neighbourhood of Green-Wood Cemetery in Brooklyn, citing Find a Grave memorial 57230118.[1][2][4] Her father-in-law, Bishop Henry John Whitehouse, is also buried at Green-Wood.[3]
+Her husband died at Winter Park, Florida, on 8 March 1938. When Allison died in March 1941, the Yale *Obituary Record* named his sister, Mrs Francis Meredith Whitehouse of Winter Park, Florida, as his survivor.[3][7] She died at Winter Park on 16 May 1958, aged 90, and was buried in Green-Wood Cemetery, Brooklyn, in Lot 14912, Section 23. Her Find a Grave memorial names her "Mary Armour Whitehouse".[1][2][4][10] Her father-in-law, Bishop Henry John Whitehouse, is also buried at Green-Wood.[3]
 
 ## Residences
 
@@ -51,11 +51,11 @@ Her husband died at Winter Park, Florida, on 8 March 1938. When Allison died in 
 
 ## Open questions
 
-* **Her year of birth.** Geni and two Ancestry-based trees give 16 March 1868.[1][2][4] The American Aristocracy website gives 1858–1958.[8] The 1880 census as cited, which lists her as an unmarried daughter at home, fits either date. The 1868 date is the one used here, but no birth record has been seen.
+* **Her year of birth.** Geni, two Ancestry-based trees and her Find a Grave memorial give 16 March 1868; the memorial also gives her age at death as 90.[1][2][4][10] The American Aristocracy website gives 1858–1958.[8] The trees cite the memorial, so they may not be independent of it. The 1880 census as cited, which lists her as an unmarried daughter at home, fits either date. No birth record has been seen, and the memorial's photograph, which may show what is carved on the stone, could not be opened.
 * **Mary or Alice.** The Geni tree also holds an "Alice Whitehouse", daughter of George Armour and Barbara Allison, married to "Frank Whitehouse", with a child "Merideth Whitehouse". MyHeritage lists "Alice Whitehouse" among George Allison Armour's siblings, and his profile page lists "Mary Greenlee and Alice" as his sisters.[1][9] The census-based tree names only Mary. "Alice" is probably a duplicate of Mary, but this has not been proved.[3]
 * **Her child.** Wikipedia's article on her husband names a son, Meredyth; the Geni record for "Merideth Whitehouse" is marked female. No dates are known.[3]
 * **The marriage.** When and where she married Francis Meredyth Whitehouse.
-* **Her burial.** Whether she was buried at Green-Wood beside the Whitehouse family, or in Chicago near her father, whom Wikipedia places in Graceland Cemetery.[5]
+* **Her grave.** Whether Lot 14912 is a Whitehouse family lot, shared with her husband and with Bishop Whitehouse.[3][10]
 
 ## Questions for Theo
 
@@ -74,10 +74,11 @@ Her husband died at Winter Park, Florida, on 8 March 1938. When Allison died in 
 7. "Allison Vincent Armour, B.A. 1884". *Obituary Record of Graduates of Yale University Deceased during the Year 1940–1941* (1942), pp. 23–24. As cited in "Allison Vincent Armour (1863–1941)", biography in this repository.
 8. "Mary (Armour) Whitehouse (1858-1958)". American Aristocracy. <https://americanaristocracy.com/people/mary-greenlee-armour-whitehouse>
 9. MyHeritage GEDCOM export, record for George Allison Armour, which lists "Alice Whitehouse" among his siblings. `GEDCOM-files/2025/2025-08-18-myheritage-armour.ged`
+10. "Mary Armour Whitehouse". Find a Grave memorial 57230118. Gives birth 16 March 1868 (no place); death 16 May 1958, aged 90, Winter Park, Orange County, Florida; burial Green-Wood Cemetery, Greenwood Heights, Kings County, New York, Lot 14912, Section 23. Text read 2026-11-29; the photograph was not seen. <https://www.findagrave.com/memorial/57230118/mary-whitehouse>
 
 ## Further research
 
-* Find a Grave memorial 57230118 and the Green-Wood Cemetery burial register.
+* The photograph on Find a Grave memorial 57230118, and the Green-Wood Cemetery burial register for Lot 14912, Section 23.
 * An obituary in the Winter Park, Orlando, Chicago or Boston papers, May 1958.
 * A record or newspaper announcement of her marriage, probably in Chicago.
 * The 1870 and 1880 census pages, and George Armour's will in the Cook County probate records.
