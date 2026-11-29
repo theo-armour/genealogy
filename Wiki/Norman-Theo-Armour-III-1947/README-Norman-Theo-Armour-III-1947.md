@@ -4,11 +4,11 @@
 
 No portrait of him is held in this folder.
 
-**Norman "Theo" Armour III** (born 1947), known as Theo, is a software developer and the keeper of this family history. In his own summary, he helped China industrialise in the 1980s, helped the world move from paper to digital in the 1990s, and in the 2000s was a pioneer of 3D on the web. He is the son of [Norman Armour Jr](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Jr-1920-1978/README-Norman-Armour-Jr-1920-1978.md) and [Cynthia Sewall Burrage](https://theo-armour.github.io/genealogy/#Wiki/Cynthia-Burrage-Hovey-1921-1983/README-Cynthia-Burrage-Hovey-1921-1983.md), and the third Norman Armour in a line that begins with his grandfather, the diplomat [Norman Armour Sr](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Sr-1887-1982/README-Norman-Armour-Sr-1887-1982.md).[1][2]
+**Norman "Theo" Armour III** (born 1947 in Boston, Massachusetts), known as Theo, is a software developer and the keeper of this family history. In his own summary, he helped China industrialise in the 1980s, helped the world move from paper to digital in the 1990s, and in the 2000s was a pioneer of 3D on the web. He is the son of [Norman Armour Jr](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Jr-1920-1978/README-Norman-Armour-Jr-1920-1978.md) and [Cynthia Sewall Burrage](https://theo-armour.github.io/genealogy/#Wiki/Cynthia-Burrage-Hovey-1921-1983/README-Cynthia-Burrage-Hovey-1921-1983.md), and the third Norman Armour in a line that begins with his grandfather, the diplomat [Norman Armour Sr](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Sr-1887-1982/README-Norman-Armour-Sr-1887-1982.md).[1][2]
 
 | **Norman "Theo" Armour III** | |
 | :--- | :--- |
-| **Born** | 1947 |
+| **Born** | 1947<br>Boston, Massachusetts |
 | **Known as** | Theo |
 | **Occupation** | Software developer; consultant |
 | **Children** | Three daughters |
@@ -17,7 +17,7 @@ No portrait of him is held in this folder.
 ## Genealogy
 
 * Geni: <https://www.geni.com/family-tree/index/6000000004118029730>
-* Birth: 1947 (full date and place to be added)
+* Birth: 1947 ~ Boston, Massachusetts (year only, by Theo's choice)[4]
 * Parents: [Norman Armour Jr](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Jr-1920-1978/README-Norman-Armour-Jr-1920-1978.md) and [Cynthia Sewall Burrage](https://theo-armour.github.io/genealogy/#Wiki/Cynthia-Burrage-Hovey-1921-1983/README-Cynthia-Burrage-Hovey-1921-1983.md), who later married Hovey
 * Paternal grandparents: [Norman Armour Sr](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Sr-1887-1982/README-Norman-Armour-Sr-1887-1982.md) and Princess [Maria Sergeyevna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md)
 * Maternal grandparents: [Albert Cameron Burrage Jr](https://theo-armour.github.io/genealogy/#Wiki/Albert-Cameron-Burrage-Jr-1886-1978/README-Albert-Cameron-Burrage-Jr-1886-1978.md) and [Anne Bell Shirk](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md)
@@ -92,6 +92,7 @@ According to the Geni chart, Theo descends from John Howland, a passenger on the
 1. Geni, profile of Norman "Theo" Armour III and the chart of his descent from John Howland, created 2025-11-23. <https://www.geni.com/family-tree/index/6000000004118029730>
 2. Theo Armour, notes on his own life, written 2023.
 3. *GEDCOM Viewer*, <https://theo-armour.github.io/gedcom-viewer/>, and the master tree `GEDCOM-files/armour-genealogy.ged` in this repository.
+4. Theo Armour, 2026-11-29, confirming the place given in the MyHeritage GEDCOM export (`GEDCOM-files/2025/2025-08-18-myheritage-armour.ged`).
 
 ## Research Notes
 
@@ -99,7 +100,7 @@ According to the Geni chart, Theo descends from John Howland, a passenger on the
 
 * Lead paragraph, information table, references and open questions added; links changed to full site addresses, as on the other pages
 * The GEDCOM Viewer added to Works
-* The master tree's citation for this page pointed to `Norman-Theo-Armour-III-1947.md`; corrected to `README-Norman-Theo-Armour-III-1947.md`
+* The master tree's citation for this page left out the `README-` at the start of the file name; corrected
 
 ### 2026-08-07 ~ Page filled in
 
