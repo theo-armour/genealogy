@@ -14,7 +14,7 @@
 | **Died** | 13 June 1881 (aged 69; see Open questions)<br>Brighton, England |
 | **Occupation** | Wheelwright; canal and railroad contractor; grain-elevator proprietor |
 | **Spouse** | [Barbara Allison](https://theo-armour.github.io/genealogy/#Wiki/Barbara-Allison-Armour-1826-1898/README-Barbara-Allison-Armour-1826-1898.md) (married 28 or 29 August 1850; see Open questions) |
-| **Children** | John William (1851–1865)<br>[George Allison](https://theo-armour.github.io/genealogy/#Wiki/George-Allison-Armour-1856-1936/README-George-Allison-Armour-1856-1936.md) (1856–1936)<br>William (1858–1888)<br>[Allison Vincent](https://theo-armour.github.io/genealogy/#Wiki/Allison-Vincent-Armour-1863-1941/README-Allison-Vincent-Armour-1863-1941.md) (1863–1941)<br>Mary Greenlee, Mrs Francis Meredyth Whitehouse (1868–1958) |
+| **Children** | John William (1851–1865)<br>[George Allison](https://theo-armour.github.io/genealogy/#Wiki/George-Allison-Armour-1856-1936/README-George-Allison-Armour-1856-1936.md) (1856–1936)<br>William (1858–1888)<br>[Allison Vincent](https://theo-armour.github.io/genealogy/#Wiki/Allison-Vincent-Armour-1863-1941/README-Allison-Vincent-Armour-1863-1941.md) (1863–1941)<br>[Mary Greenlee](https://theo-armour.github.io/genealogy/#Wiki/Mary-Greenlee-Armour-Whitehouse-1868-1958/README-Mary-Greenlee-Armour-Whitehouse-1868-1958.md), Mrs Francis Meredyth Whitehouse (1868–1958) |
 | **Parents** | Archibald Armour (1782–1828) and Ann Greenlees (1785–1859), according to the family trees (see Open questions) |
 
 ## Family and early life
@@ -67,7 +67,7 @@ The same article, citing the 1881 *Tribune* obituary, says that the only politic
 
 He married Barbara Allison in Illinois in August 1850.[11][12] She was born in Scotland in May 1826; the Yale obituary of their son Allison calls her the "daughter of William Allison of Millbank, Scotland, and Chicago".[10][11][12]
 
-Five children are named in the family trees: John William (born October 1851; died 13 May 1865); George Allison (27 March 1856 – 8 June 1936); William (27 December 1858 – 21 May 1888); Allison Vincent (18 March 1863 – 6 March 1941); and Mary Greenlee (16 March 1868 – 16 May 1958), who married the Chicago architect [Francis Meredyth Whitehouse](https://theo-armour.github.io/genealogy/#Wiki/Francis-Meredyth-Whitehouse-1848-1938/README-Francis-Meredyth-Whitehouse-1848-1938.md).[10][11][12] The Wikipedia article says that G. P. A. Healy painted a portrait of John William, and that Lawrence Alma-Tadema painted Barbara in London in 1865.[2]
+Five children are named in the family trees: John William (born October 1851; died 13 May 1865); George Allison (27 March 1856 – 8 June 1936); William (27 December 1858 – 21 May 1888); Allison Vincent (18 March 1863 – 6 March 1941); and [Mary Greenlee](https://theo-armour.github.io/genealogy/#Wiki/Mary-Greenlee-Armour-Whitehouse-1868-1958/README-Mary-Greenlee-Armour-Whitehouse-1868-1958.md) (16 March 1868 – 16 May 1958), who married the Chicago architect [Francis Meredyth Whitehouse](https://theo-armour.github.io/genealogy/#Wiki/Francis-Meredyth-Whitehouse-1848-1938/README-Francis-Meredyth-Whitehouse-1848-1938.md).[10][11][12] The Wikipedia article says that G. P. A. Healy painted a portrait of John William, and that Lawrence Alma-Tadema painted Barbara in London in 1865.[2]
 
 ## Death and memorial
 

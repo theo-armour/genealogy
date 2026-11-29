@@ -24,7 +24,7 @@ No portrait of him is held in this folder.
 
 George Allison Armour was born in Chicago on 27 March 1856. He gave that date and place himself, on oath, in a passport application of January 1920, and the family trees agree.[1][9][12][13] He was the second son of George Armour, a Scottish-born contractor and grain-elevator proprietor, and Barbara Allison.[1][9][12]
 
-His elder brother John William died in 1865. His younger brothers were William (1858–1888) and [Allison Vincent Armour](https://theo-armour.github.io/genealogy/#Wiki/Allison-Vincent-Armour-1863-1941/README-Allison-Vincent-Armour-1863-1941.md) (1863–1941), the yachtsman and patron of scientific expeditions, and his sister was Mary Greenlee (1868–1958), who married the architect [Francis Meredyth Whitehouse](https://theo-armour.github.io/genealogy/#Wiki/Francis-Meredyth-Whitehouse-1848-1938/README-Francis-Meredyth-Whitehouse-1848-1938.md).[12][13]
+His elder brother John William died in 1865. His younger brothers were William (1858–1888) and [Allison Vincent Armour](https://theo-armour.github.io/genealogy/#Wiki/Allison-Vincent-Armour-1863-1941/README-Allison-Vincent-Armour-1863-1941.md) (1863–1941), the yachtsman and patron of scientific expeditions, and his sister was [Mary Greenlee](https://theo-armour.github.io/genealogy/#Wiki/Mary-Greenlee-Armour-Whitehouse-1868-1958/README-Mary-Greenlee-Armour-Whitehouse-1868-1958.md) (1868–1958), who married the architect [Francis Meredyth Whitehouse](https://theo-armour.github.io/genealogy/#Wiki/Francis-Meredyth-Whitehouse-1848-1938/README-Francis-Meredyth-Whitehouse-1848-1938.md).[12][13]
 
 Two family trees cite the 1860 census for the household at Waukegan, Lake County, Illinois, and the 1870 census in the First Ward of Chicago.[13]
 

@@ -6,14 +6,14 @@
 
 | `Francis_M._Whitehouse_architect.jpg` | Francis M. Whitehouse. Head-and-shoulders photograph of a man in profile facing left, with grey hair and side-whiskers, in a dark jacket and a patterned waistcoat or shirt. The copy shows blotches of colour and appears to have been colourised from a black-and-white original. Undated. | Source not recorded. The file has the same name as the lead image of the Wikipedia article, which gives no photographer or source.[1] |
 
-**Francis Meredyth Whitehouse** (2 October 1848 – 8 March 1938), who practised as F. M. Whitehouse, was a Chicago architect. A son of the second Episcopal Bishop of Illinois, he was the junior partner of Edward J. Burling in the firm of Burling & Whitehouse, which built churches, commercial buildings and some of the large houses of Chicago in the 1880s, and he is credited with the Church of the Epiphany and with Festival Hall at the World's Columbian Exposition of 1893.[1][2][3][4] He married Mary Greenlee Armour, a daughter of [George Armour](https://theo-armour.github.io/genealogy/#Wiki/George-Armour-1812-1881/README-George-Armour-1812-1881.md) and a sister of Theo Armour's great-grandfather [George Allison Armour](https://theo-armour.github.io/genealogy/#Wiki/George-Allison-Armour-1856-1936/README-George-Allison-Armour-1856-1936.md); he was therefore Theo Armour's great-great-uncle by marriage, and not a blood relation.[5][6][7][8]
+**Francis Meredyth Whitehouse** (2 October 1848 – 8 March 1938), who practised as F. M. Whitehouse, was a Chicago architect. A son of the second Episcopal Bishop of Illinois, he was the junior partner of Edward J. Burling in the firm of Burling & Whitehouse, which built churches, commercial buildings and some of the large houses of Chicago in the 1880s, and he is credited with the Church of the Epiphany and with Festival Hall at the World's Columbian Exposition of 1893.[1][2][3][4] He married [Mary Greenlee Armour](https://theo-armour.github.io/genealogy/#Wiki/Mary-Greenlee-Armour-Whitehouse-1868-1958/README-Mary-Greenlee-Armour-Whitehouse-1868-1958.md), a daughter of [George Armour](https://theo-armour.github.io/genealogy/#Wiki/George-Armour-1812-1881/README-George-Armour-1812-1881.md) and a sister of Theo Armour's great-grandfather [George Allison Armour](https://theo-armour.github.io/genealogy/#Wiki/George-Allison-Armour-1856-1936/README-George-Allison-Armour-1856-1936.md); he was therefore Theo Armour's great-great-uncle by marriage, and not a blood relation.[5][6][7][8]
 
 | **Francis Meredyth Whitehouse** | |
 | :--- | :--- |
 | **Born** | 2 October 1848<br>New York City |
 | **Died** | 8 March 1938 (aged 89)<br>Winter Park, Florida |
 | **Occupation** | Architect (Burling & Whitehouse; F. M. Whitehouse) |
-| **Spouse** | Mary Greenlee Armour (died 1958; see Open questions for her year of birth) |
+| **Spouse** | [Mary Greenlee Armour](https://theo-armour.github.io/genealogy/#Wiki/Mary-Greenlee-Armour-Whitehouse-1868-1958/README-Mary-Greenlee-Armour-Whitehouse-1868-1958.md) (died 1958; see Open questions for her year of birth) |
 | **Children** | Meredyth Whitehouse (see Open questions) |
 | **Parents** | Rt. Rev. Henry John Whitehouse (1803–1874)<br>Evelina Harriet Bruen (1806–1864) |
 

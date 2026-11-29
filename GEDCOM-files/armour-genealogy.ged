@@ -1258,13 +1258,20 @@
 1 SEX F
 1 BIRT
 2 DATE 16 MAR 1868
+2 PLAC Chicago, Illinois, USA
+2 NOTE From the family trees. The American Aristocracy website gives 1858.
 1 DEAT
 2 DATE 16 MAY 1958
+2 PLAC Winter Park, Florida, USA
+1 BURI
+2 PLAC Green-Wood Cemetery, Brooklyn, New York, USA
+2 NOTE One family tree, citing Find a Grave memorial 57230118 (not read).
 1 FAMC @F08@
 1 FAMS @F28@
-1 NOTE Connector: no Wiki page. Dates from the family trees, cited in George Armour's biography; her year of birth is questioned in Francis Meredyth Whitehouse's.
+1 REFN Mary-Greenlee-Armour-Whitehouse-1868-1958
+2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/George-Armour-1812-1881/README-George-Armour-1812-1881.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Mary-Greenlee-Armour-Whitehouse-1868-1958/README-Mary-Greenlee-Armour-Whitehouse-1868-1958.md
 0 @C02@ INDI
 1 NAME Eliza /Carlton/
 2 GIVN Eliza

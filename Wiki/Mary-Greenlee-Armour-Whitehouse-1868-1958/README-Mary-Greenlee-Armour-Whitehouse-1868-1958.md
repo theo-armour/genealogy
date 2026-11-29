@@ -1,0 +1,86 @@
+# Mary Greenlee Armour Whitehouse (1868–1958)
+
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Mary-Greenlee-Armour-Whitehouse-1868-1958)
+
+No portrait of her is held in this folder.
+
+**Mary Greenlee Armour Whitehouse** (16 March 1868 – 16 May 1958) was the youngest child and only daughter named in the family trees of the Chicago grain merchant [George Armour](https://theo-armour.github.io/genealogy/#Wiki/George-Armour-1812-1881/README-George-Armour-1812-1881.md) and [Barbara Allison Armour](https://theo-armour.github.io/genealogy/#Wiki/Barbara-Allison-Armour-1826-1898/README-Barbara-Allison-Armour-1826-1898.md). She married the Chicago architect [Francis Meredyth Whitehouse](https://theo-armour.github.io/genealogy/#Wiki/Francis-Meredyth-Whitehouse-1848-1938/README-Francis-Meredyth-Whitehouse-1848-1938.md), and they lived at Manchester-by-the-Sea, Massachusetts, and later at Winter Park, Florida. She was a sister of Theo Armour's great-grandfather [George Allison Armour](https://theo-armour.github.io/genealogy/#Wiki/George-Allison-Armour-1856-1936/README-George-Allison-Armour-1856-1936.md), and so Theo Armour's great-great-aunt.[1][2][3][4]
+
+| **Mary Greenlee Armour Whitehouse** | |
+| :--- | :--- |
+| **Born** | 16 March 1868<br>Chicago, Illinois (year questioned; see Open questions) |
+| **Died** | 16 May 1958 (aged 90)<br>Winter Park, Florida |
+| **Buried** | Green-Wood Cemetery, Brooklyn, New York, according to one family tree |
+| **Spouse** | [Francis Meredyth Whitehouse](https://theo-armour.github.io/genealogy/#Wiki/Francis-Meredyth-Whitehouse-1848-1938/README-Francis-Meredyth-Whitehouse-1848-1938.md) (1848–1938) |
+| **Children** | Meredyth Whitehouse (see Open questions) |
+| **Parents** | [George Armour](https://theo-armour.github.io/genealogy/#Wiki/George-Armour-1812-1881/README-George-Armour-1812-1881.md) (1812–1881)<br>[Barbara Allison](https://theo-armour.github.io/genealogy/#Wiki/Barbara-Allison-Armour-1826-1898/README-Barbara-Allison-Armour-1826-1898.md) (1826–1898) |
+
+## Genealogy
+
+* Geni: <https://www.geni.com/family-tree/index/6000000156285149822>
+* Find a Grave: memorial 57230118 (cited by one tree; not read)
+* Birth: 16 March 1868 ~ Chicago, Cook County, Illinois
+* Death: 16 May 1958 ~ Winter Park, Orange County, Florida
+* Parents: George Armour and Barbara Allison
+* Partner: Francis Meredyth Whitehouse
+* Siblings: John William (1851–1865), George Allison (1856–1936), William (1858–1888), Allison Vincent (1863–1941)
+
+## Names and Spellings
+
+* Mary Greenlee Armour; Mary Greenlee Whitehouse; Mary Armour Whitehouse; Mrs Francis Meredyth Whitehouse; Mrs Francis Meredith Whitehouse (Yale *Obituary Record*)
+* Her middle name is a family surname: the trees give George Armour's mother as Ann Greenlees, and Harvey's history of the Argyle Settlement names his uncle John Greenlee. That she was named for them is likely but not recorded.[5]
+* "Alice Whitehouse", in the Geni and MyHeritage trees, may be the same person (see Open questions).
+
+## Life
+
+The family trees give her birth as 16 March 1868 in Chicago, the fifth of the five children of George Armour and Barbara Allison.[1][2][4] One tree cites the 1870 census, which lists her "At Home" in her father's household in Chicago Ward 1, and the 1880 census, which lists her in Chicago as a daughter of the head of the house, single.[4] None of these census pages has been seen directly. Her father died at Brighton, England, in June 1881, when she was thirteen if the 1868 date is right; the same tree cites a Cook County "Record of Wills, 1879–1928" for her, which has not been seen.[1][4]
+
+She married Francis Meredyth Whitehouse, the junior partner of the Chicago firm of Burling & Whitehouse. No record or announcement of the marriage has been seen, and its date is not known. *Industrial Chicago* (1891) credits Whitehouse with a "George Armour" residence in Chicago, which links his practice to her family.[3]
+
+A page about the couple's bookplate says that Whitehouse retired in 1893 and that he and Mary refurbished the Cove Farm estate at Manchester-by-the-Sea, Massachusetts, and then built their own estate, Crowhurst, on the neighbouring property. The same page says that Mary gave the bookplate to the West Chicago Public Library in 1922.[3]
+
+She and her husband were frequent guests of her brother Allison Vincent Armour on his research yacht *Utowana*, according to Thomas Barbour's memoir of him.[6]
+
+Her husband died at Winter Park, Florida, on 8 March 1938. When Allison died in March 1941, the Yale *Obituary Record* named his sister, Mrs Francis Meredith Whitehouse of Winter Park, Florida, as his survivor.[3][7] She died at Winter Park on 16 May 1958, according to the family trees, and one tree gives her burial at "Greenwood Heights, Kings County, New York", which is the neighbourhood of Green-Wood Cemetery in Brooklyn, citing Find a Grave memorial 57230118.[1][2][4] Her father-in-law, Bishop Henry John Whitehouse, is also buried at Green-Wood.[3]
+
+## Residences
+
+* **Chicago, Illinois.** Born there; in her parents' household in 1870 and 1880.[4]
+* **Manchester-by-the-Sea, Massachusetts.** Cove Farm, and then "Crowhurst" on the neighbouring property.[3]
+* **Winter Park, Florida**, by 1938, and where she died in 1958.[3][7]
+
+## Open questions
+
+* **Her year of birth.** Geni and two Ancestry-based trees give 16 March 1868.[1][2][4] The American Aristocracy website gives 1858–1958.[8] The 1880 census as cited, which lists her as an unmarried daughter at home, fits either date. The 1868 date is the one used here, but no birth record has been seen.
+* **Mary or Alice.** The Geni tree also holds an "Alice Whitehouse", daughter of George Armour and Barbara Allison, married to "Frank Whitehouse", with a child "Merideth Whitehouse". MyHeritage lists "Alice Whitehouse" among George Allison Armour's siblings, and his profile page lists "Mary Greenlee and Alice" as his sisters.[1][9] The census-based tree names only Mary. "Alice" is probably a duplicate of Mary, but this has not been proved.[3]
+* **Her child.** Wikipedia's article on her husband names a son, Meredyth; the Geni record for "Merideth Whitehouse" is marked female. No dates are known.[3]
+* **The marriage.** When and where she married Francis Meredyth Whitehouse.
+* **Her burial.** Whether she was buried at Green-Wood beside the Whitehouse family, or in Chicago near her father, whom Wikipedia places in Graceland Cemetery.[5]
+
+## Questions for Theo
+
+* Was Mary born in 1858 or 1868?
+* Was she ever called Alice?
+* Is anything known in the family about her, her son or daughter Meredyth, or the Whitehouses at Manchester-by-the-Sea and Winter Park?
+
+## References
+
+1. Geni GEDCOM export, records for Mary Greenlee Armour (geni:6000000156285149822), married name Whitehouse, which cites the FamilySearch Family Tree through MyHeritage; Alice Whitehouse (geni:364469281720003339); Frank Whitehouse (geni:3967274353610044153); and Merideth Whitehouse (geni:3967276657350123228). `GEDCOM-files/2025/2025-08-18-export-geni/export-BloodTree.ged`
+2. Carley Armour family tree, an Ancestry export, record for Mary Greenlee Armour in the family of George Armour and Barbara Allison. `GEDCOM-files/2025/2025-08-23-carley-armour-family-tree.ged`
+3. "Francis Meredyth Whitehouse (1848–1938)". Biography in this repository, citing *Industrial Chicago* (1891), the Wikipedia articles "Francis M. Whitehouse" and "Henry John Whitehouse", the bookplate page on the Robert Strong Woodward website and the family trees. [README-Francis-Meredyth-Whitehouse-1848-1938.md](https://theo-armour.github.io/genealogy/#Wiki/Francis-Meredyth-Whitehouse-1848-1938/README-Francis-Meredyth-Whitehouse-1848-1938.md)
+4. Ancestry- and FamilySearch-derived family tree, record for Mary Greenlee Armour in the family of George Armour Sr and Barbara Allison. Cites the 1870 census (Chicago Ward 1, roll M593_198, page 1A), the 1880 census (Chicago, roll 185, page 367c, enumeration district 014), Cook County Record of Wills, 1879–1928, and Find a Grave memorial 57230118. None of these records has been seen directly. `GEDCOM-files/2025/2025-08-28-matthew-family-tree.ged`
+5. "George Armour (1812–1881)". Biography in this repository, citing the family trees, Harvey, *The Argyle Settlement in History and Story* (1924), and the Wikipedia article "George Armour". [README-George-Armour-1812-1881.md](https://theo-armour.github.io/genealogy/#Wiki/George-Armour-1812-1881/README-George-Armour-1812-1881.md)
+6. Barbour, Thomas. *Allison Armour and the Utowana*. Cambridge, Massachusetts: privately printed, 1945. As cited in "Allison Vincent Armour (1863–1941)", biography in this repository. [README-Allison-Vincent-Armour-1863-1941.md](https://theo-armour.github.io/genealogy/#Wiki/Allison-Vincent-Armour-1863-1941/README-Allison-Vincent-Armour-1863-1941.md)
+7. "Allison Vincent Armour, B.A. 1884". *Obituary Record of Graduates of Yale University Deceased during the Year 1940–1941* (1942), pp. 23–24. As cited in "Allison Vincent Armour (1863–1941)", biography in this repository.
+8. "Mary (Armour) Whitehouse (1858-1958)". American Aristocracy. <https://americanaristocracy.com/people/mary-greenlee-armour-whitehouse>
+9. MyHeritage GEDCOM export, record for George Allison Armour, which lists "Alice Whitehouse" among his siblings. `GEDCOM-files/2025/2025-08-18-myheritage-armour.ged`
+
+## Further research
+
+* Find a Grave memorial 57230118 and the Green-Wood Cemetery burial register.
+* An obituary in the Winter Park, Orlando, Chicago or Boston papers, May 1958.
+* A record or newspaper announcement of her marriage, probably in Chicago.
+* The 1870 and 1880 census pages, and George Armour's will in the Cook County probate records.
+* Her will or probate, 1958, in Orange County, Florida.
+
+## My Comments
