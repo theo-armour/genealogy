@@ -4,7 +4,9 @@
 
 _**2026-11-29** Updated biography and genealogy information. Unfortunately, this bio feels is if it's the story of somebody else. Needs much fixing. When will I ever have the time? ;-) - Theo_
 
-No portrait of him is held in this folder. His own "About" page has one.[6]
+![Theo Armour](images/theo-armour.jpg)
+
+| `theo-armour.jpg` | Theo Armour. Close-up colour photograph: white hair and beard, round rimless glasses, a denim jacket over a checked shirt. The original file is named `2024-01-01-theo.jpg`. | His own "About" page[6] |
 
 **Norman "Theo" Armour III** (born 1947 in Boston, Massachusetts), known as Theo, is an architect by training, a software developer and the keeper of this family history. A Chartered Architect who practised in London and Hong Kong, he founded the computer-aided design consultancy CAD-Asia in Hong Kong in the 1980s, was a program manager for AutoCAD at Autodesk in the 1990s, and has since worked on 3D on the web with Three.js and on free and open-source tools for architects and engineers. In his own summary, he helped China industrialise in the 1980s, helped the world move from paper to digital in the 1990s, and in the 2000s was a pioneer of 3D on the web. He is the son of [Norman Armour Jr](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Jr-1920-1978/README-Norman-Armour-Jr-1920-1978.md) and [Cynthia Sewall Burrage](https://theo-armour.github.io/genealogy/#Wiki/Cynthia-Burrage-Hovey-1921-1983/README-Cynthia-Burrage-Hovey-1921-1983.md), and the third Norman Armour in a line that begins with his grandfather, the diplomat [Norman Armour Sr](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Sr-1887-1982/README-Norman-Armour-Sr-1887-1982.md).[1][2][6]
 

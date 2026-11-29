@@ -25,6 +25,7 @@ Every connector in the master tree now has a page, working with Claude.
 * **Copse Hill.** The owner of The Old Stables at Copse Hill, Upper Slaughter, Gloucestershire, wrote to say that Francis and Mary Whitehouse lived at Copse Hill around 1899 to 1902. A web search had found nothing of them in England.
 * **My own page rewritten** in the style of the others, with the GEDCOM Viewer added to my works. The master tree's link to it was missing `README-`.
 * **No trailing hyphen for the living.** The folders of living people now end with the birth year: `Allison-Armour-1951`, `Norman-Theo-Armour-III-1947` and `Sergio-Pela-1957`. Links, the master tree, the viewer's list and the naming rules all follow.
+* **My portrait.** The photo from my About page is now on my page, as `images/theo-armour.jpg`, and in the GEDCOM Viewer.
 
 ## 2026-11-22
 
