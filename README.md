@@ -1,5 +1,13 @@
 # [Theo Armour / Genealogy]( https://github.com/theo-armour/genealogy/tree/main )
 
+## 📖 About this repository
+
+This is my genealogy repository. It holds information about my family lineage and related genealogical data. All this data and the tools are public and open source. I hope you will use these ideas and methods to help you better understand where you come from.
+
+The primary folder is [Wiki](Wiki/README.md). Following the principles of Wikipedia article organization, each person has their own folder. Inside it is their biography, named `README-` plus the folder name. There are 66 so far, covering my ancestors back to my great-great-grandparents and Sergio Pelà's line back to his. Each biography opens with a 🌳 "See in the GEDCOM Viewer" link that opens the viewer on that person. The conventions are in the [Genealogy Reference Manual](Wiki/0-genealgy-reference-manual.md).
+
+The [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) shows my master tree, [armour-genealogy.ged](GEDCOM-files/armour-genealogy.ged), a GEDCOM file I keep by hand. It has one person for each Wiki biography plus the few needed to connect them, and in the viewer each person links back to their biography. More in the [GEDCOM Files read me](GEDCOM-files/README.md).
+
 ## 🌳 My ancestors at a glance
 
 [![A fan chart of Theo Armour's ancestors back to his great-great-grandparents](GEDCOM-files/theo-armour-ancestors-fan.png)](https://theo-armour.github.io/gedcom-viewer/#wiki=Norman-Theo-Armour-III-1947-&layout=fan)
@@ -26,13 +34,7 @@ Four colors for my four grandparents' lines: Armour, Kudashev, Burrage and Shirk
 | :---: | :---: | :---: | :---: |
 | **Prince Nikolay Kudashev**<br>1784–1813<br>general of the Napoleonic Wars | **Albert Cameron Burrage**<br>1859–1931<br>copper and orchids | **Anne Bell Burrage**<br>1893–1983<br>gardener | **James W. Shirk**<br>1832–1873<br>gunboat captain at Shiloh |
 
-## 📖 About this repository
 
-This is my genealogy repository. It holds information about my family lineage and related genealogical data. All this data and the tools are public and open source. I hope you will use these ideas and methods to help you better understand where you come from.
-
-The primary folder is [Wiki](Wiki/README.md). Following the principles of Wikipedia article organization, each person has their own folder. Inside it is their biography, named `README-` plus the folder name. There are 66 so far, covering my ancestors back to my great-great-grandparents and Sergio Pelà's line back to his. Each biography opens with a 🌳 "See in the GEDCOM Viewer" link that opens the viewer on that person. The conventions are in the [Genealogy Reference Manual](Wiki/0-genealgy-reference-manual.md).
-
-The [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) shows my master tree, [armour-genealogy.ged](GEDCOM-files/armour-genealogy.ged), a GEDCOM file I keep by hand. It has one person for each Wiki biography plus the few needed to connect them, and in the viewer each person links back to their biography. More in the [GEDCOM Files read me](GEDCOM-files/README.md).
 
 ### 🧬 What's a GEDCOM file?
 
