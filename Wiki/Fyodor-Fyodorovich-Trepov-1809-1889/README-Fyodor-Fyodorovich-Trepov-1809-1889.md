@@ -17,7 +17,7 @@
 | **Service** | Imperial Russian Army; Corps of Gendarmes; police |
 | **Rank** | General of cavalry (1878); adjutant general (1867) |
 | **Offices** | Chief of police, Warsaw (1860–1861)<br>Police-master general, Kingdom of Poland (1863–1866)<br>Chief of police, St. Petersburg (1866–1873)<br>City governor of St. Petersburg (1873–1878) |
-| **Spouse** | Vera Vasilyevna Lukashevich (1817 or 1821 – 1866) |
+| **Spouse** | [Vera Vasilyevna Lukashevich](https://theo-armour.github.io/genealogy/#Wiki/Vera-Vasilyevna-Lukashevich-Trepova-1821-1866/README-Vera-Vasilyevna-Lukashevich-Trepova-1821-1866.md) (1817 or 1821 – 1866) |
 | **Children** | Anastasia, Yevgenia, Yulia, Sofia, Fyodor, Dmitri, Yelizaveta, Alexander, Vladimir |
 
 ## Genealogy
@@ -43,7 +43,7 @@ On 25 July (6 August) 1877 Trepov ordered the flogging of an imprisoned populist
 
 ## Family
 
-He married **Vera Vasilyevna Lukashevich** (1817 or 1821 – 1866). They had nine children:[1][2]
+He married **[Vera Vasilyevna Lukashevich](https://theo-armour.github.io/genealogy/#Wiki/Vera-Vasilyevna-Lukashevich-Trepova-1821-1866/README-Vera-Vasilyevna-Lukashevich-Trepova-1821-1866.md)** (1817 or 1821 – 1866). They had nine children:[1][2]
 
 * **[Anastasia](https://theo-armour.github.io/genealogy/#Wiki/Anastasia-Fyodorovna-Trepova-1849-1940/README-Anastasia-Fyodorovna-Trepova-1849-1940.md)** (1849–1940), who married [Count Maximilian von Nieroth](https://theo-armour.github.io/genealogy/#Wiki/Maximilian-Carl-Benedict-von-Nieroth-1846-1914/README-Maximilian-Carl-Benedict-von-Nieroth-1846-1914.md).
 * **Yevgenia** (born 1850), married name Albertova.

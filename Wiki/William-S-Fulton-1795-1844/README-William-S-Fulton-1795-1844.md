@@ -13,13 +13,13 @@
 | **Born** | 2 June 1795<br>Cecil County, Maryland |
 | **Died** | 15 August 1844 (aged 49)<br>"Rosewood", Little Rock, Arkansas |
 | **Occupation** | Lawyer; county judge in Alabama; Secretary and Governor of Arkansas Territory; United States senator |
-| **Spouse** | Matilda Frances Nowland (married 9 February 1823 at Florence, Alabama) (see Open questions for the name) |
+| **Spouse** | [Matilda Frances Nowland](https://theo-armour.github.io/genealogy/#Wiki/Matilda-Frances-Nowland-Fulton-1803-1879/README-Matilda-Frances-Nowland-Fulton-1803-1879.md) (married 9 February 1823 at Florence, Alabama) (see Open questions for the name) |
 | **Children** | Elizabeth Rebecca (Mrs Moorhead Wright), [Sophia](https://theo-armour.github.io/genealogy/#Wiki/Sophia-Fulton-Watkins-1830-1865/README-Sophia-Fulton-Watkins-1830-1865.md) (Mrs James M. Curran, later Mrs [George C. Watkins](https://theo-armour.github.io/genealogy/#Wiki/George-Claiborne-Watkins-1815-1872/README-George-Claiborne-Watkins-1815-1872.md)), Ida (Mrs William Hunter), and five others who died young (see Open questions) |
-| **Parents** | [David Fulton](https://theo-armour.github.io/genealogy/#Wiki/David-Fulton-1771-1843/README-David-Fulton-1771-1843.md) (1771–1843)<br>Elizabeth Savin |
+| **Parents** | [David Fulton](https://theo-armour.github.io/genealogy/#Wiki/David-Fulton-1771-1843/README-David-Fulton-1771-1843.md) (1771–1843)<br>[Elizabeth Savin](https://theo-armour.github.io/genealogy/#Wiki/Elizabeth-Savin-Fulton-1764-1829/README-Elizabeth-Savin-Fulton-1764-1829.md) |
 
 ## Family and education
 
-William Savin Fulton was born in Cecil County, on the Eastern Shore of Maryland, on 2 June 1795.[2][3][4] His father, [David Fulton](https://theo-armour.github.io/genealogy/#Wiki/David-Fulton-1771-1843/README-David-Fulton-1771-1843.md), was born in Ireland and came to Maryland as a young man; his mother, Elizabeth Savin, was a native of Maryland.[2][3] A parish history of 1900 names two sons and a daughter of the marriage who were later "well-known citizens" of Little Rock: William, Dr John Fulton and Jane.[5]
+William Savin Fulton was born in Cecil County, on the Eastern Shore of Maryland, on 2 June 1795.[2][3][4] His father, [David Fulton](https://theo-armour.github.io/genealogy/#Wiki/David-Fulton-1771-1843/README-David-Fulton-1771-1843.md), was born in Ireland and came to Maryland as a young man; his mother, [Elizabeth Savin](https://theo-armour.github.io/genealogy/#Wiki/Elizabeth-Savin-Fulton-1764-1829/README-Elizabeth-Savin-Fulton-1764-1829.md), was a native of Maryland.[2][3] A parish history of 1900 names two sons and a daughter of the marriage who were later "well-known citizens" of Little Rock: William, Dr John Fulton and Jane.[5]
 
 John Hallum's history of Arkansas (1887) prints an extract from Fulton's own diary, lent by his daughter Elizabeth Wright. In it Fulton says that he became a pupil of the Rev. Samuel Knox on 2 February 1804, graduated from Baltimore College in September 1813, and began to read law under William Pinkney in November 1813.[2] The Encyclopedia of Arkansas attributes his formal education to "his mother's wealth".[3]
 
@@ -35,7 +35,7 @@ Fulton wrote that he "moved from Baltimore in 1815" and entered Felix Grundy's l
 
 Fulton moved to Florence, Lauderdale County, Alabama, in June 1820. He was licensed to practise law in Alabama in June 1821 and at the same time was elected by the state legislature judge of the county court of Lauderdale County; he first presided in January 1822, in a temporary court-house at Florence. He also wrote the editorials of the *Florence Gazette* from October 1821.[2]
 
-On 9 February 1823, at Florence, he married Matilda Frances Nowland.[4][9] The Encyclopedia of Arkansas describes her as his first cousin, and Hallum says her mother was a Savin.[2][3] On 4 April 1823 Jackson wrote to him from the Hermitage with advice for a newly married man: the one rule to adopt was "to learn to live within your means".[2]
+On 9 February 1823, at Florence, he married [Matilda Frances Nowland](https://theo-armour.github.io/genealogy/#Wiki/Matilda-Frances-Nowland-Fulton-1803-1879/README-Matilda-Frances-Nowland-Fulton-1803-1879.md).[4][9] The Encyclopedia of Arkansas describes her as his first cousin, and Hallum says her mother was a Savin.[2][3] On 4 April 1823 Jackson wrote to him from the Hermitage with advice for a newly married man: the one rule to adopt was "to learn to live within your means".[2]
 
 ## Arkansas Territory
 

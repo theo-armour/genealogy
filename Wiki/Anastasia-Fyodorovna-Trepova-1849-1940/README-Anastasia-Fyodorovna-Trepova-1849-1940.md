@@ -16,7 +16,7 @@
 | **Spouse** | Count Maximilian von Nieroth (1846–1914) |
 | **Children** | [Fyodor](https://theo-armour.github.io/genealogy/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md) (1871–1952)<br>[Vera](https://theo-armour.github.io/genealogy/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md) (1874–1920) |
 | **Father** | General Fyodor Fyodorovich Trepov (1812–1889) |
-| **Mother** | Vera Vasilyevna Lukashevich (1817 or 1821 – 1866) |
+| **Mother** | [Vera Vasilyevna Lukashevich](https://theo-armour.github.io/genealogy/#Wiki/Vera-Vasilyevna-Lukashevich-Trepova-1821-1866/README-Vera-Vasilyevna-Lukashevich-Trepova-1821-1866.md) (1817 or 1821 – 1866) |
 
 ## Genealogy
 
@@ -24,7 +24,7 @@
 
 ## Family
 
-Anastasia Fyodorovna Trepova was born in Kiev on 15 May 1849, according to the genealogical record in this folder.[1] She was the eldest of the nine children of Fyodor Fyodorovich Trepov, then a gendarme officer, and Vera Vasilyevna Lukashevich.[2][3] Her mother died in 1866, the year her father was called to St. Petersburg as chief of police and the family was confirmed in the hereditary nobility.[2][3]
+Anastasia Fyodorovna Trepova was born in Kiev on 15 May 1849, according to the genealogical record in this folder.[1] She was the eldest of the nine children of Fyodor Fyodorovich Trepov, then a gendarme officer, and [Vera Vasilyevna Lukashevich](https://theo-armour.github.io/genealogy/#Wiki/Vera-Vasilyevna-Lukashevich-Trepova-1821-1866/README-Vera-Vasilyevna-Lukashevich-Trepova-1821-1866.md).[2][3] Her mother died in 1866, the year her father was called to St. Petersburg as chief of police and the family was confirmed in the hereditary nobility.[2][3]
 
 Her brothers and sisters were:[2]
 

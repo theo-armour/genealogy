@@ -13,7 +13,7 @@
 | **Born** | 19 September 1777<br>Waterbury (now Plymouth), Connecticut (see Open questions) |
 | **Died** | 14 July 1856 (aged 78)<br>Wiscasset, Lincoln County, Maine |
 | **Occupation** | Lawyer; county attorney; legislator; Attorney General of Maine |
-| **Spouses** | Susan Carlton (married 1812; died 28 June 1817)<br>Eliza Carlton, her sister (married 9 July 1820) |
+| **Spouses** | Susan Carlton (married 1812; died 28 June 1817)<br>[Eliza Carlton](https://theo-armour.github.io/genealogy/#Wiki/Eliza-Carlton-Foote-1798-1880/README-Eliza-Carlton-Foote-1798-1880.md), her sister (married 9 July 1820) |
 | **Children** | By Susan: Mary Wood (1813–1814), Erastus Miles (1815–1816), Susan Eliza (b. 1817)<br>By Eliza: [Erastus](https://theo-armour.github.io/genealogy/#Wiki/Erastus-Foote-Jr-1821-1893/README-Erastus-Foote-Jr-1821-1893.md) (1821–1893), Mary Todd (b. 1823), Abigail (1825–1826), Ann Butler (b. 1827) |
 | **Parents** | Obed Foote (1741–1797)<br>Mary Todd (1742–1815) |
 
@@ -69,7 +69,7 @@ He died at Wiscasset on 14 July 1856, aged seventy-eight.[8] Willis says that he
 
 ## Marriages and children
 
-He married first, in 1812, Susan Carlton, daughter of Col. Moses Carlton of Wiscasset. She was born on 28 January 1796 and died on 28 June 1817, aged twenty-one. On 9 July 1820 he married her sister Eliza, who was born on 1 July 1798.[2] Moses Carlton outlived his son-in-law and died later in 1856, aged ninety-one.[3] One family tree gives Eliza's death as 27 June 1880 at Wiscasset.[11]
+He married first, in 1812, Susan Carlton, daughter of Col. Moses Carlton of Wiscasset. She was born on 28 January 1796 and died on 28 June 1817, aged twenty-one. On 9 July 1820 he married her sister [Eliza](https://theo-armour.github.io/genealogy/#Wiki/Eliza-Carlton-Foote-1798-1880/README-Eliza-Carlton-Foote-1798-1880.md), who was born on 1 July 1798.[2] Moses Carlton outlived his son-in-law and died later in 1856, aged ninety-one.[3] One family tree gives Eliza's death as 27 June 1880 at Wiscasset.[11]
 
 Goodwin lists seven children. By Susan: Mary Wood (born 20 December 1813, died 13 January 1814), Erastus Miles (born 31 August 1815, died 10 February 1816) and Susan Eliza (born 1 January 1817). By Eliza: Erastus (born 6 September 1821), Mary Todd (born 25 December 1823), Abigail (born 31 August 1825, died 7 September 1826) and Ann Butler (born 8 October 1827).[2]
 

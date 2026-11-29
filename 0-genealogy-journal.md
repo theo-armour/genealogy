@@ -6,6 +6,19 @@ Newest first. Each one is a tagged snapshot of this repository on GitHub.
 
 * [v1.0.0](https://github.com/theo-armour/genealogy/releases/tag/v1.0.0) — 2026-11-22 — First numbered snapshot: 66 biographies, the master GEDCOM tree and the ancestor fan chart
 
+## 2026-11-29
+
+Every connector in the master tree now has a page, working with Claude.
+
+* **Mary Greenlee Armour Whitehouse (1868–1958).** George Armour's daughter, the wife of the architect Francis M. Whitehouse, and my great-great-aunt. Her page is built from the family trees and what her husband's and brothers' pages already said. Her Find a Grave memorial confirms burial at Green-Wood Cemetery in Brooklyn, Lot 14912, Section 23. Still open: was she born in 1858 or 1868, and was the "Alice Whitehouse" on Geni really her?
+* **Nine more biographies.** These were the "connectors" in the master tree, people who were there only to join others up.
+  * Four American women: Eliza Carlton Foote, Alice Russell Hathaway Haskell, Matilda Frances Nowland Fulton and Elizabeth Savin Fulton. Eliza turns out to be an ancestor: Goodwin's *Foote Family* lists Erastus Foote Jr among her children, not her sister Susan's.
+  * Five Russians: Daniil Ivanovich Kudashev and his wife Yekaterina Sergeyevna Baratova; their grandsons Alexander Sergeyevich (1830–1877) and Sergei Sergeyevich (1834–1915), Vladimir's brothers; and Vera Vasilyevna Lukashevich, Fyodor Trepov's wife.
+  * Each page is linked from its relatives' pages and has its own record in the master tree.
+* **Geni links.** 67 of the 76 biographies now link to the person's own Geni profile, and the master tree carries 15 more Geni ids. No match was found for Francis Whitehouse, the two Fultons, Sophia Fulton Watkins or Katherine Weems, and living people are left out.
+* **Broken links fixed.** The family pages in `Armour/`, `Burrage/`, `Shirk/` and `Kudashev/` still pointed at the biographies' old file names from before the README rename. 24 links now work again.
+* **The GEDCOM Viewer knows everyone.** Its list of Wiki folders was missing Sergio's line from last week as well as today's ten. It now has all 76.
+
 ## 2026-11-22
 
 A big day for the family tree, working with Claude.

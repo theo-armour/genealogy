@@ -22,8 +22,8 @@
 | **Awards** | [Order of St. George](https://en.wikipedia.org/wiki/Order_of_St._George), 4th class (1809) and 3rd class (1813); Order of St. Vladimir; Order of St. Anne; Golden Sword "For Bravery" |
 | **Spouse** | Yekaterina Mikhailovna Golenishcheva-Kutuzova (1787–1826) |
 | **Children** | Yekaterina Nikolayevna (1811–1872) |
-| **Father** | Prince Daniil (Danila) Ivanovich Kudashev |
-| **Mother** | Yekaterina Sergeyevna, born Princess Baratova |
+| **Father** | [Prince Daniil (Danila) Ivanovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Daniil-Ivanovich-Kudashev-1737-1816/README-Daniil-Ivanovich-Kudashev-1737-1816.md) |
+| **Mother** | [Yekaterina Sergeyevna](https://theo-armour.github.io/genealogy/#Wiki/Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847/README-Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847.md), born Princess Baratova |
 
 ## Genealogy
 
@@ -31,7 +31,7 @@
 
 ## Family background
 
-Nikolay Danilovich Kudashev was born in 1784 into the Kudashev princely family of Tatar origin. The family traced its descent from Murza Chepai Kudashev, who took part in the defence of Moscow in 1618.[1][2] His father was Colonel Prince Daniil (Danila) Ivanovich Kudashev, who received a large grant of land from Catherine II. Reznik's local history of Beletskovka, near Kremenchuk, calls Nikolay his eldest son.[2][4] His mother was Princess Yekaterina Sergeyevna, born Baratova (born 1764).[2][5] Sources disagree on his father's dates: 1737–c. 1840 (Kobyakov, VGD), 1737–1816 (Reznik) and 1760–1845 (Russian Wikipedia, Geni).[2][4][5]
+Nikolay Danilovich Kudashev was born in 1784 into the Kudashev princely family of Tatar origin. The family traced its descent from Murza Chepai Kudashev, who took part in the defence of Moscow in 1618.[1][2] His father was Colonel [Prince Daniil (Danila) Ivanovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Daniil-Ivanovich-Kudashev-1737-1816/README-Daniil-Ivanovich-Kudashev-1737-1816.md), who received a large grant of land from Catherine II. Reznik's local history of Beletskovka, near Kremenchuk, calls Nikolay his eldest son.[2][4] His mother was [Princess Yekaterina Sergeyevna](https://theo-armour.github.io/genealogy/#Wiki/Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847/README-Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847.md), born Baratova (born 1764).[2][5] Sources disagree on his father's dates: 1737–c. 1840 (Kobyakov, VGD), 1737–1816 (Reznik) and 1760–1845 (Russian Wikipedia, Geni).[2][4][5]
 
 His younger brother Sergei Danilovich (1795–1862) became Vice-Governor of Kiev. Through him Nikolay was the great-great-great-great-uncle of Theo Armour.[4][11]
 
@@ -92,6 +92,7 @@ No residence of Nikolay's own has been documented. He served from 1801 in the Li
 ## Discrepancies and unverified claims
 
 * **Birthplace and exact birth date.** These are not given in any source consulted.
+* **More than one Nikolay?** Geni gives this Nikolay's birth as 1786, not 1784. There may have been more than one Nikolay Kudashev of this generation, and some of the dates and family details gathered here may belong to another man. See [Daniil Ivanovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Daniil-Ivanovich-Kudashev-1737-1816/README-Daniil-Ivanovich-Kudashev-1737-1816.md), whose dates are also disputed.
 * **Date of Kuortane.** Kobyakov dates the ford episode 19–21 August 1809.[2] The Battle of Kuortane (Ruona–Salmi) was fought on 1–2 September 1808 (New Style).[15] The year 1809 is probably an error.
 * **Date of the mortal wound.** Kobyakov gives 6 October 1813.[2] Runivers dates the action at Altenburg to 16 (28) September 1813.[8] Another online account says he died of wounds on 18 October 1813. Russian Wikipedia and Kobyakov give the date of death as 28 October (9 November) 1813.[1][2]
 * **First burial.** The directory *Война 1812 года* (brdn.ru) is reported to say he was first buried in St. John's cemetery (*Johannisfriedhof*) in Leipzig and reburied in 1913. The page could not be loaded to confirm this.[9]

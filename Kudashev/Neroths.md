@@ -11,11 +11,11 @@ Magnus Wilhelm von Nirod, Swedish major, was elevated to the baronial dignity of
 ## In my line
 
 * Evstafy Evstafyevich Nirod ~ in German, Gustaf Reinhold Johan von Nieroth ~ a general of cavalry, my 3x-great-grandfather. Married Pauline Dorothea Elisabeth von Stenger
-* [Maximilian Carl Benedict von Nieroth](../Wiki/Maximilian-Carl-Benedict-von-Nieroth-1846-1914/Maximilian-Carl-Benedict-von-Nieroth-1846-1914.md) (1846–1914) ~ their son, my 2x-great-grandfather. Married [Anastasia Fyodorovna Trepova](../Wiki/Anastasia-Fyodorovna-Trepova-1849-1940/Anastasia-Fyodorovna-Trepova-1849-1940.md)
-* [Vera Maximilianovna](../Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md) (1874–1920) ~ their daughter, my great-grandmother. Married Prince Sergei Vladimirovich Kudashev
+* [Maximilian Carl Benedict von Nieroth](../Wiki/Maximilian-Carl-Benedict-von-Nieroth-1846-1914/README-Maximilian-Carl-Benedict-von-Nieroth-1846-1914.md) (1846–1914) ~ their son, my 2x-great-grandfather. Married [Anastasia Fyodorovna Trepova](../Wiki/Anastasia-Fyodorovna-Trepova-1849-1940/README-Anastasia-Fyodorovna-Trepova-1849-1940.md)
+* [Vera Maximilianovna](../Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md) (1874–1920) ~ their daughter, my great-grandmother. Married Prince Sergei Vladimirovich Kudashev
 
 ## Also
 
-* [Fyodor Maximilianovich von Nieroth](../Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/Fyodor-Maximilianovich-von-Nieroth-1871-1952.md) (1871–1952) ~ Vera's brother, a major general in the Imperial Russian Army
+* [Fyodor Maximilianovich von Nieroth](../Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md) (1871–1952) ~ Vera's brother, a major general in the Imperial Russian Army
 
 More working links are in [kudashev-research-notes.md](kudashev-research-notes.md).

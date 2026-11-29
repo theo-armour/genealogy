@@ -21,7 +21,7 @@
 | **Office** | Envoy Extraordinary and Minister Plenipotentiary to China (1916–1917; in office until 1920) |
 | **Predecessor** | Vasily Nikolayevich Krupensky |
 | **Ranks** | *Kammerherr* (chamberlain)<br>Active State Councillor |
-| **Father** | Prince Alexander Sergeyevich Kudashev (1830–1877) |
+| **Father** | [Prince Alexander Sergeyevich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexander-Sergeyevich-Kudashev-1830-1877/README-Alexander-Sergeyevich-Kudashev-1830-1877.md) (1830–1877) |
 | **Mother** | Sofia Ivanovna Orlova |
 | **Relatives** | Prince Ivan Alexandrovich Kudashev (brother, diplomat)<br>[Alexander Izvolsky](https://en.wikipedia.org/wiki/Alexander_Izvolsky) (brother-in-law) |
 | **House** | Kudashev |
@@ -32,7 +32,7 @@
 
 ## Family background
 
-Nikolai Alexandrovich Kudashev was born in 1868.[1] His father, Prince Alexander Sergeyevich Kudashev (1830–1877), was a director of private banks in Kiev and a son of Prince Sergei Danilovich Kudashev. His mother was Sofia Ivanovna, born Orlova.[1][6][7] In 1872 Princess Sofia Kudasheva bought a house and grounds at Bulvarno-Kudriavska Street 25 in Kiev, which her husband mortgaged on her behalf. Alexander Sergeyevich died of tuberculosis on 5 September 1877, when Nikolai was about nine, and the house was sold the same year.[6]
+Nikolai Alexandrovich Kudashev was born in 1868.[1] His father, [Prince Alexander Sergeyevich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexander-Sergeyevich-Kudashev-1830-1877/README-Alexander-Sergeyevich-Kudashev-1830-1877.md) (1830–1877), was a director of private banks in Kiev and a son of Prince Sergei Danilovich Kudashev. His mother was Sofia Ivanovna, born Orlova.[1][6][7] In 1872 Princess Sofia Kudasheva bought a house and grounds at Bulvarno-Kudriavska Street 25 in Kiev, which her husband mortgaged on her behalf. Alexander Sergeyevich died of tuberculosis on 5 September 1877, when Nikolai was about nine, and the house was sold the same year.[6]
 
 His brother Ivan Alexandrovich Kudashev was also a diplomat.[1] Russian Wikipedia calls Nikolai the *svoyak* of Alexander Izvolsky, foreign minister in 1906–1910. The word means a man married to his wife's sister, but Nikolai's wife is not named in the sources consulted.[1] He was a nephew of Prince Vladimir Sergeyevich Kudashev, Theo Armour's 2x-great-grandfather.[4]
 

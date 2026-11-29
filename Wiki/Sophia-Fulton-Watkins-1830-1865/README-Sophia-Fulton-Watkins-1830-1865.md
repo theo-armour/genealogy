@@ -12,14 +12,14 @@ No portrait of her is held in this folder.
 | **Died** | 23 July 1865, Little Rock, Arkansas, according to the same tree |
 | **Spouses** | James M. Curran (married 21 June 1849, Pulaski County, according to one tree)<br>[George C. Watkins](https://theo-armour.github.io/genealogy/#Wiki/George-Claiborne-Watkins-1815-1872/README-George-Claiborne-Watkins-1815-1872.md) |
 | **Children** | By George C. Watkins: Maria Louise, Elizabeth Wright (died young), Georgie Claiborne, [Ida](https://theo-armour.github.io/genealogy/#Wiki/Ida-Watkins-Shirk-1864-1951/README-Ida-Watkins-Shirk-1864-1951.md) (1864–1951) |
-| **Parents** | [William Savin Fulton](https://theo-armour.github.io/genealogy/#Wiki/William-S-Fulton-1795-1844/README-William-S-Fulton-1795-1844.md) (1795–1844)<br>Matilda Frances Nowland (Howland in one tree) |
+| **Parents** | [William Savin Fulton](https://theo-armour.github.io/genealogy/#Wiki/William-S-Fulton-1795-1844/README-William-S-Fulton-1795-1844.md) (1795–1844)<br>[Matilda Frances Nowland](https://theo-armour.github.io/genealogy/#Wiki/Matilda-Frances-Nowland-Fulton-1803-1879/README-Matilda-Frances-Nowland-Fulton-1803-1879.md) (Howland in one tree) |
 
 ## Genealogy
 
 * Birth: 4 April 1830 ~ District of Columbia (one tree)
 * Death: 23 July 1865 ~ Little Rock, Arkansas (one tree)
 * Burial: Little Rock (one tree)
-* Parents: William Savin Fulton and Matilda Frances Nowland
+* Parents: William Savin Fulton and [Matilda Frances Nowland](https://theo-armour.github.io/genealogy/#Wiki/Matilda-Frances-Nowland-Fulton-1803-1879/README-Matilda-Frances-Nowland-Fulton-1803-1879.md)
 * Partners: James M. Curran; George C. Watkins
 * Children: listed above
 

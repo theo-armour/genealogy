@@ -9,7 +9,7 @@
 | **Born** | 2 January 1771<br>County Donegal, Ireland |
 | **Died** | 7 August 1843 (aged 72)<br>Little Rock, Arkansas |
 | **Occupation** | Banker in Tennessee; newspaper editor in Alabama; tanner, mayor, county judge and surveyor-general in Arkansas |
-| **Spouse** | Elizabeth Savin (see Open questions for the date of the marriage) |
+| **Spouse** | [Elizabeth Savin](https://theo-armour.github.io/genealogy/#Wiki/Elizabeth-Savin-Fulton-1764-1829/README-Elizabeth-Savin-Fulton-1764-1829.md) (see Open questions for the date of the marriage) |
 | **Children** | [William Savin](https://theo-armour.github.io/genealogy/#Wiki/William-S-Fulton-1795-1844/README-William-S-Fulton-1795-1844.md) (1795–1844), Mary, Eliza, Jane Juliet, Rebecca, Dr John T. (see Family) |
 | **Parents** | David Fulton and Elinor Macken, according to one modern account (see Open questions) |
 
@@ -25,7 +25,7 @@ The best evidence for his coming to America is his own. In a letter to his son W
 
 He was then seventeen. Hallum, who had the family's papers from David's granddaughter Elizabeth Wright, describes him as "a thoroughly educated and polished Irish gentleman of the old school" who "came to America in his youth and settled in Maryland".[2]
 
-He married Elizabeth Savin, whom Hallum calls "of the eastern shore" of Maryland.[2] Their son William Savin Fulton was born in Cecil County, Maryland, on 2 June 1795.[2][6] The Encyclopedia of Arkansas says that William's schooling was owed to "his mother's wealth".[6] A parish history of 1900 calls David "Judge David Fulton, of Baltimore, Md."[7]
+He married [Elizabeth Savin](https://theo-armour.github.io/genealogy/#Wiki/Elizabeth-Savin-Fulton-1764-1829/README-Elizabeth-Savin-Fulton-1764-1829.md), whom Hallum calls "of the eastern shore" of Maryland.[2] Their son William Savin Fulton was born in Cecil County, Maryland, on 2 June 1795.[2][6] The Encyclopedia of Arkansas says that William's schooling was owed to "his mother's wealth".[6] A parish history of 1900 calls David "Judge David Fulton, of Baltimore, Md."[7]
 
 Hallum says that David "was one of the gallant defenders of Fort McHenry in the war of 1812", and the Encyclopedia of Arkansas says that William served in the Baltimore Fencibles, a volunteer unit, "alongside his father" before the bombardment.[2][6]
 
@@ -61,7 +61,7 @@ David Fulton died at Little Rock on 7 August 1843, aged seventy-two, and was bur
 
 No single source lists all his children. Those named in the sources read are:
 
-* **William Savin Fulton** (1795–1844), who married Matilda Nowland.[2][7]
+* **William Savin Fulton** (1795–1844), who married [Matilda Nowland](https://theo-armour.github.io/genealogy/#Wiki/Matilda-Frances-Nowland-Fulton-1803-1879/README-Matilda-Frances-Nowland-Fulton-1803-1879.md).[2][7]
 * **Mary**, "the eldest daughter", who married William Crockett of Gallatin, Tennessee, in 1815.[2]
 * **Eliza**, who married Dr Elmore Douglass at Gallatin.[2] Find a Grave links to David a daughter Elizabeth Savin "Eliza" Fulton Douglass (1797–1835).[8]
 * **Jane Juliet**, who married first a Mr Shall and second Dr Holt, surgeon to a government expedition under Captain Bonneville, and lived in Little Rock.[3][7] Find a Grave gives her dates as 1801–1891.[8]

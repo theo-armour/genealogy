@@ -11,7 +11,7 @@ No portrait of her is held in this folder. A portrait of her grandfather is on h
 | **Born** | 19 March 1806 (baptism record), Vilnius, according to Geni[2] |
 | **Died** | 1867; October 1867 in one genealogy[2] |
 | **Spouse** | Prince [Sergei Danilovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) (1795–1862)[1] |
-| **Children** | Alexei, Viktor, Maria, Nikolai, Alexander (1830–1877), Yekaterina, [Vladimir](https://theo-armour.github.io/genealogy/#Wiki/Vladimir-Sergeyevich-Kudashev-1833-1871/README-Vladimir-Sergeyevich-Kudashev-1833-1871.md) (1833–1871), Sergei (1834–1915), Olga, Alexandra (1838–1912)[1] |
+| **Children** | Alexei, Viktor, Maria, Nikolai, [Alexander](https://theo-armour.github.io/genealogy/#Wiki/Alexander-Sergeyevich-Kudashev-1830-1877/README-Alexander-Sergeyevich-Kudashev-1830-1877.md) (1830–1877), Yekaterina, [Vladimir](https://theo-armour.github.io/genealogy/#Wiki/Vladimir-Sergeyevich-Kudashev-1833-1871/README-Vladimir-Sergeyevich-Kudashev-1833-1871.md) (1833–1871), [Sergei](https://theo-armour.github.io/genealogy/#Wiki/Sergei-Sergeyevich-Kudashev-1834-1915/README-Sergei-Sergeyevich-Kudashev-1834-1915.md) (1834–1915), Olga, Alexandra (1838–1912)[1] |
 | **Parents** | Count Antoine-Louis-Octave de Choiseul-Gouffier<br>Countess Wiktoria Potocka (see Open questions)[1][2] |
 
 ## Genealogy
@@ -36,7 +36,7 @@ Geni gives her baptismal record: Vilnius, 19 March 1806.[2] Her husband's page e
 
 She married Prince Sergei Danilovich Kudashev and lived with him in Kiev. Count Mikhail Buturlin, who was in Kiev in 1836, remembered "another hospitable house": that of Prince Kudashev, "married to Countess Mathilde Choiseul-Gouffier".[1] Her husband was Vice-Governor of Kiev from 1838 to 1844, and then marshal of the nobility of Kherson Governorate.[1]
 
-They had ten children, named in the Senate's list of titled families and in a patent of nobility of about 1864.[1] Among them were Alexander, a Kiev banker; Vladimir, my great-great-grandfather; Sergei, a Moscow banker and historian; and Alexandra, the mother of Nikolai Berdyaev.[1] Berdyaev wrote about his Kudashev and Choiseul-Gouffier ancestry in his autobiography, *Самопознание* (*Self-Knowledge*).[1]
+They had ten children, named in the Senate's list of titled families and in a patent of nobility of about 1864.[1] Among them were [Alexander](https://theo-armour.github.io/genealogy/#Wiki/Alexander-Sergeyevich-Kudashev-1830-1877/README-Alexander-Sergeyevich-Kudashev-1830-1877.md), a Kiev banker; Vladimir, my great-great-grandfather; [Sergei](https://theo-armour.github.io/genealogy/#Wiki/Sergei-Sergeyevich-Kudashev-1834-1915/README-Sergei-Sergeyevich-Kudashev-1834-1915.md), a Moscow banker and historian; and Alexandra, the mother of Nikolai Berdyaev.[1] Berdyaev wrote about his Kudashev and Choiseul-Gouffier ancestry in his autobiography, *Самопознание* (*Self-Knowledge*).[1]
 
 She was widowed in March 1862 and died in 1867.[1][2]
 

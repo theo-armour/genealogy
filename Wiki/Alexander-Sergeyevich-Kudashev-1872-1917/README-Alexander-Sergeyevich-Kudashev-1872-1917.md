@@ -19,7 +19,7 @@
 | **Awards** | Great Silver Medal, Imperial Russian Technical Society (1911) |
 | **Spouse** | Countess Yekaterina Vasilyevna Stenbock-Fermor (by first marriage Tolstaya) |
 | **Children** | Sergei Alexandrovich (1895 or 1896 – 1918 or 1920) |
-| **Father** | Prince Sergei Sergeyevich Kudashev (1834–1915) |
+| **Father** | [Prince Sergei Sergeyevich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Sergei-Sergeyevich-Kudashev-1834-1915/README-Sergei-Sergeyevich-Kudashev-1834-1915.md) (1834–1915) |
 | **House** | Kudashev |
 
 ## Genealogy
@@ -28,7 +28,7 @@
 
 ## Family background
 
-Alexander Sergeyevich Kudashev was born in St. Petersburg on 9 (21) February 1872.[1][2] He was the son of Prince Sergei Sergeyevich Kudashev (1834–1915), a retired colonel who managed the Moscow branch of the State Noble Land Bank and wrote a history of Alexander I.[2][3][4] His mother is not named in the sources consulted. Through his father he was a grandson of Prince Sergei Danilovich Kudashev, Vice-Governor of Kiev. He was a nephew of Prince Vladimir Sergeyevich Kudashev and a first cousin of the philosopher Nikolai Berdyaev, whose mother Alexandra was his father's sister.[3][4]
+Alexander Sergeyevich Kudashev was born in St. Petersburg on 9 (21) February 1872.[1][2] He was the son of [Prince Sergei Sergeyevich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Sergei-Sergeyevich-Kudashev-1834-1915/README-Sergei-Sergeyevich-Kudashev-1834-1915.md) (1834–1915), a retired colonel who managed the Moscow branch of the State Noble Land Bank and wrote a history of Alexander I.[2][3][4] His mother is not named in the sources consulted. Through his father he was a grandson of Prince Sergei Danilovich Kudashev, Vice-Governor of Kiev. He was a nephew of Prince Vladimir Sergeyevich Kudashev and a first cousin of the philosopher Nikolai Berdyaev, whose mother Alexandra was his father's sister.[3][4]
 
 ## Engineering career
 

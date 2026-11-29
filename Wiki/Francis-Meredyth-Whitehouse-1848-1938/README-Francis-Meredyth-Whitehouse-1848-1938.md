@@ -49,7 +49,7 @@ Whitehouse married Mary Armour. Wikipedia gives her only as "Mary née Armour" a
 
 The bookplate page says that "for all intent and purposes Whitehouse retired while still in his prime in 1893", and that he and Mary refurbished the Cove Farm estate at Manchester-by-the-Sea, Massachusetts, and then "built their own estate, Crowhurst, on its neighboring property".[5] Wikipedia, citing a *Boston Globe* society column of 1912, says he enjoyed yachting and spent time at one of his estates in Manchester, Massachusetts.[1] The bookplate itself was designed by the painter Robert Strong Woodward and engraved by a Mr Elwell; the same page says that Mary gave it to the West Chicago Public Library in 1922.[5]
 
-He died at Winter Park, Florida, on 8 March 1938, aged 89.[1][10] His widow died at Winter Park on 16 May 1958, according to the family trees.[7][8] One of the trees gives her burial as Green-Wood Cemetery in Brooklyn, citing a Find a Grave memorial that has not been read.[8] Bishop Whitehouse is also buried at Green-Wood.[9]
+He died at Winter Park, Florida, on 8 March 1938, aged 89.[1][10] His widow died at Winter Park on 16 May 1958, according to the family trees.[7][8] Her Find a Grave memorial gives her burial in Green-Wood Cemetery, Brooklyn, Lot 14912, Section 23; see [her page](https://theo-armour.github.io/genealogy/#Wiki/Mary-Greenlee-Armour-Whitehouse-1868-1958/README-Mary-Greenlee-Armour-Whitehouse-1868-1958.md).[8] Bishop Whitehouse is also buried at Green-Wood.[9]
 
 ## Works
 
@@ -132,7 +132,7 @@ Points that family knowledge or family papers may settle. Each links to a confli
 * The *Chicago Tribune* item of 12 April 1916 and the *Boston Globe* "Table Gossip" of 11 August 1912 that Wikipedia cites.
 * A record or newspaper announcement of the marriage, probably in Chicago.
 * George Armour's will and the Cook County probate records, and the 1870 and 1880 census pages, to settle whether there were daughters named both Mary and Alice.
-* Find a Grave memorials 57230074 (Francis) and 57230118 (Mary), and the Green-Wood Cemetery burial register.
+* Find a Grave memorial 57230074, which may be Francis (not read; the site refused automated access), and the Green-Wood Cemetery register for Lot 14912, Section 23, where Mary is buried, to see whether Francis lies there too.
 * The George Armour residence credited to Whitehouse in *Industrial Chicago*: its address, date and client.
 * Kim Coventry, *Classic Country Estates of Lake Forest* (2003), p. 301, for a biographical note.
 * Manchester Historical Museum and Historic New England, which holds a photograph catalogued as the F. Meredyth Whitehouse House at Manchester-by-the-Sea (catalogue record not read).

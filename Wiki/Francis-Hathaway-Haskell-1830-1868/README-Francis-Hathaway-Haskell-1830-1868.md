@@ -11,7 +11,7 @@
 | **Occupation** | Shipmaster; partner in Thomas Hunt & Co., Whampoa; commander of the river steamer *Kinshan* |
 | **Spouse** | [Elizabeth Russell](https://theo-armour.github.io/genealogy/#Wiki/Elizabeth-Russell-1835-1909/README-Elizabeth-Russell-1835-1909.md) (married by 1857) |
 | **Children** | Elizabeth, called Bessie (about 1859–1865)<br>[Alice Hathaway](https://theo-armour.github.io/genealogy/#Wiki/Alice-Hathaway-Haskell-Burrage-1861-1947/README-Alice-Hathaway-Haskell-Burrage-1861-1947.md), later Mrs Albert C. Burrage (died 1947)<br>Francis Hathaway Jr (1863–1927)<br>Robert Hathaway<br>Sarah Anne |
-| **Parents** | [Elisha Haskell](https://theo-armour.github.io/genealogy/#Wiki/Elisha-Haskell-Jr-1795-1880/README-Elisha-Haskell-Jr-1795-1880.md) (died 1880)<br>Alice Russell Hathaway (1806–1880) |
+| **Parents** | [Elisha Haskell](https://theo-armour.github.io/genealogy/#Wiki/Elisha-Haskell-Jr-1795-1880/README-Elisha-Haskell-Jr-1795-1880.md) (died 1880)<br>[Alice Russell Hathaway](https://theo-armour.github.io/genealogy/#Wiki/Alice-Russell-Hathaway-Haskell-1806-1880/README-Alice-Russell-Hathaway-Haskell-1806-1880.md) (1806–1880) |
 
 ## Genealogy
 
@@ -19,7 +19,7 @@
 
 ## Family and early life
 
-Francis Hathaway Haskell was a son of Elisha Haskell, a Boston auctioneer, and his second wife, Alice Russell Hathaway of New Bedford.[5][8] The *Chronicles of the Haskell Family* (1943) lists him among their six children as "Francis H. m Elizabeth Russell".[8] His father was in Boston by 1826 and lived at 2 Tremont Place from 1830 to at least 1845, so he probably grew up there; see his father's biography.[9]
+Francis Hathaway Haskell was a son of Elisha Haskell, a Boston auctioneer, and his second wife, [Alice Russell Hathaway](https://theo-armour.github.io/genealogy/#Wiki/Alice-Russell-Hathaway-Haskell-1806-1880/README-Alice-Russell-Hathaway-Haskell-1806-1880.md) of New Bedford.[5][8] The *Chronicles of the Haskell Family* (1943) lists him among their six children as "Francis H. m Elizabeth Russell".[8] His father was in Boston by 1826 and lived at 2 Tremont Place from 1830 to at least 1845, so he probably grew up there; see his father's biography.[9]
 
 Geni gives his birth as 1830, at "Boston or New Bedford"; two Ancestry-derived trees give 1827 at Boston.[5][6] No birth record has been seen. Geni records his nickname as "Frank", and a book of 1918 on old Boston sea captains calls him "Frank Haskell".[3][5]
 

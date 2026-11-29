@@ -14,14 +14,14 @@ No portrait of him is held in this folder.
 | **Occupation** | Lawyer |
 | **Spouse** | [Sarah Page Wood](https://theo-armour.github.io/genealogy/#Wiki/Sarah-Page-Wood-Foote-1826-1898/README-Sarah-Page-Wood-Foote-1826-1898.md) (1826–1898) |
 | **Children** | Including Erastus (born about 1850) and [Harriette Cobb](https://theo-armour.github.io/genealogy/#Wiki/Harriette-Cobb-Foote-Armour-1859-1924/README-Harriette-Cobb-Foote-Armour-1859-1924.md) (1859–1924), the youngest |
-| **Parents** | [Erastus Foote](https://theo-armour.github.io/genealogy/#Wiki/Erastus-Foote-1777-1856/README-Erastus-Foote-1777-1856.md) (1777–1856)<br>Eliza Carlton (Carleton) |
+| **Parents** | [Erastus Foote](https://theo-armour.github.io/genealogy/#Wiki/Erastus-Foote-1777-1856/README-Erastus-Foote-1777-1856.md) (1777–1856)<br>[Eliza Carlton](https://theo-armour.github.io/genealogy/#Wiki/Eliza-Carlton-Foote-1798-1880/README-Eliza-Carlton-Foote-1798-1880.md) (Carleton) |
 
 ## Genealogy
 
 * Geni: <https://www.geni.com/family-tree/index/6000000220990842407>
 * Birth: 6 September 1821 ~ Wiscasset, Maine
 * Death: 20 February 1893 ~ Chicago, Illinois
-* Parents: Erastus Foote and his second wife, Eliza Carlton
+* Parents: Erastus Foote and his second wife, [Eliza Carlton](https://theo-armour.github.io/genealogy/#Wiki/Eliza-Carlton-Foote-1798-1880/README-Eliza-Carlton-Foote-1798-1880.md)
 * Partner: Sarah Page Wood
 * Children: Harriette Cobb Foote and others (see Open questions)
 

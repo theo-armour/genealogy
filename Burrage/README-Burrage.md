@@ -16,9 +16,9 @@ My mother was a Burrage. This folder is about her father's family, the Burrages 
 
 My great-grandmother Alice's family.
 
-* [Elisha Haskell](../Wiki/Elisha-Haskell-Jr-1795-1880/Elisha-Haskell-Jr-1795-1880.md) (1795–1880) ~ Alice's grandfather
-* [Francis Hathaway Haskell](../Wiki/Francis-Hathaway-Haskell-1830-1868/Francis-Hathaway-Haskell-1830-1868.md) (1830–1868) ~ Alice's father
-* [Elizabeth Russell](../Wiki/Elizabeth-Russell-1835-1909/Elizabeth-Russell-1835-1909.md) (1835–1909) ~ Alice's mother
+* [Elisha Haskell](../Wiki/Elisha-Haskell-Jr-1795-1880/README-Elisha-Haskell-Jr-1795-1880.md) (1795–1880) ~ Alice's grandfather
+* [Francis Hathaway Haskell](../Wiki/Francis-Hathaway-Haskell-1830-1868/README-Francis-Hathaway-Haskell-1830-1868.md) (1830–1868) ~ Alice's father
+* [Elizabeth Russell](../Wiki/Elizabeth-Russell-1835-1909/README-Elizabeth-Russell-1835-1909.md) (1835–1909) ~ Alice's mother
 
 ## In this folder
 

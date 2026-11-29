@@ -49,7 +49,7 @@ More on the family's origins is in [Neroths.md](Neroths.md).
 
 ## The Trepovs
 
-* [Fyodor Fyodorovich Trepov](../Wiki/Fyodor-Fyodorovich-Trepov-1809-1889/README-Fyodor-Fyodorovich-Trepov-1809-1889.md), senior (1809–1889) ~ my 3x-great-grandfather. A Russian general and Governor of Saint Petersburg. Married Vera Vasilyevna Lukashevich. His birth year is 1809 by his service record; Russian Wikipedia gives 1812
+* [Fyodor Fyodorovich Trepov](../Wiki/Fyodor-Fyodorovich-Trepov-1809-1889/README-Fyodor-Fyodorovich-Trepov-1809-1889.md), senior (1809–1889) ~ my 3x-great-grandfather. A Russian general and Governor of Saint Petersburg. Married [Vera Vasilyevna Lukashevich](../Wiki/Vera-Vasilyevna-Lukashevich-Trepova-1821-1866/README-Vera-Vasilyevna-Lukashevich-Trepova-1821-1866.md). His birth year is 1809 by his service record; Russian Wikipedia gives 1812
 * [Anastasia Fyodorovna Trepova](../Wiki/Anastasia-Fyodorovna-Trepova-1849-1940/README-Anastasia-Fyodorovna-Trepova-1849-1940.md) (1849–1940) ~ my 2x-great-grandmother. Born in Kiev, died in Amblainville, France
 
 Anastasia's brothers:

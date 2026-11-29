@@ -52,7 +52,7 @@ He married **Yevgenia Alexeyevna Siritsa** (1858 – 21 April 1904). She died at
 ## Discrepancies and unverified claims
 
 * **Birthplace.** Not given by Russian Wikipedia.[1]
-* **Birth date.** Russian Wikipedia gives 6 (18) January 1863 for Vladimir and 18 (30) September 1862 for his brother Alexander. The two dates are less than four months apart, and Vera Vasilyevna Lukashevich is recorded as the mother of both. One of the dates must be wrong.[1][2]
+* **Birth date.** Russian Wikipedia gives 6 (18) January 1863 for Vladimir and 18 (30) September 1862 for his brother Alexander. The two dates are less than four months apart, and [Vera Vasilyevna Lukashevich](https://theo-armour.github.io/genealogy/#Wiki/Vera-Vasilyevna-Lukashevich-Trepova-1821-1866/README-Vera-Vasilyevna-Lukashevich-Trepova-1821-1866.md) is recorded as the mother of both. One of the dates must be wrong.[1][2]
 * **Boris's birth year.** 1885 in the article on Vladimir and in the family tree; 1876 in the text of the article on the family.[1][2]
 * **Date of death.** Only "August or September 1918" is known.[1]
 
