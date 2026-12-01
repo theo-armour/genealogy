@@ -12,7 +12,7 @@ No portrait of her is held in this folder.
 | **Died** | 16 May 1958 (aged 90)<br>Winter Park, Florida |
 | **Buried** | Green-Wood Cemetery, Brooklyn, New York<br>Lot 14912, Section 23 |
 | **Spouse** | [Francis Meredyth Whitehouse](https://theo-armour.github.io/genealogy/#Wiki/Francis-Meredyth-Whitehouse-1848-1938/README-Francis-Meredyth-Whitehouse-1848-1938.md) (1848–1938) |
-| **Children** | Meredyth Whitehouse (1891–1916) |
+| **Children** | [Meredyth Whitehouse](https://theo-armour.github.io/genealogy/#Wiki/Meredyth-Whitehouse-1891-1916/README-Meredyth-Whitehouse-1891-1916.md) (1891–1916) |
 | **Parents** | [George Armour](https://theo-armour.github.io/genealogy/#Wiki/George-Armour-1812-1881/README-George-Armour-1812-1881.md) (1812–1881)<br>[Barbara Allison](https://theo-armour.github.io/genealogy/#Wiki/Barbara-Allison-Armour-1826-1898/README-Barbara-Allison-Armour-1826-1898.md) (1826–1898) |
 
 ## Genealogy
@@ -37,7 +37,7 @@ The family trees give her birth as 16 March 1868 in Chicago, the fifth of the fi
 
 She married Francis Meredyth Whitehouse, the junior partner of the Chicago firm of Burling & Whitehouse. No record or announcement of the marriage has been seen, and its date is not known. *Industrial Chicago* (1891) credits Whitehouse with a "George Armour" residence in Chicago, which links his practice to her family.[3]
 
-Their son, Meredyth Whitehouse, was born at Chicago on 10 March 1891 and died in Illinois on 10 April 1916, aged 25. He was buried at Green-Wood Cemetery, Brooklyn, where Mary was later buried. These details come from a search-engine summary of his Find a Grave memorial; the memorial itself has not been seen.[11] If he was Mary's son, she was married by about mid-1890, at about 22 if she was born in 1868. Wikipedia's article on her husband cites a *Chicago Tribune* "Obituary" of 12 April 1916, two days after Meredyth died, which was very likely his.[3] She outlived him by forty-two years.
+Their son, [Meredyth Whitehouse](https://theo-armour.github.io/genealogy/#Wiki/Meredyth-Whitehouse-1891-1916/README-Meredyth-Whitehouse-1891-1916.md), was born at Chicago on 10 March 1891 and died in Illinois on 10 April 1916, aged 25. He was buried at Green-Wood Cemetery, Brooklyn, in Lot 14912, Section 23, where Mary was later buried. His Find a Grave memorial names Francis and Mary as his parents.[11] So she was married by about mid-1890, at about 22 if she was born in 1868. Wikipedia's article on her husband cites a *Chicago Tribune* "Obituary" of 12 April 1916, two days after Meredyth died, which was very likely his.[3] She outlived him by forty-two years.
 
 A page about the couple's bookplate says that Whitehouse retired in 1893 and that he and Mary refurbished the Cove Farm estate at Manchester-by-the-Sea, Massachusetts, and then built their own estate, Crowhurst, on the neighbouring property. The same page says that Mary gave the bookplate to the West Chicago Public Library in 1922.[3]
 
@@ -55,9 +55,9 @@ Her husband died at Winter Park, Florida, on 8 March 1938. When Allison died in 
 
 * **Her year of birth.** Geni, two Ancestry-based trees and her Find a Grave memorial give 16 March 1868; the memorial also gives her age at death as 90.[1][2][4][10] The American Aristocracy website gives 1858–1958.[8] The trees cite the memorial, so they may not be independent of it. The 1880 census as cited, which lists her as an unmarried daughter at home, fits either date. No birth record has been seen, and the memorial's photograph, which may show what is carved on the stone, could not be opened.
 * **Mary or Alice.** The Geni tree also holds an "Alice Whitehouse", daughter of George Armour and Barbara Allison, married to "Frank Whitehouse", with a child "Merideth Whitehouse". MyHeritage lists "Alice Whitehouse" among George Allison Armour's siblings, and his profile page lists "Mary Greenlee and Alice" as his sisters.[1][9] The census-based tree names only Mary. "Alice" is probably a duplicate of Mary, but this has not been proved.[3]
-* **Her child.** Wikipedia's article on her husband names a son, Meredyth; the Geni record for "Merideth Whitehouse" is marked female.[3] Find a Grave, as summarised in a search result, has a Meredyth Whitehouse born at Chicago on 10 March 1891 and died on 10 April 1916, buried at Green-Wood.[11] That points to a son, and Geni's "female" looks mistaken. Still to be seen: the memorial itself, the 1916 obituary, and whether there were other children.
+* **Her child.** Wikipedia's article on her husband names a son, Meredyth; the Geni record for "Merideth Whitehouse" is marked female.[3] Find a Grave has a Meredyth Whitehouse born at Chicago on 10 March 1891 and died on 10 April 1916, buried at Green-Wood, and names Francis and Mary as his parents.[11] So the child was a son, and Geni's "female" looks mistaken. Still to be seen: the 1916 obituary, and whether there were other children.
 * **The marriage.** When and where she married Francis Meredyth Whitehouse.
-* **Her grave.** Whether Lot 14912 is a Whitehouse family lot, shared with her husband and with Bishop Whitehouse.[3][10]
+* **Her grave.** Her husband and her son Meredyth are buried in the same lot, Lot 14912, Section 23.[10][11][12] Whether Bishop Whitehouse lies there too is not known.[3]
 
 ## Questions for Theo
 
@@ -77,13 +77,14 @@ Her husband died at Winter Park, Florida, on 8 March 1938. When Allison died in 
 8. "Mary (Armour) Whitehouse (1858-1958)". American Aristocracy. <https://americanaristocracy.com/people/mary-greenlee-armour-whitehouse>
 9. MyHeritage GEDCOM export, record for George Allison Armour, which lists "Alice Whitehouse" among his siblings. `GEDCOM-files/2025/2025-08-18-myheritage-armour.ged`
 10. "Mary Armour Whitehouse". Find a Grave memorial 57230118. Gives birth 16 March 1868 (no place); death 16 May 1958, aged 90, Winter Park, Orange County, Florida; burial Green-Wood Cemetery, Greenwood Heights, Kings County, New York, Lot 14912, Section 23. Text read 2026-11-29; the photograph was not seen. <https://www.findagrave.com/memorial/57230118/mary-whitehouse>
-11. "Meredyth Whitehouse (1891-1916)". Find a Grave memorial 57230127. Born 10 March 1891, Chicago, Cook County, Illinois; died 10 April 1916, Illinois, aged 25; buried Green-Wood Cemetery, Brooklyn. Details taken from a search-engine summary, 2026-11-29; the memorial refused automated access and has not been seen. <https://www.findagrave.com/memorial/57230127/meredyth-whitehouse>
+11. "Meredyth Whitehouse (1891-1916)". Find a Grave memorial 57230127. Born 10 March 1891, Chicago, Cook County, Illinois; died 10 April 1916, Illinois, aged 25; buried Green-Wood Cemetery, Brooklyn, Lot 14912, Section 23. Parents linked: Francis Meredyth Whitehouse (1848–1938) and Mary Armour Whitehouse (1868–1958). Read in a browser 2026-11-30; the two photographs were not looked at. <https://www.findagrave.com/memorial/57230127/meredyth-whitehouse>
+12. "Francis Meredyth Whitehouse (1848-1938)". Find a Grave memorial 57230074. Buried Green-Wood Cemetery, Lot 14912, Section 23; spouse Mary Armour Whitehouse and child Meredyth Whitehouse linked. Read in a browser 2026-11-30. <https://www.findagrave.com/memorial/57230074/francis-meredyth-whitehouse>
 
 ## Further research
 
 * The photograph on Find a Grave memorial 57230118, and the Green-Wood Cemetery burial register for Lot 14912, Section 23.
 * An obituary in the Winter Park, Orlando, Chicago or Boston papers, May 1958.
-* Find a Grave memorial 57230127 for her son Meredyth, read in a browser, and the *Chicago Tribune* "Obituary" of 12 April 1916.
+* The *Chicago Tribune* "Obituary" of 12 April 1916, very likely her son Meredyth's.
 * A record or newspaper announcement of her marriage, probably in Chicago.
 * The 1870 and 1880 census pages, and George Armour's will in the Cook County probate records.
 * Her will or probate, 1958, in Orange County, Florida.

@@ -1244,6 +1244,9 @@
 1 DEAT
 2 DATE 8 MAR 1938
 2 PLAC Winter Park, Florida, USA
+1 BURI
+2 PLAC Green-Wood Cemetery, Brooklyn, New York, USA
+2 NOTE Lot 14912, Section 23. Find a Grave memorial 57230074.
 1 OCCU Architect
 1 FAMS @F28@
 1 REFN Francis-Meredyth-Whitehouse-1848-1938
@@ -1733,6 +1736,25 @@
 2 TYPE Wiki
 1 SOUR @S1@
 2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849/README-Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849.md
+0 @I63@ INDI
+1 NAME Meredyth /Whitehouse/
+2 GIVN Meredyth
+2 SURN Whitehouse
+1 SEX M
+1 BIRT
+2 DATE 10 MAR 1891
+2 PLAC Chicago, Illinois, USA
+1 DEAT
+2 DATE 10 APR 1916
+2 PLAC Illinois, USA
+1 BURI
+2 PLAC Green-Wood Cemetery, Brooklyn, New York, USA
+2 NOTE Lot 14912, Section 23. Find a Grave memorial 57230127.
+1 FAMC @F28@
+1 REFN Meredyth-Whitehouse-1891-1916
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Meredyth-Whitehouse-1891-1916/README-Meredyth-Whitehouse-1891-1916.md
 0 @F01@ FAM
 1 HUSB @I02@
 1 WIFE @I03@
@@ -1898,6 +1920,7 @@
 0 @F28@ FAM
 1 HUSB @I54@
 1 WIFE @C01@
+1 CHIL @I63@
 0 @F29@ FAM
 1 HUSB @C14@
 1 WIFE @C13@
