@@ -24,34 +24,6 @@ Achille Pelà was born on 7 November 1921 and died in 1986.[1] My notes record h
 
 Achille and Olga had three children, according to my notes:[1]
 
-* Alexandra Pelà, born about 1956
-* Sergio Pelà, born 14 January 1957 (another note gives 1956)
-* Olga Pelà, born about 1964
-
-## Life
-
-Sergio taught high school in Japan. He told me so when we talked in September 2026.[1] Where and when he taught are not recorded here.
-
-[Theo: where Sergio lives now, and how you first got in touch]
-
-## Family papers
-
-Sergio holds papers and photographs that came down from his grandfather.[4] The [Koudacheff collection catalogue](https://theo-armour.github.io/genealogy/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/Koudacheff-Collection/koudacheff-collection.md) on this site cites them in two places:
-
-* **A painting.** *The satyr and the nymph* by Victor Wolfvoet (entry 90, panel, 40 × 48 cm). It was in the 1902 St. Petersburg catalogue of the collection and in the Amsterdam auction of 27 June 1905 (lot 32). The catalogue gives its present provenance as the Sergio Pelà collection, and cites his family papers and correspondence with him.[4]
-* **Two photographs of Villa Granduchessa.** Interior views of Prince Sergei's house in Florence, from the Sergio Pelà family archive. Five paintings that can be seen in them are listed in the catalogue as "under investigation": two portraits of an unknown gentleman, a portrait of a young man, a portrait of an unknown lady, and a still life.[4]
-
-This folder also holds three photographs, taken on 6 September 2026, of the patent of King Victor Emmanuel III recognising Sergei Kudashev's princely title. The patent follows the Royal Decree of 3 September 1926 and is dated at Rome on 6 February 1927, with the signatures of the King and of Mussolini ([adocument.zip](adocument.zip)).
-
-## Oask?! and the Movement of '77
-
-A Sergio Pelà was one of the editors of *Oask?!*, the hand-written magazine of the Indiani Metropolitani (Metropolitan Indians), the ironic, anti-political wing of the Italian student movement of 1977. According to the Beinecke Library's guide to its collection of the movement's underground press, *Oask?!* was founded in Rome in March 1977. Its editors included Maurizio Gabbianelli, Massimo Terracini, Pablo Echaurren, Roberto Di Reda, Francesco Saglio, Sergio Pelà and Gloria Malatesta.[6]
-
-Whether that Sergio Pelà is my cousin has not been confirmed. He would have been twenty in 1977. My notes also say he took part in the movement in Milan and wrote for the Milan youth circles (*Circoli del proletariato giovanile*). That came from an AI search summary, and the sources it cited could not be read. The one source that could be read places *Oask?!* in Rome, not Milan.[1][6]
-
-## Personal comments
-
-[Theo: your memories of Sergio and what he has told you about the family]
 
 ## Names and spellings
 
