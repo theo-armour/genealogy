@@ -6,6 +6,10 @@ Newest first. Each one is a tagged snapshot of this repository on GitHub.
 
 * [v1.0.0](https://github.com/theo-armour/genealogy/releases/tag/v1.0.0) — 2026-11-22 — First numbered snapshot: 66 biographies, the master GEDCOM tree and the ancestor fan chart
 
+## 2026-12-05
+
+* **"What's a GEDCOM file?" moved to the viewer.** The section now lives in the [GEDCOM Viewer README](https://github.com/theo-armour/gedcom-viewer#whats-a-gedcom-file), beside the program that reads the files. Here, "a GEDCOM file" in the About section links to it. The paragraphs on the four family folders and "Good places to start", which had ended up under the family portraits, moved up to the end of About.
+
 ## 2026-11-29
 
 Every connector in the master tree now has a page, working with Claude.

@@ -6,7 +6,15 @@ This is my genealogy repository. It holds information about my family lineage an
 
 The primary folder is [Wiki](Wiki/README.md). Following the principles of Wikipedia article organization, each person has their own folder. Inside it is their biography, named `README-` plus the folder name. There are 66 so far, covering my ancestors back to my great-great-grandparents and Sergio Pelà's line back to his. Each biography opens with a 🌳 "See in the GEDCOM Viewer" link that opens the viewer on that person. The conventions are in the [Genealogy Reference Manual](Wiki/0-genealgy-reference-manual.md).
 
-The [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) shows my master tree, [armour-genealogy.ged](GEDCOM-files/armour-genealogy.ged), a GEDCOM file I keep by hand. It has one person for each Wiki biography plus the few needed to connect them, and in the viewer each person links back to their biography. More in the [GEDCOM Files read me](GEDCOM-files/README.md).
+The [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) shows my master tree, [armour-genealogy.ged](GEDCOM-files/armour-genealogy.ged), a [GEDCOM file](https://github.com/theo-armour/gedcom-viewer#whats-a-gedcom-file) I keep by hand. It has one person for each Wiki biography plus the few needed to connect them, and in the viewer each person links back to their biography. More in the [GEDCOM Files read me](GEDCOM-files/README.md).
+
+There are also folders for four families. The folders are named after the birth surnames of my grandparents: [Armour](Armour/README-Armour.md), [Kudashev](Kudashev/README-Kudashev.md), [Burrage](Burrage/README-Burrage.md) and [Shirk](Shirk/README-Shirk.md).
+
+Good places to start:
+
+* [The GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) ~ everyone with a biography, connected
+* [Peeps in My Family](Peeps-in-My-Family.md) ~ the notable people in the four families, with my recollections
+* [Granny's lineage chart](Kudashev/kudashev-lineage-chart.html) ~ my grandmother's ancestors and relatives, with portraits and dates
 
 ## 🌳 My ancestors at a glance
 
@@ -33,36 +41,6 @@ Four colors for my four grandparents' lines: Armour, Kudashev, Burrage and Shirk
 | [<img src="Wiki/Nikolay-Danilovich-Kudashev-1784-1813/images/nikolay-kudashev.jpg" width="120" alt="Prince Nikolay Kudashev">](Wiki/Nikolay-Danilovich-Kudashev-1784-1813/README-Nikolay-Danilovich-Kudashev-1784-1813.md) | [<img src="Wiki/Albert-Cameron-Burrage-Sr-1859-1931/images/albert-burrage.jpg" width="120" alt="Albert Cameron Burrage">](Wiki/Albert-Cameron-Burrage-Sr-1859-1931/README-Albert-Cameron-Burrage-Sr-1859-1931.md) | [<img src="Wiki/Anne-Bell-Burrage-1890-1983/images/anne-burrage.jpg" width="120" alt="Anne Bell Burrage">](Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md) | [<img src="Wiki/James-Whitehill-Shirk-1832-1873/images/james-shirk.png" width="120" alt="James W. Shirk">](Wiki/James-Whitehill-Shirk-1832-1873/README-James-Whitehill-Shirk-1832-1873.md) |
 | :---: | :---: | :---: | :---: |
 | **Prince Nikolay Kudashev**<br>1784–1813<br>general of the Napoleonic Wars | **Albert Cameron Burrage**<br>1859–1931<br>copper and orchids | **Anne Bell Burrage**<br>1893–1983<br>gardener | **James W. Shirk**<br>1832–1873<br>gunboat captain at Shiloh |
-
-
-
-### 🧬 What's a GEDCOM file?
-
-GEDCOM (GEnealogical Data COMmunication) is the common language of family trees. It was created in the 1980s by The Church of Jesus Christ of Latter-day Saints for FamilySearch, and nearly every genealogy program and website can read and write it: Ancestry, MyHeritage, Geni, WikiTree, Gramps and many more.
-
-A `.ged` file is plain text. Each line starts with a level number and a tag, so it can be read by people as well as programs. Here's George Armour, shortened a little, from my master tree:
-
-```text
-0 @I20@ INDI
-1 NAME George /Armour/
-1 SEX M
-1 BIRT
-2 DATE 24 APR 1812
-2 PLAC Campbeltown, Argyll, Scotland
-1 DEAT
-2 DATE 13 JUN 1881
-2 PLAC Brighton, Sussex, England
-```
-
-People (`INDI`) are joined into families (`FAM`) that name the husband, the wife and the children, and that's how the tree is built. Because it's a shared, open format, my family history isn't locked into any one website or program.
-
-There are also folders for four families. The folders are named after the birth surnames of my grandparents: [Armour](Armour/README-Armour.md), [Kudashev](Kudashev/README-Kudashev.md), [Burrage](Burrage/README-Burrage.md) and [Shirk](Shirk/README-Shirk.md).
-
-Good places to start:
-
-* [The GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) ~ everyone with a biography, connected
-* [Peeps in My Family](Peeps-in-My-Family.md) ~ the notable people in the four families, with my recollections
-* [Granny's lineage chart](Kudashev/kudashev-lineage-chart.html) ~ my grandmother's ancestors and relatives, with portraits and dates
 
 ## 🔍 Help wanted: open mysteries
 
