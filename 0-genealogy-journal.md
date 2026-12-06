@@ -8,6 +8,12 @@ Newest first. Each one is a tagged snapshot of this repository on GitHub.
 
 ## 2026-12-05
 
+* **Placeholder pages for 47 brothers and sisters.** The GEDCOM Viewer can now show the siblings of every ancestor, and every sibling already in the master tree had a page, so the missing ones came from the August 2025 Geni export, matched on Geni ids. Each gets a Wiki folder whose README holds only what Geni records: dates, places, parents, the rest of the family, Geni's "About" notes summarized, and open questions, under a 🚧 Placeholder notice. Each is also in the master tree, joined to their parents' family, with a NOTE that the facts are Geni's alone. They are the brothers and sisters of Norman Armour Sr (5), Sergei Vladimirovich Kudashev (4), Vladimir Sergeyevich Kudashev (7), Olga Nikolaevna Horvat (11), Anastasia Fyodorovna Trepova (4), Albert Cameron Burrage Jr (3) and Sr (3), Alice Hathaway Haskell (4) and Francis Hathaway Haskell (6).
+  * Russian names written only in Cyrillic on Geni are transliterated the way the Wiki already spells the families (Kudashev, Horvat, Trepova), with the Cyrillic kept under Names and Spellings. Married women's folders add the married name Geni gives, as the Wiki does (Caroline-Watts-Haskell-Lee).
+  * Left out: siblings of George Armour, Maximilian von Nieroth and George Sanderson Burrage, whose parents aren't in the tree, so they wouldn't show; Nancy Burrage, my mother's sister, with no dates, whom the viewer would treat as possibly living; and four likely Geni duplicates, "Fred" and "Tom" Haskell (both marked female), an undated William Armour and "Alice Whitehouse".
+  * In the viewer, the siblings of the great-great-grandparents need Ancestors set to 5, so their parents are drawn. Checked in headless Chrome with the local master tree: 122 people shown, all 47 with biography and Geni links, and none of the boxes overlapping.
+  * Worth a look: Geni gives Alexandra Sergeyevna Kudasheva the married name Berdyaev. Was she the mother of the philosopher Nikolai Berdyaev?
+
 * **"What's a GEDCOM file?" moved to the viewer.** The section now lives in the [GEDCOM Viewer README](https://github.com/theo-armour/gedcom-viewer#whats-a-gedcom-file), beside the program that reads the files. Here, "a GEDCOM file" in the About section links to it. The paragraphs on the four family folders and "Good places to start", which had ended up under the family portraits, moved up to the end of About.
 
 ## 2026-11-29

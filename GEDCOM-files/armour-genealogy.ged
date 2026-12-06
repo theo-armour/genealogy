@@ -1783,6 +1783,11 @@
 1 WIFE @I11@
 1 CHIL @I05@
 1 CHIL @I12@
+1 CHIL @I64@
+1 CHIL @I65@
+1 CHIL @I66@
+1 CHIL @I67@
+1 CHIL @I68@
 1 MARR
 2 DATE 27 APR 1882
 2 PLAC Chicago, Illinois, USA
@@ -1797,6 +1802,9 @@
 1 HUSB @I16@
 1 WIFE @I17@
 1 CHIL @I07@
+1 CHIL @I95@
+1 CHIL @I96@
+1 CHIL @I97@
 1 MARR
 2 DATE 10 NOV 1885
 0 @F07@ FAM
@@ -1824,6 +1832,10 @@
 1 HUSB @I25@
 1 WIFE @I26@
 1 CHIL @I13@
+1 CHIL @I69@
+1 CHIL @I70@
+1 CHIL @I71@
+1 CHIL @I72@
 0 @F11@ FAM
 1 HUSB @I27@
 1 WIFE @I28@
@@ -1833,12 +1845,19 @@
 1 HUSB @I30@
 1 WIFE @I31@
 1 CHIL @I16@
+1 CHIL @I98@
+1 CHIL @I99@
+1 CHIL @I100@
 1 MARR
 2 DATE 1 JAN 1851
 0 @F13@ FAM
 1 HUSB @I32@
 1 WIFE @I33@
 1 CHIL @I17@
+1 CHIL @I101@
+1 CHIL @I102@
+1 CHIL @I103@
+1 CHIL @I104@
 1 MARR
 2 DATE BEF 1857
 0 @F14@ FAM
@@ -1861,6 +1880,13 @@
 1 CHIL @C04@
 1 CHIL @I25@
 1 CHIL @C05@
+1 CHIL @I73@
+1 CHIL @I74@
+1 CHIL @I75@
+1 CHIL @I76@
+1 CHIL @I77@
+1 CHIL @I78@
+1 CHIL @I79@
 0 @F18@ FAM
 1 HUSB @I40@
 1 WIFE @C06@
@@ -1869,10 +1895,20 @@
 1 CHIL @I42@
 1 CHIL @I43@
 1 CHIL @I44@
+1 CHIL @I91@
+1 CHIL @I92@
+1 CHIL @I93@
+1 CHIL @I94@
 0 @F19@ FAM
 1 HUSB @I45@
 1 WIFE @C07@
 1 CHIL @I32@
+1 CHIL @I105@
+1 CHIL @I106@
+1 CHIL @I107@
+1 CHIL @I108@
+1 CHIL @I109@
+1 CHIL @I110@
 1 MARR
 2 DATE 1826
 2 NOTE Intention recorded 1 July 1826; Geni gives 27 July 1827.
@@ -1942,7 +1978,824 @@
 1 HUSB @I61@
 1 WIFE @I62@
 1 CHIL @I26@
+1 CHIL @I80@
+1 CHIL @I81@
+1 CHIL @I82@
+1 CHIL @I83@
+1 CHIL @I84@
+1 CHIL @I85@
+1 CHIL @I86@
+1 CHIL @I87@
+1 CHIL @I88@
+1 CHIL @I89@
+1 CHIL @I90@
 1 MARR
 2 DATE 28 APR 1821
 2 PLAC Revovka, Yekaterinoslav Governorate, Russian Empire
+0 @I64@ INDI
+1 NAME George /Armour/
+2 GIVN George
+2 SURN Armour
+1 SEX M
+1 BIRT
+2 DATE ABT 1885
+1 FAMC @F04@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:3967174753070039507
+2 TYPE Geni
+1 REFN George-Armour-1885-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/George-Armour-1885-unknown/README-George-Armour-1885-unknown.md
+0 @I65@ INDI
+1 NAME Paul /Armour/
+2 GIVN Paul
+2 SURN Armour
+1 SEX M
+1 BIRT
+2 DATE 1886
+1 DEAT
+2 DATE 1886
+1 FAMC @F04@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:3967179781160024413
+2 TYPE Geni
+1 REFN Paul-Armour-1886-1886
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Paul-Armour-1886-1886/README-Paul-Armour-1886-1886.md
+0 @I66@ INDI
+1 NAME William /Armour/
+2 GIVN William
+2 SURN Armour
+1 SEX M
+1 BIRT
+2 DATE 23 JAN 1892
+2 PLAC Chicago, Illinois, USA
+1 DEAT
+2 DATE 23 OCT 1958
+2 PLAC New York, New York, USA
+1 FAMC @F04@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000002898111577
+2 TYPE Geni
+1 REFN William-Armour-1892-1958
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/William-Armour-1892-1958/README-William-Armour-1892-1958.md
+0 @I67@ INDI
+1 NAME Allison /Armour/
+2 GIVN Allison
+2 SURN Armour
+1 SEX M
+1 BIRT
+2 DATE 1897
+1 DEAT
+2 DATE 1945
+1 FAMC @F04@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:364470185990002499
+2 TYPE Geni
+1 REFN Allison-Armour-1897-1945
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Allison-Armour-1897-1945/README-Allison-Armour-1897-1945.md
+0 @I68@ INDI
+1 NAME Edmund /Armour/
+2 GIVN Edmund
+2 SURN Armour
+1 SEX M
+1 BIRT
+2 DATE 1899
+1 DEAT
+2 DATE 1912
+2 PLAC Concord, New Hampshire, USA
+1 FAMC @F04@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:364470437660011090
+2 TYPE Geni
+1 REFN Edmund-Armour-1899-1912
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Edmund-Armour-1899-1912/README-Edmund-Armour-1899-1912.md
+0 @I69@ INDI
+1 NAME Melitina Vladimirovna /Kudasheva/
+2 GIVN Melitina Vladimirovna
+2 SURN Kudasheva
+1 NAME Melitina Vladimirovna /Volkovitskaya/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 1 MAY 1858
+2 PLAC Russia
+1 FAMC @F10@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000092447109241
+2 TYPE Geni
+1 REFN Melitina-Vladimirovna-Kudasheva-Volkovitskaya-1858-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Melitina-Vladimirovna-Kudasheva-Volkovitskaya-1858-unknown/README-Melitina-Vladimirovna-Kudasheva-Volkovitskaya-1858-unknown.md
+0 @I70@ INDI
+1 NAME Vladimir Vladimirovich /Kudashev/
+2 GIVN Vladimir Vladimirovich
+2 SURN Kudashev
+1 SEX M
+1 BIRT
+2 DATE 1866
+1 DEAT
+2 DATE 1922
+1 FAMC @F10@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:364589561310013688
+2 TYPE Geni
+1 REFN Vladimir-Vladimirovich-Kudashev-1866-1922
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Vladimir-Vladimirovich-Kudashev-1866-1922/README-Vladimir-Vladimirovich-Kudashev-1866-1922.md
+0 @I71@ INDI
+1 NAME Vsevolod Vladimirovich /Kudashev/
+2 GIVN Vsevolod Vladimirovich
+2 SURN Kudashev
+1 SEX M
+1 BIRT
+2 DATE 1870
+1 FAMC @F10@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:364535199680002431
+2 TYPE Geni
+1 REFN Vsevolod-Vladimirovich-Kudashev-1870-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Vsevolod-Vladimirovich-Kudashev-1870-unknown/README-Vsevolod-Vladimirovich-Kudashev-1870-unknown.md
+0 @I72@ INDI
+1 NAME Maria Vladimirovna /Kudasheva/
+2 GIVN Maria Vladimirovna
+2 SURN Kudasheva
+1 SEX F
+1 FAMC @F10@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:364556440970013773
+2 TYPE Geni
+1 REFN Maria-Vladimirovna-Kudasheva-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Maria-Vladimirovna-Kudasheva-unknown-unknown/README-Maria-Vladimirovna-Kudasheva-unknown-unknown.md
+0 @I73@ INDI
+1 NAME Viktor Sergeyevich /Kudashev/
+2 GIVN Viktor Sergeyevich
+2 SURN Kudashev
+1 SEX M
+1 BIRT
+2 DATE 1826
+1 DEAT
+2 DATE 1862
+1 FAMC @F17@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000018975902563
+2 TYPE Geni
+1 REFN Viktor-Sergeyevich-Kudashev-1826-1862
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Viktor-Sergeyevich-Kudashev-1826-1862/README-Viktor-Sergeyevich-Kudashev-1826-1862.md
+0 @I74@ INDI
+1 NAME Maria Sergeyevna /Kudasheva/
+2 GIVN Maria Sergeyevna
+2 SURN Kudasheva
+1 NAME Maria Sergeyevna /Podolinskaya/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 1827
+1 DEAT
+2 DATE 2 APR 1901
+2 PLAC Paris, France
+1 BURI
+2 PLAC Kiev, Russian Empire
+1 FAMC @F17@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000015780965055
+2 TYPE Geni
+1 REFN Maria-Sergeyevna-Kudasheva-Podolinskaya-1827-1901
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Maria-Sergeyevna-Kudasheva-Podolinskaya-1827-1901/README-Maria-Sergeyevna-Kudasheva-Podolinskaya-1827-1901.md
+0 @I75@ INDI
+1 NAME Nikolai Sergeyevich /Kudashev/
+2 GIVN Nikolai Sergeyevich
+2 SURN Kudashev
+1 SEX M
+1 BIRT
+2 DATE 1829
+2 PLAC Kiev, Russian Empire
+1 DEAT
+2 DATE 16 MAR 1899
+1 FAMC @F17@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000174431487291
+2 TYPE Geni
+1 REFN Nikolai-Sergeyevich-Kudashev-1829-1899
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Nikolai-Sergeyevich-Kudashev-1829-1899/README-Nikolai-Sergeyevich-Kudashev-1829-1899.md
+0 @I76@ INDI
+1 NAME Yekaterina Sergeyevna /Kudasheva/
+2 GIVN Yekaterina Sergeyevna
+2 SURN Kudasheva
+1 SEX F
+1 BIRT
+2 DATE 1831
+1 DEAT
+2 DATE 1919
+1 FAMC @F17@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000018976385005
+2 TYPE Geni
+1 REFN Yekaterina-Sergeyevna-Kudasheva-1831-1919
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yekaterina-Sergeyevna-Kudasheva-1831-1919/README-Yekaterina-Sergeyevna-Kudasheva-1831-1919.md
+0 @I77@ INDI
+1 NAME Olga Sergeyevna /Kudasheva/
+2 GIVN Olga Sergeyevna
+2 SURN Kudasheva
+1 SEX F
+1 BIRT
+2 DATE 1836
+1 DEAT
+2 DATE 8 DEC 1893
+1 FAMC @F17@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000071470204877
+2 TYPE Geni
+1 REFN Olga-Sergeyevna-Kudasheva-1836-1893
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Olga-Sergeyevna-Kudasheva-1836-1893/README-Olga-Sergeyevna-Kudasheva-1836-1893.md
+0 @I78@ INDI
+1 NAME Alexandra Sergeyevna /Kudasheva/
+2 GIVN Alexandra Sergeyevna
+2 SURN Kudasheva
+1 NAME Alexandra Sergeyevna /Berdyaeva/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 1838
+1 DEAT
+2 DATE 1912
+1 FAMC @F17@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000015778152134
+2 TYPE Geni
+1 REFN Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912/README-Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912.md
+0 @I79@ INDI
+1 NAME Alexei Sergeyevich /Kudashev/
+2 GIVN Alexei Sergeyevich
+2 SURN Kudashev
+1 SEX M
+1 FAMC @F17@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000187001298824
+2 TYPE Geni
+1 REFN Alexei-Sergeyevich-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexei-Sergeyevich-Kudashev-unknown-unknown/README-Alexei-Sergeyevich-Kudashev-unknown-unknown.md
+0 @I80@ INDI
+1 NAME Nikolai Nikolaevich /Horvat/
+2 GIVN Nikolai Nikolaevich
+2 SURN Horvat
+1 SEX M
+1 BIRT
+2 DATE 16 JUL 1826
+2 PLAC Yelisavetgrad, Russian Empire
+1 FAMC @F32@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000032951767087
+2 TYPE Geni
+1 REFN Nikolai-Nikolaevich-Horvat-1826-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Nikolai-Nikolaevich-Horvat-1826-unknown/README-Nikolai-Nikolaevich-Horvat-1826-unknown.md
+0 @I81@ INDI
+1 NAME Alexander Nikolaevich /Horvat/
+2 GIVN Alexander Nikolaevich
+2 SURN Horvat
+1 SEX M
+1 BIRT
+2 DATE 15 FEB 1828
+2 PLAC Tsybulevka, Russian Empire
+1 FAMC @F32@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000122282439821
+2 TYPE Geni
+1 REFN Alexander-Nikolaevich-Horvat-1828-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexander-Nikolaevich-Horvat-1828-unknown/README-Alexander-Nikolaevich-Horvat-1828-unknown.md
+0 @I82@ INDI
+1 NAME Lev Nikolaevich /Horvat/
+2 GIVN Lev Nikolaevich
+2 SURN Horvat
+1 SEX M
+1 BIRT
+2 DATE 6 MAR 1829
+2 PLAC Revovka, Yekaterinoslav Governorate, Russian Empire
+1 DEAT
+2 DATE 20 MAR 1829
+2 PLAC Revovka, Yekaterinoslav Governorate, Russian Empire
+1 FAMC @F32@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000122281037825
+2 TYPE Geni
+1 REFN Lev-Nikolaevich-Horvat-1829-1829
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Lev-Nikolaevich-Horvat-1829-1829/README-Lev-Nikolaevich-Horvat-1829-1829.md
+0 @I83@ INDI
+1 NAME Mikhail Nikolaevich /Horvat/
+2 GIVN Mikhail Nikolaevich
+2 SURN Horvat
+1 SEX M
+1 BIRT
+2 DATE 1833
+1 FAMC @F32@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000019186747652
+2 TYPE Geni
+1 REFN Mikhail-Nikolaevich-Horvat-1833-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Mikhail-Nikolaevich-Horvat-1833-unknown/README-Mikhail-Nikolaevich-Horvat-1833-unknown.md
+0 @I84@ INDI
+1 NAME Leonid /Horvat/
+2 GIVN Leonid
+2 SURN Horvat
+1 SEX M
+1 BIRT
+2 DATE 26 JUL 1834
+2 PLAC Odessa, Russian Empire
+1 DEAT
+2 DATE 1881
+2 PLAC London, England
+1 FAMC @F32@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000019186705034
+2 TYPE Geni
+1 REFN Leonid-Horvat-1834-1881
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Leonid-Horvat-1834-1881/README-Leonid-Horvat-1834-1881.md
+0 @I85@ INDI
+1 NAME Fyodor /Horvat/
+2 GIVN Fyodor
+2 SURN Horvat
+1 SEX M
+1 BIRT
+2 DATE ABT 1835
+1 DEAT
+2 DATE 1860
+1 FAMC @F32@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000019187010135
+2 TYPE Geni
+1 REFN Fyodor-Horvat-1835-1860
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Fyodor-Horvat-1835-1860/README-Fyodor-Horvat-1835-1860.md
+0 @I86@ INDI
+1 NAME Viktor Nikolaevich /Horvat/
+2 GIVN Viktor Nikolaevich
+2 SURN Horvat
+1 SEX M
+1 BIRT
+2 DATE 25 AUG 1835
+2 PLAC Odessa, Russian Empire
+1 FAMC @F32@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000122281862821
+2 TYPE Geni
+1 REFN Viktor-Nikolaevich-Horvat-1835-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Viktor-Nikolaevich-Horvat-1835-unknown/README-Viktor-Nikolaevich-Horvat-1835-unknown.md
+0 @I87@ INDI
+1 NAME Alexei Nikolaevich /Horvat/
+2 GIVN Alexei Nikolaevich
+2 SURN Horvat
+1 SEX M
+1 BIRT
+2 DATE 22 DEC 1836
+1 DEAT
+2 DATE 1926
+1 FAMC @F32@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000032951668184
+2 TYPE Geni
+1 REFN Alexei-Nikolaevich-Horvat-1836-1926
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexei-Nikolaevich-Horvat-1836-1926/README-Alexei-Nikolaevich-Horvat-1836-1926.md
+0 @I88@ INDI
+1 NAME Yegor Nikolaevich /Horvat/
+2 GIVN Yegor Nikolaevich
+2 SURN Horvat
+1 SEX M
+1 BIRT
+2 DATE 9 APR 1838
+1 FAMC @F32@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000032951966850
+2 TYPE Geni
+1 REFN Yegor-Nikolaevich-Horvat-1838-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yegor-Nikolaevich-Horvat-1838-unknown/README-Yegor-Nikolaevich-Horvat-1838-unknown.md
+0 @I89@ INDI
+1 NAME Sergei Nikolaevich /Horvat/
+2 GIVN Sergei Nikolaevich
+2 SURN Horvat
+1 SEX M
+1 BIRT
+2 DATE 10 APR 1842
+1 FAMC @F32@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000032951861935
+2 TYPE Geni
+1 REFN Sergei-Nikolaevich-Horvat-1842-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Sergei-Nikolaevich-Horvat-1842-unknown/README-Sergei-Nikolaevich-Horvat-1842-unknown.md
+0 @I90@ INDI
+1 NAME Vladimir Nikolaevich /Horvat/
+2 GIVN Vladimir Nikolaevich
+2 SURN Horvat
+1 SEX M
+1 BIRT
+2 DATE ABT 1841
+1 DEAT
+2 DATE 1903
+1 FAMC @F32@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000019186843732
+2 TYPE Geni
+1 REFN Vladimir-Nikolaevich-Horvat-1841-1903
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Vladimir-Nikolaevich-Horvat-1841-1903/README-Vladimir-Nikolaevich-Horvat-1841-1903.md
+0 @I91@ INDI
+1 NAME Yevgeniya Fyodorovna /Trepova/
+2 GIVN Yevgeniya Fyodorovna
+2 SURN Trepova
+1 NAME Yevgeniya Fyodorovna /Albertova/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 1850
+1 FAMC @F18@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000023106766143
+2 TYPE Geni
+1 REFN Yevgeniya-Fyodorovna-Trepova-Albertova-1850-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yevgeniya-Fyodorovna-Trepova-Albertova-1850-unknown/README-Yevgeniya-Fyodorovna-Trepova-Albertova-1850-unknown.md
+0 @I92@ INDI
+1 NAME Yuliya Fyodorovna /Trepova/
+2 GIVN Yuliya Fyodorovna
+2 SURN Trepova
+1 NAME Yuliya Fyodorovna /Sukhodolskaya/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 1851
+1 DEAT
+2 DATE 1923
+1 FAMC @F18@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000023106518411
+2 TYPE Geni
+1 REFN Yuliya-Fyodorovna-Trepova-Sukhodolskaya-1851-1923
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yuliya-Fyodorovna-Trepova-Sukhodolskaya-1851-1923/README-Yuliya-Fyodorovna-Trepova-Sukhodolskaya-1851-1923.md
+0 @I93@ INDI
+1 NAME Yelizaveta Fyodorovna /Trepova/
+2 GIVN Yelizaveta Fyodorovna
+2 SURN Trepova
+1 NAME Yelizaveta Fyodorovna /Mosolova/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 1858
+1 DEAT
+2 DATE 1920
+1 FAMC @F18@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:3966967543780044885
+2 TYPE Geni
+1 REFN Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920/README-Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920.md
+0 @I94@ INDI
+1 NAME Sofya Fyodorovna /Trepova/
+2 GIVN Sofya Fyodorovna
+2 SURN Trepova
+1 NAME Sofya Fyodorovna /von Nieroth/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 1854
+2 PLAC Kiev, Russian Empire
+1 DEAT
+2 DATE 1927
+2 PLAC Nice, France
+1 FAMC @F18@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000018118695119
+2 TYPE Geni
+1 REFN Sofya-Fyodorovna-Trepova-von-Nieroth-1854-1927
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Sofya-Fyodorovna-Trepova-von-Nieroth-1854-1927/README-Sofya-Fyodorovna-Trepova-von-Nieroth-1854-1927.md
+0 @I95@ INDI
+1 NAME Russell /Burrage/
+2 GIVN Russell
+2 SURN Burrage
+1 SEX M
+1 FAMC @F06@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:364483408210003364
+2 TYPE Geni
+1 REFN Russell-Burrage-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Russell-Burrage-unknown-unknown/README-Russell-Burrage-unknown-unknown.md
+0 @I96@ INDI
+1 NAME Bessie /Burrage/
+2 GIVN Bessie
+2 SURN Burrage
+1 SEX F
+1 FAMC @F06@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:364483533010003345
+2 TYPE Geni
+1 REFN Bessie-Burrage-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Bessie-Burrage-unknown-unknown/README-Bessie-Burrage-unknown-unknown.md
+0 @I97@ INDI
+1 NAME Francis /Burrage/
+2 GIVN Francis
+2 SURN Burrage
+1 SEX M
+1 FAMC @F06@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:364483773790006992
+2 TYPE Geni
+1 REFN Francis-Burrage-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Francis-Burrage-unknown-unknown/README-Francis-Burrage-unknown-unknown.md
+0 @I98@ INDI
+1 NAME Cora Chamberlain /Burrage/
+2 GIVN Cora Chamberlain
+2 SURN Burrage
+1 SEX F
+1 BIRT
+2 DATE 29 DEC 1851
+1 FAMC @F12@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000005771651219
+2 TYPE Geni
+1 REFN Cora-Chamberlain-Burrage-1851-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Cora-Chamberlain-Burrage-1851-unknown/README-Cora-Chamberlain-Burrage-1851-unknown.md
+0 @I99@ INDI
+1 NAME William Henry /Burrage/
+2 GIVN William Henry
+2 SURN Burrage
+1 SEX M
+1 BIRT
+2 DATE 11 MAR 1854
+1 DEAT
+2 DATE 19 MAR 1854
+1 FAMC @F12@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000005771364261
+2 TYPE Geni
+1 REFN William-Henry-Burrage-1854-1854
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/William-Henry-Burrage-1854-1854/README-William-Henry-Burrage-1854-1854.md
+0 @I100@ INDI
+1 NAME Martha Bayley /Burrage/
+2 GIVN Martha Bayley
+2 SURN Burrage
+1 SEX F
+1 BIRT
+2 DATE 20 JUN 1855
+1 DEAT
+2 DATE 25 JUL 1855
+1 FAMC @F12@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000005771057622
+2 TYPE Geni
+1 REFN Martha-Bayley-Burrage-1855-1855
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Martha-Bayley-Burrage-1855-1855/README-Martha-Bayley-Burrage-1855-1855.md
+0 @I101@ INDI
+1 NAME Francis Hathaway /Haskell/ Jr
+2 GIVN Francis Hathaway
+2 SURN Haskell
+2 NSFX Jr
+1 SEX M
+1 BIRT
+2 DATE 19 JUL 1863
+2 PLAC Hong Kong
+1 DEAT
+2 DATE 1 MAR 1927
+2 PLAC Brookline, Massachusetts, USA
+1 FAMC @F13@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000002789973083
+2 TYPE Geni
+1 REFN Francis-Hathaway-Haskell-Jr-1863-1927
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Francis-Hathaway-Haskell-Jr-1863-1927/README-Francis-Hathaway-Haskell-Jr-1863-1927.md
+0 @I102@ INDI
+1 NAME Elizabeth Hathaway /Haskell/
+2 GIVN Elizabeth Hathaway
+2 SURN Haskell
+1 SEX F
+1 FAMC @F13@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000002789973050
+2 TYPE Geni
+1 REFN Elizabeth-Hathaway-Haskell-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Elizabeth-Hathaway-Haskell-unknown-unknown/README-Elizabeth-Hathaway-Haskell-unknown-unknown.md
+0 @I103@ INDI
+1 NAME Robert Hathaway /Haskell/
+2 GIVN Robert Hathaway
+2 SURN Haskell
+1 SEX M
+1 BIRT
+2 PLAC Hong Kong
+1 DEAT
+2 PLAC China
+1 FAMC @F13@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000002789973075
+2 TYPE Geni
+1 REFN Robert-Hathaway-Haskell-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Robert-Hathaway-Haskell-unknown-unknown/README-Robert-Hathaway-Haskell-unknown-unknown.md
+0 @I104@ INDI
+1 NAME Sarah Anne /Haskell/
+2 GIVN Sarah Anne
+2 SURN Haskell
+1 SEX F
+1 BIRT
+2 PLAC Hong Kong
+1 FAMC @F13@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000002789973089
+2 TYPE Geni
+1 REFN Sarah-Anne-Haskell-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Sarah-Anne-Haskell-unknown-unknown/README-Sarah-Anne-Haskell-unknown-unknown.md
+0 @I105@ INDI
+1 NAME Alice Hathaway /Haskell/
+2 GIVN Alice Hathaway
+2 SURN Haskell
+1 NAME Alice Hathaway /Cunningham/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 1829
+1 DEAT
+2 DATE 4 JAN 1908
+2 PLAC Bolton, Massachusetts, USA
+1 BURI
+2 PLAC Eastwood Cemetery
+1 FAMC @F19@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000028260778102
+2 TYPE Geni
+1 REFN Alice-Hathaway-Haskell-Cunningham-1829-1908
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alice-Hathaway-Haskell-Cunningham-1829-1908/README-Alice-Hathaway-Haskell-Cunningham-1829-1908.md
+0 @I106@ INDI
+1 NAME Elizabeth /Haskell/
+2 GIVN Elizabeth
+2 SURN Haskell
+1 SEX F
+1 BIRT
+2 DATE 1834
+2 PLAC England
+1 FAMC @F19@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000028260820133
+2 TYPE Geni
+1 REFN Elizabeth-Haskell-1834-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Elizabeth-Haskell-1834-unknown/README-Elizabeth-Haskell-1834-unknown.md
+0 @I107@ INDI
+1 NAME Caroline Watts /Haskell/
+2 GIVN Caroline Watts
+2 SURN Haskell
+1 NAME Caroline Watts /Lee/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 4 JAN 1835
+2 PLAC Boston, Massachusetts, USA
+1 DEAT
+2 DATE 14 JAN 1914
+2 PLAC Boston, Massachusetts, USA
+1 BURI
+2 DATE AFT 14 JAN 1914
+2 PLAC Mount Auburn Cemetery, Cambridge, Massachusetts, USA
+1 FAMC @F19@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000003076318205
+2 TYPE Geni
+1 REFN Caroline-Watts-Haskell-Lee-1835-1914
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Caroline-Watts-Haskell-Lee-1835-1914/README-Caroline-Watts-Haskell-Lee-1835-1914.md
+0 @I108@ INDI
+1 NAME Thomas Hathaway /Haskell/
+2 GIVN Thomas Hathaway
+2 SURN Haskell
+1 SEX M
+1 BIRT
+2 DATE 1837
+1 DEAT
+2 DATE 9 JUL 1893
+2 PLAC Hackensack, New Jersey, USA
+1 BURI
+2 PLAC Cedar Lawn Cemetery
+1 FAMC @F19@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000028260696065
+2 TYPE Geni
+1 REFN Thomas-Hathaway-Haskell-1837-1893
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Thomas-Hathaway-Haskell-1837-1893/README-Thomas-Hathaway-Haskell-1837-1893.md
+0 @I109@ INDI
+1 NAME Frederick Elihu /Haskell/
+2 GIVN Frederick Elihu
+2 SURN Haskell
+1 SEX M
+1 BIRT
+2 DATE 1843
+1 DEAT
+2 DATE 5 JUL 1909
+2 PLAC Manhattan, New York, USA
+1 FAMC @F19@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000028260431503
+2 TYPE Geni
+1 REFN Frederick-Elihu-Haskell-1843-1909
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Frederick-Elihu-Haskell-1843-1909/README-Frederick-Elihu-Haskell-1843-1909.md
+0 @I110@ INDI
+1 NAME Charlotte Green /Haskell/
+2 GIVN Charlotte Green
+2 SURN Haskell
+1 NAME Charlotte Green /Bullard/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 1845
+2 PLAC New Bedford, Massachusetts, USA
+1 DEAT
+2 DATE 20 FEB 1897
+2 PLAC Millburn, New Jersey, USA
+1 BURI
+2 PLAC Rural Cemetery
+1 FAMC @F19@
+1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 REFN geni:6000000028260584794
+2 TYPE Geni
+1 REFN Charlotte-Green-Haskell-Bullard-1845-1897
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Charlotte-Green-Haskell-Bullard-1845-1897/README-Charlotte-Green-Haskell-Bullard-1845-1897.md
 0 TRLR
