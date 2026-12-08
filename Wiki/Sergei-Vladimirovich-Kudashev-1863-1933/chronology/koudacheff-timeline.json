@@ -1,0 +1,1189 @@
+{
+  "format": "TimelineJS3 JSON + extension fields (location, sources, meta)",
+  "meta": {
+    "id": "koudacheff",
+    "version": "1 (provisional)",
+    "created": "2026-12-07",
+    "subject": "Prince Serge Wladimirowitch Koudacheff (1863–1933)",
+    "aliases": [
+      "Sergei Vladimirovich Kudashev",
+      "Serge Koudacheff"
+    ],
+    "derived_from": "Koudacheff provisional chronology - version 1.pdf",
+    "calendar_note": "Dates are copied as written in the source chronology. Russia used the Julian calendar until February 1918 (12 days behind the Gregorian in the 1800s, 13 in the 1900s); which calendar each Russian date uses has not been established."
+  },
+  "title": {
+    "text": {
+      "headline": "Prince Serge Wladimirowitch Koudacheff",
+      "text": "1863–1933. Provisional chronology, version 1."
+    }
+  },
+  "events": [
+    {
+      "unique_id": "ssk-birth",
+      "start_date": {
+        "year": 1863,
+        "month": 9,
+        "day": 14
+      },
+      "text": {
+        "headline": "Birth of Prince Serge Koudacheff",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Kiev",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "Geni"
+      ]
+    },
+    {
+      "unique_id": "ssk-father-death",
+      "start_date": {
+        "year": 1871,
+        "month": 10,
+        "day": 2
+      },
+      "text": {
+        "headline": "Death of his father, Wladimir Koudacheff",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Kiev",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "Geni"
+      ]
+    },
+    {
+      "unique_id": "ssk-nikolaev-cavalry-school",
+      "start_date": {
+        "year": 1878
+      },
+      "text": {
+        "headline": "Graduates from the Nikolaev Cavalry School",
+        "text": ""
+      },
+      "group": "Education & military",
+      "location": "St. Petersburg",
+      "sources": [
+        "Historical sketch of the history of the Nicholas Cavalry School 1823–1898 (1898)"
+      ]
+    },
+    {
+      "unique_id": "ssk-aleksandrovsk-military-school",
+      "start_date": {
+        "year": 1884
+      },
+      "text": {
+        "headline": "Graduates from the Aleksandrovsk Military School",
+        "text": "Rank: Lieutenant (reserve guards infantry officer)."
+      },
+      "group": "Education & military",
+      "location": "Moscow",
+      "sources": [
+        "Historical overview of the history of the Aleksandrovsk Military School 1863–1901 (1901)"
+      ]
+    },
+    {
+      "unique_id": "ssk-preobrazhensky-adc",
+      "start_date": {
+        "year": 1884
+      },
+      "end_date": {
+        "year": 1888
+      },
+      "display_date": "undated (listed between 1884 and 1888)",
+      "text": {
+        "headline": "Aide-de-Camp, Preobrazhensky regiment; appointed Captain",
+        "text": "No date in the source chronology; placed by its position in the table. Research note (1): online research to be prepared for Russian sources."
+      },
+      "group": "Education & military",
+      "location": "St. Petersburg",
+      "sources": [
+        "Gil Blas literary magazine, edition 28.01.1895",
+        "Bibliothèque Nationale de France",
+        "Joint-Stock Companies (JSC) and share-based enterprises in Russia, 22.06.1916"
+      ]
+    },
+    {
+      "unique_id": "ssk-land-bank-senior-clerk",
+      "start_date": {
+        "year": 1888,
+        "month": 5,
+        "day": 3
+      },
+      "text": {
+        "headline": "Senior Clerk – Titular Councillor, State Land Bank of the Nobility",
+        "text": "Appointment as per 03.05.1888."
+      },
+      "group": "Civil service & court",
+      "location": "St. Petersburg",
+      "sources": [
+        "Gazette of the Senate, St. Petersburg, edition May 1888"
+      ]
+    },
+    {
+      "unique_id": "ssk-land-bank-provincial-secretary",
+      "start_date": {
+        "year": 1889,
+        "month": 5,
+        "day": 27
+      },
+      "text": {
+        "headline": "Provincial Secretary, State Land Bank of the Nobility",
+        "text": "Appointment as per 27.05.1889."
+      },
+      "group": "Civil service & court",
+      "location": "St. Petersburg",
+      "sources": [
+        "Gazette of the Senate, St. Petersburg, edition 05.11.1891"
+      ]
+    },
+    {
+      "unique_id": "ssk-paris-world-exhibition",
+      "start_date": {
+        "year": 1889
+      },
+      "text": {
+        "headline": "Takes part in the Paris World Exhibition (Russian delegation)",
+        "text": "Research note (2): research ongoing with local authorities in Paris."
+      },
+      "group": "Art & collecting",
+      "location": "Paris",
+      "sources": [
+        "Exposition Universelle Internationale de 1889 à Paris – Catalogue Général Officiel – Tome Premier, Groupe I Oeuvres d’Art, Classes 1 à 5",
+        "Bibliothèque Nationale de France"
+      ]
+    },
+    {
+      "unique_id": "ssk-post-telegraph-titular-adviser",
+      "start_date": {
+        "year": 1890
+      },
+      "text": {
+        "headline": "Titular Adviser, Main Administration of Post and Telegraphs",
+        "text": "Official of special assignments of the 8th class."
+      },
+      "group": "Civil service & court",
+      "location": "St. Petersburg",
+      "sources": [
+        "Gazette of the Senate, St. Petersburg, edition 29.05.1890"
+      ]
+    },
+    {
+      "unique_id": "ssk-post-telegraph-secretary",
+      "start_date": {
+        "year": 1891,
+        "month": 9,
+        "day": 19
+      },
+      "text": {
+        "headline": "Secretary to the head of the main department, Post and Telegraphs",
+        "text": "Appointment as per 19.09.1891."
+      },
+      "group": "Civil service & court",
+      "location": "St. Petersburg",
+      "sources": [
+        "Gazette of the Senate, St. Petersburg, edition 20.12.1891"
+      ]
+    },
+    {
+      "unique_id": "ssk-land-bank-moscow-manager",
+      "start_date": {
+        "year": 1892,
+        "month": 5,
+        "day": 3
+      },
+      "text": {
+        "headline": "Manager of the Moscow branch, State Land Bank for the Nobility",
+        "text": "Appointment as per 03.05.1892."
+      },
+      "group": "Civil service & court",
+      "location": "Moscow",
+      "sources": [
+        "Gazette of the Senate, St. Petersburg, edition 01.12.1892"
+      ]
+    },
+    {
+      "unique_id": "ssk-collegiate-secretary",
+      "start_date": {
+        "year": 1892,
+        "month": 10,
+        "day": 14
+      },
+      "text": {
+        "headline": "Collegiate Secretary, provincial government of St. Petersburg",
+        "text": "Junior official of special assignments under the governor of St. Petersburg (as per 14.10.1892)."
+      },
+      "group": "Civil service & court",
+      "location": "St. Petersburg",
+      "sources": [
+        "Gazette of the Senate, St. Petersburg, edition 21.05.1893"
+      ]
+    },
+    {
+      "unique_id": "ssk-marriage-vera",
+      "start_date": {
+        "year": 1894
+      },
+      "text": {
+        "headline": "Marries Vera von Nieroth",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "St. Petersburg",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "Geni"
+      ]
+    },
+    {
+      "unique_id": "ssk-collection-old-masters",
+      "start_date": {
+        "year": 1896
+      },
+      "end_date": {
+        "year": 1904
+      },
+      "display_date": "1896 – end of 1904",
+      "text": {
+        "headline": "Builds his collection of old master paintings",
+        "text": "Collecting runs from 1896 until the end of 1904."
+      },
+      "group": "Art & collecting",
+      "location": "St. Petersburg",
+      "sources": [
+        "Introduction of the collection catalogue “Vingt-cinq tableaux de la collection du prince Serge Wladimirowitch Koudacheff à St. Petersbourg”",
+        "Bibliothèque Nationale de France"
+      ]
+    },
+    {
+      "unique_id": "ssk-daughter-myra-birth",
+      "start_date": {
+        "year": 1896,
+        "month": 4,
+        "day": 7
+      },
+      "text": {
+        "headline": "Birth of his daughter Myra Koudacheff",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "St. Petersburg",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "Geni"
+      ]
+    },
+    {
+      "unique_id": "ssk-hague-hofstede-de-groot",
+      "start_date": {
+        "year": 1897
+      },
+      "text": {
+        "headline": "Visits art historian Cornelis Hofstede de Groot",
+        "text": ""
+      },
+      "group": "Art & collecting",
+      "location": "The Hague",
+      "sources": [
+        "Letter 06.10.1904 by Prince Koudacheff to Hofstede de Groot",
+        "Archive Hofstede de Groot",
+        "RKD – The Hague"
+      ]
+    },
+    {
+      "unique_id": "ssk-krivoi-rog-board",
+      "start_date": {
+        "year": 1897
+      },
+      "text": {
+        "headline": "Board member, Société Anonyme Minerais de Fer de Krivoï-Rog",
+        "text": "Member of the Board of Directors. Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "Paris",
+      "sources": [
+        "Annuaire général des sociétés françaises par actions, cotées et non cotées, et des principales sociétés étrangères, 1897"
+      ]
+    },
+    {
+      "unique_id": "ssk-rakhmanovka-executive",
+      "start_date": {
+        "year": 1898
+      },
+      "text": {
+        "headline": "Executive (Russian branch), Compagnie des Mines de Fer de Rakhmanovka-Krivoï-Rog",
+        "text": "Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "Brussels",
+      "sources": [
+        "Compagnie des mines de fer de Rakhmanovka-Krivoi Rog, Société anonyme, 12.11.1898"
+      ]
+    },
+    {
+      "unique_id": "ssk-kammerjunker",
+      "start_date": {
+        "year": 1899
+      },
+      "text": {
+        "headline": "Appointed Kammerjunker, Ministry of the Imperial Court",
+        "text": ""
+      },
+      "group": "Civil service & court",
+      "location": "St. Petersburg",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "Imperial Court Calendar for 1915"
+      ]
+    },
+    {
+      "unique_id": "ssk-son-serge-birth",
+      "start_date": {
+        "year": 1901,
+        "month": 10,
+        "day": 15
+      },
+      "display_date": "15 or 20 Oct 1901",
+      "text": {
+        "headline": "Birth of his son Serge Koudacheff",
+        "text": "Source chronology gives 15.10.1901 or 20.10.1901."
+      },
+      "group": "Family",
+      "location": "St. Petersburg",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "Geni"
+      ]
+    },
+    {
+      "unique_id": "ssk-catalogue-published",
+      "start_date": {
+        "year": 1902,
+        "month": 1,
+        "day": 13
+      },
+      "display_date": "13/18.01.1902",
+      "text": {
+        "headline": "Publication of the collection catalogue “Vingt-cinq tableaux”",
+        "text": "Vingt-cinq tableaux de la collection du prince Serge Wladimirowitch Koudacheff à St. Petersbourg, published 1902. Date given as 13/18.01.1902."
+      },
+      "group": "Art & collecting",
+      "location": "St. Petersburg",
+      "sources": [
+        "Bibliothèque Nationale de France"
+      ]
+    },
+    {
+      "unique_id": "ssk-hofstede-de-groot-survey",
+      "start_date": {
+        "year": 1902,
+        "month": 6,
+        "day": 10
+      },
+      "text": {
+        "headline": "Hofstede de Groot visits and surveys the painting collection",
+        "text": ""
+      },
+      "group": "Art & collecting",
+      "location": "St. Petersburg",
+      "sources": [
+        "Telegram 06.06.1902 by Prince Koudacheff to Hofstede de Groot",
+        "Telegram 09.06.1902 by Prince Koudacheff to Hofstede de Groot",
+        "Letter 20.11.1902 by Prince Koudacheff to Hofstede de Groot",
+        "Archive Hofstede de Groot",
+        "RKD – The Hague"
+      ]
+    },
+    {
+      "unique_id": "ssk-alagir-administrator",
+      "start_date": {
+        "year": 1902
+      },
+      "text": {
+        "headline": "Administrator, Mining & Chemical Company Alagir",
+        "text": "Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "Brussels",
+      "sources": [
+        "Brochure “Petersburgskii listok”, edition 03.07.1902"
+      ]
+    },
+    {
+      "unique_id": "ssk-costume-ball-1903",
+      "start_date": {
+        "year": 1903,
+        "month": 2,
+        "day": 11
+      },
+      "end_date": {
+        "year": 1903,
+        "month": 2,
+        "day": 13
+      },
+      "display_date": "11/13.02.1903",
+      "text": {
+        "headline": "Takes part in the Romanov commemorative costume ball",
+        "text": "Winter Palace, February 1903."
+      },
+      "group": "Civil service & court",
+      "location": "St. Petersburg",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "Album of the Costume Ball at the Winter Palace in February 1903, St. Petersburg; Expedition for the Preparation of State Papers, 1904"
+      ]
+    },
+    {
+      "unique_id": "ssk-villa-granduchessa-purchase",
+      "start_date": {
+        "year": 1903
+      },
+      "display_date": "prior to 1904",
+      "text": {
+        "headline": "Buys the Villa Granduchessa",
+        "text": "Exact date unknown (prior to 1904); plotted at 1903 as a placeholder. Research note (3): research ongoing with local authorities in Florence."
+      },
+      "group": "Exile & residences",
+      "location": "Florence",
+      "sources": [
+        "Survey report of the history and previous ownership of the Villa Granduchessa, Regional Directorate for Cultural Heritage and Landscape of Tuscany, 11.10.2006"
+      ]
+    },
+    {
+      "unique_id": "ssk-art-historical-exhibition",
+      "start_date": {
+        "year": 1904
+      },
+      "text": {
+        "headline": "Exhibits at the Exhibition of Art Historical Objects",
+        "text": "Shows his ceramics and miniature collection."
+      },
+      "group": "Art & collecting",
+      "location": "St. Petersburg",
+      "sources": [
+        "St. Petersburg Exhibition of Art Historical Objects, 1904"
+      ]
+    },
+    {
+      "unique_id": "ssk-florence-stay-1904",
+      "start_date": {
+        "year": 1904
+      },
+      "text": {
+        "headline": "Prolonged stay at the Villa Granduchessa",
+        "text": ""
+      },
+      "group": "Exile & residences",
+      "location": "Florence",
+      "sources": [
+        "Letter 19.10.1904 by Prince Koudacheff to art historian Wilhelm von Bode",
+        "Archive Staatliche Museen zu Berlin"
+      ]
+    },
+    {
+      "unique_id": "ssk-auction-1-berlin",
+      "start_date": {
+        "year": 1905,
+        "month": 2,
+        "day": 14
+      },
+      "text": {
+        "headline": "1st auction of the Koudacheff collection",
+        "text": "Auction house Rudolph Lepke, Berlin. (The source chronology dates the catalogue 14.02.1895, presumably a typo for 1905.)"
+      },
+      "group": "Art & collecting",
+      "location": "Berlin",
+      "sources": [
+        "Auction catalogue, Rudolph Lepke, Berlin",
+        "RKD – The Hague"
+      ]
+    },
+    {
+      "unique_id": "ssk-auction-2-amsterdam",
+      "start_date": {
+        "year": 1905,
+        "month": 6,
+        "day": 27
+      },
+      "text": {
+        "headline": "2nd auction of the Koudacheff collection",
+        "text": "Auction house Frederik Muller, Amsterdam."
+      },
+      "group": "Art & collecting",
+      "location": "Amsterdam",
+      "sources": [
+        "Auction catalogue 27.06.1905, Frederik Muller, Amsterdam",
+        "RKD – The Hague"
+      ]
+    },
+    {
+      "unique_id": "ssk-auction-3-london",
+      "start_date": {
+        "year": 1906,
+        "month": 12,
+        "day": 1
+      },
+      "text": {
+        "headline": "3rd auction of the Koudacheff collection",
+        "text": "Auction house Christie, Manson & Woods, London."
+      },
+      "group": "Art & collecting",
+      "location": "London",
+      "sources": [
+        "Auction catalogue 01.12.1906, Christie, Manson & Woods, London",
+        "RKD – The Hague"
+      ]
+    },
+    {
+      "unique_id": "ssk-mother-death",
+      "start_date": {
+        "year": 1907,
+        "month": 10,
+        "day": 25
+      },
+      "text": {
+        "headline": "Death of his mother, Olga Nikolaevna Horvat",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Yalta",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "Geni"
+      ]
+    },
+    {
+      "unique_id": "ssk-kammerherr",
+      "start_date": {
+        "year": 1908
+      },
+      "text": {
+        "headline": "Appointed Kammerherr, Ministry of the Imperial Court",
+        "text": ""
+      },
+      "group": "Civil service & court",
+      "location": "St. Petersburg",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "Imperial Court Calendar for 1915"
+      ]
+    },
+    {
+      "unique_id": "ssk-auction-4-amsterdam",
+      "start_date": {
+        "year": 1909,
+        "month": 4,
+        "day": 27
+      },
+      "text": {
+        "headline": "4th auction of the Koudacheff collection",
+        "text": "Auction house Frederik Muller, Amsterdam."
+      },
+      "group": "Art & collecting",
+      "location": "Amsterdam",
+      "sources": [
+        "Auction catalogue 27.04.1909, Frederik Muller, Amsterdam",
+        "RKD – The Hague"
+      ]
+    },
+    {
+      "unique_id": "ssk-ministry-internal-affairs",
+      "start_date": {
+        "year": 1910,
+        "month": 5,
+        "day": 6
+      },
+      "text": {
+        "headline": "Promotion/assignment to the Ministry of Internal Affairs",
+        "text": "As per 06.05.1910."
+      },
+      "group": "Civil service & court",
+      "location": "St. Petersburg",
+      "sources": [
+        "Gazette of the Senate, St. Petersburg, edition 22.06.1910"
+      ]
+    },
+    {
+      "unique_id": "ssk-debaltzewo-administrator",
+      "start_date": {
+        "year": 1912
+      },
+      "text": {
+        "headline": "Administrator, Débaltzéwo Mechanical Factory",
+        "text": "Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "St. Petersburg",
+      "sources": [
+        "Le Recueil Financier – Annuaire des valeurs cotées aux Bourses de Belgique, January 1912"
+      ]
+    },
+    {
+      "unique_id": "ssk-podolsk-railway-director",
+      "start_date": {
+        "year": 1912
+      },
+      "text": {
+        "headline": "Director, Podolsk Railway Company",
+        "text": "Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "Podolsk-Moscow",
+      "sources": [
+        "St. Petersburg Gazette, edition 07.10.1912"
+      ]
+    },
+    {
+      "unique_id": "ssk-ouspensk-board",
+      "start_date": {
+        "year": 1913
+      },
+      "text": {
+        "headline": "Board member, Société Industrielle Charbonnière et Métallurgique du Bassin d’Ouspenk",
+        "text": "Member of the Board of Directors. Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "St. Petersburg",
+      "sources": [
+        "Statistics of Joint Stock Companies in Russia, 1913–1915"
+      ]
+    },
+    {
+      "unique_id": "ssk-podolia-railway-director",
+      "start_date": {
+        "year": 1913
+      },
+      "text": {
+        "headline": "Director, Podolia Railway Company",
+        "text": "Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "St. Petersburg",
+      "sources": [
+        "Illustrated London News, edition 19.07.1913"
+      ]
+    },
+    {
+      "unique_id": "ssk-commerce-industry-bank-director",
+      "start_date": {
+        "year": 1913
+      },
+      "text": {
+        "headline": "Director, Russian Commerce & Industry Bank",
+        "text": "Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "St. Petersburg",
+      "sources": [
+        "Illustrated London News, edition 19.07.1913",
+        "Modern Times (Novoe vremia), 17.05.1917"
+      ]
+    },
+    {
+      "unique_id": "ssk-father-in-law-death",
+      "start_date": {
+        "year": 1914,
+        "month": 5,
+        "day": 24
+      },
+      "text": {
+        "headline": "Death of his father-in-law, Maximilian Carl Benedict von Nieroth",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Tsarskoye Selo",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "Geni"
+      ]
+    },
+    {
+      "unique_id": "ssk-trade-international-bank-board",
+      "start_date": {
+        "year": 1914
+      },
+      "text": {
+        "headline": "Board member, Russian Trade & International Bank",
+        "text": "Member of the Board of Directors. Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "St. Petersburg",
+      "sources": [
+        "Directory of joint-stock companies (JSC) and share-based enterprises in Russia, 1914"
+      ]
+    },
+    {
+      "unique_id": "ssk-simon-richard-board",
+      "start_date": {
+        "year": 1915
+      },
+      "text": {
+        "headline": "Board member, Simon Richard & Co. Joint Stock Company",
+        "text": "Member of the Board of Directors. Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "Moscow",
+      "sources": [
+        "Directory of joint-stock companies (JSC) and share-based enterprises in Russia, 1915"
+      ]
+    },
+    {
+      "unique_id": "ssk-second-russian-insurance-board",
+      "start_date": {
+        "year": 1915
+      },
+      "text": {
+        "headline": "Board member, Second Russian Insurance Company",
+        "text": "Member of the Board of Directors. Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "St. Petersburg",
+      "sources": [
+        "Minutes, general meeting of shareholders, Second Russian Insurance Company, 03.04.1915"
+      ]
+    },
+    {
+      "unique_id": "ssk-russo-turkmenistan-bank-board",
+      "start_date": {
+        "year": 1915
+      },
+      "text": {
+        "headline": "Board member, Russo-Turkmenistan Industrial Bank",
+        "text": "Member of the Board of Directors. Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "St. Petersburg",
+      "sources": [
+        "Minutes, general meeting of shareholders, Second Russian Insurance Company, 03.04.1915"
+      ]
+    },
+    {
+      "unique_id": "ssk-salamandra-board",
+      "start_date": {
+        "year": 1915
+      },
+      "text": {
+        "headline": "Board member, Salamandra Fire Insurance Company",
+        "text": "Member of the Board of Directors. Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "St. Petersburg",
+      "sources": [
+        "Directory of the city of St. Petersburg, 1916"
+      ]
+    },
+    {
+      "unique_id": "ssk-langensiepen-board",
+      "start_date": {
+        "year": 1915
+      },
+      "text": {
+        "headline": "Board member, Langensiepen & Co",
+        "text": "Member of the Board of Directors. Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "St. Petersburg",
+      "sources": [
+        "Directory of joint-stock companies (JSC) and share-based enterprises in Russia, 22.06.1916"
+      ]
+    },
+    {
+      "unique_id": "ssk-alfa-nobel-director",
+      "start_date": {
+        "year": 1916
+      },
+      "text": {
+        "headline": "Director, Alfa-Nobel Industrial & Trading Company",
+        "text": "Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "Moscow",
+      "sources": [
+        "Directory of entrepreneurs, public limited companies and trading houses, St. Petersburg, 1916"
+      ]
+    },
+    {
+      "unique_id": "ssk-kyiv-machine-plant-board",
+      "start_date": {
+        "year": 1916
+      },
+      "text": {
+        "headline": "Board member, Kyiv Machine Building Plant",
+        "text": "Member of the Board of Directors. Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "Kiev",
+      "sources": [
+        "Directory of the city of St. Petersburg, 1916"
+      ]
+    },
+    {
+      "unique_id": "ssk-pulamet-board",
+      "start_date": {
+        "year": 1916
+      },
+      "text": {
+        "headline": "Board member, Pulamet company",
+        "text": "Member of the Board of Directors. Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "St. Petersburg",
+      "sources": [
+        "Directory of the city of St. Petersburg, 1916"
+      ]
+    },
+    {
+      "unique_id": "ssk-chudovsky-cement-board",
+      "start_date": {
+        "year": 1916
+      },
+      "text": {
+        "headline": "Board member, Chudovsky Cement Factory",
+        "text": "Member of the Board of Directors. Location given is the company head office."
+      },
+      "group": "Business",
+      "location": "St. Petersburg",
+      "sources": [
+        "Directory of the city of St. Petersburg, 1916"
+      ]
+    },
+    {
+      "unique_id": "ssk-flight-from-russia",
+      "start_date": {
+        "year": 1917,
+        "month": 2
+      },
+      "end_date": {
+        "year": 1917,
+        "month": 5
+      },
+      "display_date": "Feb–May 1917",
+      "text": {
+        "headline": "Flees Russia via Finland to Sweden",
+        "text": "Research note (4): research ongoing, including various sources in Sweden and the US."
+      },
+      "group": "Exile & residences",
+      "location": "Finland – Sweden",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "Restless Blood – Frans Blom, Explorer and Maya Archaeologist, 2002/2017",
+        "Norman Armour Files 1913–1983 – Correspondence 1917–1918 (Princeton University)"
+      ]
+    },
+    {
+      "unique_id": "ssk-stockholm-arrival",
+      "start_date": {
+        "year": 1917,
+        "month": 5
+      },
+      "display_date": "May 1917",
+      "text": {
+        "headline": "Arrives in Sweden with his family",
+        "text": "With his wife Vera and children Myra and Serge."
+      },
+      "group": "Exile & residences",
+      "location": "Stockholm",
+      "sources": [
+        "Correspondence provincial Swedish authorities, 06.09.1918",
+        "Correspondence local chief of police Saltsjöbaden, 18.10.1918",
+        "Swedish National Archives"
+      ]
+    },
+    {
+      "unique_id": "ssk-grand-hotel-stockholm",
+      "start_date": {
+        "year": 1917,
+        "month": 5
+      },
+      "end_date": {
+        "year": 1918,
+        "month": 6,
+        "day": 11
+      },
+      "display_date": "May 1917 – 11.06.1918",
+      "text": {
+        "headline": "Prolonged stay at the Grand Hôtel Stockholm",
+        "text": "With his wife Vera and children Myra and Serge."
+      },
+      "group": "Exile & residences",
+      "location": "Stockholm",
+      "sources": [
+        "Correspondence provincial Swedish authorities, 06.09.1918",
+        "Correspondence local chief of police Saltsjöbaden, 18.10.1918",
+        "Swedish National Archives"
+      ]
+    },
+    {
+      "unique_id": "ssk-villa-skartofta-rent",
+      "start_date": {
+        "year": 1918,
+        "month": 6,
+        "day": 12
+      },
+      "text": {
+        "headline": "Rents Villa Skärtofta",
+        "text": ""
+      },
+      "group": "Exile & residences",
+      "location": "Saltsjöbaden",
+      "sources": [
+        "Correspondence provincial Swedish authorities, 06.09.1918",
+        "Correspondence local chief of police Saltsjöbaden, 18.10.1918",
+        "Swedish National Archives"
+      ]
+    },
+    {
+      "unique_id": "ssk-villa-skartofta-purchase",
+      "start_date": {
+        "year": 1918,
+        "month": 8,
+        "day": 23
+      },
+      "text": {
+        "headline": "Buys Villa Skärtofta",
+        "text": "Bought from owner Arvid Geber."
+      },
+      "group": "Exile & residences",
+      "location": "Saltsjöbaden",
+      "sources": [
+        "Purchase contract 23.08.1918 between owner Arvid Geber and buyer Prince Serge Koudacheff",
+        "Swedish National Archives"
+      ]
+    },
+    {
+      "unique_id": "ssk-myra-engagement",
+      "start_date": {
+        "year": 1918,
+        "month": 11,
+        "day": 2
+      },
+      "text": {
+        "headline": "Engagement of his daughter Myra to Norman Armour",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Stockholm",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "New York Times, 02.11.1918"
+      ]
+    },
+    {
+      "unique_id": "ssk-myra-marriage",
+      "start_date": {
+        "year": 1919,
+        "month": 2,
+        "day": 2
+      },
+      "text": {
+        "headline": "Marriage of his daughter Myra to Norman Armour",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Stockholm",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "New York Times, 03.02.1919",
+        "The Washington Herald, February 1919"
+      ]
+    },
+    {
+      "unique_id": "ssk-paris-arrival",
+      "start_date": {
+        "year": 1919
+      },
+      "text": {
+        "headline": "Arrives in Paris with his wife Vera and son Serge",
+        "text": "Research note (5): research ongoing with local authorities in Paris."
+      },
+      "group": "Exile & residences",
+      "location": "Paris",
+      "sources": []
+    },
+    {
+      "unique_id": "ssk-rue-montaigne",
+      "start_date": {
+        "year": 1919,
+        "month": 12
+      },
+      "display_date": "Dec 1919",
+      "text": {
+        "headline": "Buys residence at 2, Rue Montaigne; founds Société Bellevue Hôtel",
+        "text": "Business involvement in the Elysée Bellevue Hôtel and the Café du Cirque-Gauffres des Champs-Elysées. Research note (6): research ongoing with local authorities in Paris."
+      },
+      "group": "Business",
+      "location": "Paris",
+      "sources": [
+        "Les Annonces Parisiennes – Journal Officiel d’Annonces Judiciaires et Légales (edition 133, 29.10.1926; edition 90, 27.07.1927)",
+        "Bibliothèque Nationale de France"
+      ]
+    },
+    {
+      "unique_id": "ssk-wife-vera-death",
+      "start_date": {
+        "year": 1920,
+        "month": 1,
+        "day": 26
+      },
+      "text": {
+        "headline": "Death of his wife, Vera von Nieroth",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Paris",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "Geni"
+      ]
+    },
+    {
+      "unique_id": "ssk-grandson-norman-birth",
+      "start_date": {
+        "year": 1920,
+        "month": 2,
+        "day": 10
+      },
+      "text": {
+        "headline": "Birth of his grandson, Norman junior",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Brussels",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "Geni",
+        "My Heritage"
+      ]
+    },
+    {
+      "unique_id": "ssk-marriage-olga",
+      "start_date": {
+        "year": 1922,
+        "month": 5,
+        "day": 22
+      },
+      "text": {
+        "headline": "Second marriage, to Olga von Pistohlkors",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Florence",
+      "sources": [
+        "Marriage certificate 22.05.1922",
+        "archive Sergio Pelà"
+      ]
+    },
+    {
+      "unique_id": "ssk-daughter-olga-birth",
+      "start_date": {
+        "year": 1926,
+        "month": 2,
+        "day": 4
+      },
+      "text": {
+        "headline": "Birth of his daughter Olga Koudacheff",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Paris",
+      "sources": [
+        "Birth certificate 04.02.1926",
+        "archive Sergio Pelà"
+      ]
+    },
+    {
+      "unique_id": "ssk-title-recognition",
+      "start_date": {
+        "year": 1926,
+        "month": 9,
+        "day": 3
+      },
+      "text": {
+        "headline": "Formal Italian recognition of the title Prince Koudacheff",
+        "text": "Signed by King Victor Emmanuel III and Prime Minister Benito Mussolini. (The source chronology dates the Viñaza letter 04.08.2026, presumably a typo for 1926.)"
+      },
+      "group": "Civil service & court",
+      "location": "Rome",
+      "sources": [
+        "Letter by Count Viñaza (Spanish ambassador in Italy) to Prince Koudacheff",
+        "Royal certificate",
+        "archive Sergio Pelà"
+      ]
+    },
+    {
+      "unique_id": "ssk-mother-in-law-paley-death",
+      "start_date": {
+        "year": 1929,
+        "month": 11,
+        "day": 2
+      },
+      "text": {
+        "headline": "Death of his second mother-in-law, Olga Valerianovna Karnovich (Princess Paley)",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Paris",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "Geni"
+      ]
+    },
+    {
+      "unique_id": "ssk-testament-1",
+      "start_date": {
+        "year": 1931,
+        "month": 12,
+        "day": 9
+      },
+      "text": {
+        "headline": "First testament",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Florence",
+      "sources": [
+        "Last will 09.12.1931",
+        "archive Sergio Pelà"
+      ]
+    },
+    {
+      "unique_id": "ssk-testament-2",
+      "start_date": {
+        "year": 1932,
+        "month": 10,
+        "day": 15
+      },
+      "text": {
+        "headline": "Second testament",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Florence",
+      "sources": [
+        "Revised last will 15.10.1932",
+        "archive Sergio Pelà"
+      ]
+    },
+    {
+      "unique_id": "ssk-death",
+      "start_date": {
+        "year": 1933,
+        "month": 2,
+        "day": 27
+      },
+      "text": {
+        "headline": "Death of Prince Serge Koudacheff",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Florence",
+      "sources": [
+        "Theo Armour genealogy repository",
+        "Geni"
+      ]
+    }
+  ]
+}

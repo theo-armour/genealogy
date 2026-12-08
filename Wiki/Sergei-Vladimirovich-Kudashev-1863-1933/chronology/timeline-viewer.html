@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline Viewer</title>
+<!--
+  Timeline Viewer — 2026-12-07 17:25 (Pacific)
+  Two views: an illustrated vertical scroll, and horizontal swim lanes (one lane per group).
+  Single file, no libraries. Open it straight from disk.
+  Reads TimelineJS-style JSON (plus optional location / sources / wikipedia / media fields) and GEDCOM files.
+  Timelines listed in DEFAULT_FILES load automatically when they sit in the same folder.
+-->
+<style>
+:root {
+  --paper: #e9ede6;
+  --card: #fbfcf8;
+  --ink: #16241f;
+  --ink-soft: #4d5c55;
+  --line: #c3ccc2;
+  --gold: #a8842c;
+  --malachite: #1e6b52;
+  --font-display: "Bodoni MT", "Didot", "Sitka Display", "Constantia", Georgia, serif;
+  --font-body: "Sitka Text", "Constantia", "Palatino Linotype", Georgia, serif;
+  --spine: 96px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 17px; line-height: 1.55; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; background: var(--card); border: 1px solid var(--ink); border-radius: 3px; padding: 0.3rem 0.8rem; }
+button:hover { background: var(--ink); color: var(--card); }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+a { color: var(--malachite); }
+
+/* ---------- header ---------- */
+header { text-align: center; padding: 3.5rem 1.25rem 1.5rem; }
+header h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.2rem, 6vw, 4.4rem); line-height: 1.05; margin: 0 auto; max-width: 18ch; letter-spacing: -0.01em; }
+header p { font-style: italic; color: var(--ink-soft); margin: 0.9rem 0 0; }
+.ornament { width: 120px; height: 14px; margin: 1.4rem auto 0; display: block; color: var(--gold); }
+
+/* ---------- toolbar ---------- */
+.toolbar { position: sticky; top: 0; z-index: 5; background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 0.55rem 1rem; display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; align-items: center; justify-content: center; font-size: 0.9rem; }
+.toolbar label { display: inline-flex; align-items: center; gap: 0.35rem; cursor: pointer; }
+.swatch { width: 0.8rem; height: 0.8rem; border-radius: 50%; display: inline-block; background: var(--tl); }
+.legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; }
+.legend span.entry { white-space: nowrap; }
+.remove { border: none; background: none; padding: 0 0.2rem; color: var(--ink-soft); }
+.chips { display: flex; flex-wrap: wrap; gap: 0.35rem; justify-content: center; padding: 0.7rem 1rem 0; max-width: 1100px; margin: 0 auto; font-size: 0.85rem; }
+.chip { border: 1px solid var(--tl); color: var(--tl); background: transparent; border-radius: 999px; padding: 0.1rem 0.7rem; }
+.chip[aria-pressed="true"] { background: var(--tl); color: var(--card); }
+.chip:hover { background: var(--tl); color: var(--card); }
+.decades { text-align: center; padding: 0.6rem 1rem 0; font-size: 0.9rem; }
+.decades a { margin: 0 0.35rem; text-decoration: none; font-family: var(--font-display); font-size: 1.05rem; }
+.decades a:hover { text-decoration: underline; }
+
+/* ---------- the scroll ---------- */
+.scroll { position: relative; max-width: 1100px; margin: 1.5rem auto 4rem; padding: 0 1rem; }
+.scroll::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: var(--gold); }
+.row { position: relative; display: grid; grid-template-columns: 1fr var(--spine) 1fr; margin-bottom: 1.1rem; }
+.row.left .card { grid-column: 1; }
+.row.right .card { grid-column: 3; }
+.row::after { content: ""; position: absolute; left: 50%; top: 1.15rem; width: 11px; height: 11px; margin-left: -5px; border-radius: 50%; background: var(--tl); box-shadow: 0 0 0 3px var(--paper); }
+.row::before { content: ""; position: absolute; top: calc(1.15rem + 5px); height: 1px; background: var(--tl); width: calc(var(--spine) / 2); }
+.row.left::before { right: 50%; }
+.row.right::before { left: 50%; }
+
+.card { background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--tl); border-radius: 3px; padding: 0.85rem 1.1rem 1rem; min-width: 0; }
+.card img { display: block; width: calc(100% + 2.2rem); margin: -0.85rem -1.1rem 0.8rem; max-height: 340px; object-fit: cover; }
+.card figure { margin: 0; }
+.card figcaption { font-size: 0.8rem; color: var(--ink-soft); margin: -0.4rem 0 0.7rem; font-style: italic; }
+.when { font-family: var(--font-display); font-size: 1.05rem; color: var(--tl); }
+.where { color: var(--ink-soft); font-style: italic; font-size: 0.92rem; }
+.card h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.35rem; line-height: 1.2; margin: 0.15rem 0 0.3rem; }
+.card p { margin: 0.3rem 0 0; max-width: 62ch; }
+.meta { font-size: 0.85rem; color: var(--ink-soft); margin-top: 0.5rem; }
+.card details { font-size: 0.85rem; color: var(--ink-soft); margin-top: 0.5rem; }
+.card summary { cursor: pointer; }
+.card details ul { margin: 0.3rem 0 0; padding-left: 1.1rem; }
+
+.year { position: relative; text-align: center; margin: 2.2rem 0 1.2rem; scroll-margin-top: 7rem; }
+.year span { font-family: var(--font-display); font-size: clamp(2.6rem, 7vw, 4.2rem); line-height: 1; background: var(--paper); padding: 0.1em 0.35em; color: var(--ink); position: relative; }
+.era { position: relative; text-align: center; margin: 3.5rem 0 0.5rem; }
+.era div { display: inline-block; background: var(--ink); color: var(--paper); padding: 0.5rem 1.6rem; position: relative; font-family: var(--font-display); font-size: 1.3rem; border-radius: 3px; }
+.era em { font-family: var(--font-body); font-size: 0.85rem; display: block; color: #d7c79a; }
+
+body.compact .card p, body.compact .card details, body.compact .card figure, body.compact .meta { display: none; }
+body.compact .card h3 { font-size: 1.1rem; }
+body.compact .row { margin-bottom: 0.5rem; }
+
+/* ---------- swim lanes ---------- */
+.views button[aria-pressed="true"] { background: var(--ink); color: var(--card); }
+.lanes { scroll-margin-top: 4rem; overflow-x: auto; margin: 1.2rem 0 4rem; background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.lanes-inner { position: relative; }
+.era-band { position: absolute; top: 0; bottom: 0; overflow: hidden; border-left: 1px solid var(--gold); }
+.era-band.tint0 { background: rgba(168, 132, 44, 0.10); }
+.era-band.tint1 { background: rgba(30, 107, 82, 0.07); }
+.era-band span { display: block; padding: 0.3rem 0.5rem; font-family: var(--font-display); font-size: 1.05rem; white-space: nowrap; }
+.axis { position: relative; height: 2.2rem; }
+.tick { position: absolute; top: 0.25rem; font-family: var(--font-display); font-size: 1.05rem; padding-left: 4px; border-left: 1px solid var(--ink-soft); line-height: 1.5; }
+.lane-head { position: relative; height: 2.1rem; border-top: 2px solid var(--tl); }
+.lane-head .name { position: sticky; left: 0; z-index: 2; display: inline-block; padding: 0.3rem 0.6rem; font-family: var(--font-display); font-size: 1.1rem; color: var(--card); background: var(--tl); white-space: nowrap; }
+.lane { position: relative; display: flex; border-top: 1px solid var(--line); }
+.lane-label { position: sticky; left: 0; z-index: 2; flex: none; background: var(--paper); border-right: 1px solid var(--line); padding: 0.35rem 0.5rem; font-size: 0.82rem; line-height: 1.3; color: var(--tl); }
+.lane-label button { border: none; background: none; padding: 0; text-align: left; font-size: inherit; line-height: inherit; color: inherit; }
+.lane-label button:hover { background: none; color: var(--ink); text-decoration: underline; }
+.track { position: relative; flex: 1; background-image: linear-gradient(to right, rgba(22, 36, 31, 0.28) 1px, transparent 1px), linear-gradient(to right, rgba(22, 36, 31, 0.07) 1px, transparent 1px); background-size: calc(var(--ppy) * 10) 100%, var(--ppy) 100%; background-position: var(--decade-offset) 0, 0 0; }
+.ev { position: absolute; height: 22px; display: flex; align-items: center; gap: 5px; border: none; background: none; padding: 0 4px 0 0; font-size: 14px; white-space: nowrap; }
+.ev:hover { background: none; color: var(--tl); text-decoration: underline; }
+.ev .dot { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--tl); }
+.ev .bar { position: absolute; left: 4px; top: 2px; bottom: 2px; background: var(--tl); opacity: 0.2; border-radius: 3px; pointer-events: none; }
+.ev .label { position: relative; overflow: hidden; text-overflow: ellipsis; }
+#detail { position: fixed; right: 1rem; bottom: 1rem; z-index: 6; width: min(27rem, calc(100vw - 2rem)); max-height: 70vh; overflow: auto; box-shadow: 0 8px 30px rgba(22, 36, 31, 0.3); }
+#detail .close { float: right; margin: 0.5rem; position: relative; z-index: 1; }
+
+/* ---------- empty state, dialog, footer ---------- */
+.empty { max-width: 34rem; margin: 2rem auto 5rem; text-align: center; border: 2px dashed var(--gold); border-radius: 3px; padding: 2.5rem 1.5rem; }
+body.dragging .empty, body.dragging .scroll, body.dragging .lanes { outline: 3px dashed var(--malachite); outline-offset: 8px; }
+dialog { border: 1px solid var(--ink); border-radius: 3px; background: var(--card); color: var(--ink); padding: 1.25rem; width: min(30rem, 92vw); }
+dialog::backdrop { background: rgba(22, 36, 31, 0.5); }
+dialog h2 { font-family: var(--font-display); font-weight: 400; margin: 0 0 0.6rem; }
+dialog input, dialog select { width: 100%; margin-bottom: 0.6rem; padding: 0.3rem; background: #fff; border: 1px solid var(--line); }
+footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem 3rem; font-size: 0.85rem; color: var(--ink-soft); }
+footer p { margin: 0.3rem 0; }
+[hidden] { display: none !important; }
+
+@media (max-width: 760px) {
+  :root { --spine: 34px; }
+  .scroll::before { left: calc(1rem + 10px); }
+  .row { grid-template-columns: var(--spine) 1fr; }
+  .row.left .card, .row.right .card { grid-column: 2; }
+  .row::after { left: 10px; margin-left: 0; }
+  .row.left::before, .row.right::before { left: 15px; right: auto; width: 18px; }
+  .year, .era { text-align: left; padding-left: var(--spine); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print { .toolbar, .chips, .decades, #detail { display: none; } .row { break-inside: avoid; } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1 id="pageTitle">Timeline Viewer</h1>
+  <p id="pageSubtitle">Load a timeline to begin.</p>
+  <svg class="ornament" viewBox="0 0 120 14" aria-hidden="true"><path d="M0 7h46M74 7h46" stroke="currentColor"/><path d="M60 1l6 6-6 6-6-6z" fill="currentColor"/><circle cx="49" cy="7" r="1.5" fill="currentColor"/><circle cx="71" cy="7" r="1.5" fill="currentColor"/></svg>
+</header>
+
+<div class="toolbar">
+  <div class="legend" id="legend"></div>
+  <button id="openButton">📂 Open timeline or GEDCOM</button>
+  <span class="views" id="views">
+    <button data-view="scroll">📜 Scroll</button>
+    <button data-view="lanes">🏊 Lanes</button>
+  </span>
+  <label id="compactLabel"><input type="checkbox" id="compactBox"> Headlines only</label>
+  <button id="collapseAllButton">▸ Collapse all</button>
+  <label id="zoomLabel">Zoom <input type="range" id="zoomRange" min="16" max="160" step="4"></label>
+  <input type="file" id="fileInput" accept=".json,.ged,.gedcom" multiple hidden>
+</div>
+
+<main>
+  <div class="chips" id="chips"></div>
+  <nav class="decades" id="decades" aria-label="Jump to decade"></nav>
+  <div class="scroll" id="scroll" hidden></div>
+  <div class="lanes" id="lanes" hidden></div>
+  <aside id="detail" hidden></aside>
+  <div class="empty" id="empty">
+    <p><strong>No timelines loaded yet.</strong></p>
+    <p>Drop timeline <code>.json</code> files or a <code>.ged</code> file anywhere on this page, or use the Open button above.</p>
+  </div>
+</main>
+
+<footer id="notes"></footer>
+
+<dialog id="personDialog">
+  <h2>Choose a person 👤</h2>
+  <input type="search" id="personFilter" placeholder="Type part of a name" aria-label="Filter people">
+  <select id="personSelect" size="12" aria-label="People in this GEDCOM file"></select>
+  <button id="personAdd">Add timeline</button>
+  <button id="personCancel">Cancel</button>
+</dialog>
+
+<script>
+// Timelines to load automatically when they sit beside this file.
+// You can also pass ?files=a.json,b.json in the address bar.
+const DEFAULT_FILES = ["koudacheff-timeline.json", "russia-1863-1933-timeline.json"];
+
+const COLORS = ["#1e6b52", "#5a2a4a", "#8a5a12", "#2b4f7a", "#7a2f2a", "#4a5a1e"];
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const GED_MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
+
+// Emoji for a group, guessed from words in its name.
+const GROUP_EMOJI = [
+  ["famil", "👪"], ["militar", "🎖️"], ["court", "🏛️"], ["business", "🏦"], ["art", "🖼️"],
+  ["exile", "🧳"], ["war", "⚔️"], ["revolution", "🚩"], ["econom", "🚂"], ["state", "👑"]
+];
+
+// GEDCOM tags we turn into events, with a readable label.
+const GED_EVENTS = {
+  BIRT: "Birth", CHR: "Christening", BAPM: "Baptism", DEAT: "Death", BURI: "Burial", CREM: "Cremation",
+  GRAD: "Graduation", EDUC: "Education", OCCU: "Occupation", RESI: "Residence", EMIG: "Emigration",
+  IMMI: "Immigration", NATU: "Naturalization", CENS: "Census", RETI: "Retirement", WILL: "Will",
+  PROB: "Probate", TITL: "Title", EVEN: "Event"
+};
+const GED_FAMILY_EVENTS = { ENGA: "Engagement to", MARR: "Marriage to", DIV: "Divorce from" };
+
+const state = {
+  timelines: [],          // { name, color, visible, hiddenGroups: [], collapsedGroups: [], data }
+  settings: { compact: false, view: "scroll", zoom: 60 },   // zoom = pixels per year in the lanes view
+  gedcom: null            // { index, people } while the person dialog is open
+};
+
+// Sizes for the lanes view, in pixels.
+const LANE = { labelWidth: 150, rowHeight: 26, maxLabel: 240 };
+
+// ---------- settings ----------
+
+const loadSettings = () => {
+  const saved = JSON.parse(localStorage.getItem("timelineViewerSettings") || "{}");
+  Object.assign(state.settings, saved);
+};
+
+const saveSettings = () => localStorage.setItem("timelineViewerSettings", JSON.stringify(state.settings));
+
+// ---------- dates ----------
+
+// One number per date so events can be sorted: 14 Sep 1863 -> 18630914.
+const sortKey = (date) => date.year * 10000 + (date.month || 0) * 100 + (date.day || 0);
+
+// Dates as a position in years: 1 July 1905 -> 1905.5. Used to place events in the lanes view.
+const dateToYears = (date) => date.year + ((date.month || 1) - 1) / 12 + ((date.day || 1) - 1) / 365;
+
+// An end date of just "1904" means the end of 1904; "May 1917" means the end of May.
+const endToYears = (date) => {
+  if (date.day) return dateToYears(date);
+  if (date.month) return date.year + date.month / 12;
+  return date.year + 1;
+};
+
+const formatOneDate = (date) =>
+  [date.day, date.month ? MONTHS[date.month - 1] : "", date.year].filter(Boolean).join(" ");
+
+const formatDate = (event) => {
+  if (event.display_date) return event.display_date;
+  const start = formatOneDate(event.start_date);
+  return event.end_date ? start + " – " + formatOneDate(event.end_date) : start;
+};
+
+// ---------- small DOM helper ----------
+
+// make("p", "meta", "some text") -> <p class="meta">some text</p>
+const make = (tag, className, text) => {
+  const element = document.createElement(tag);
+  if (className) element.className = className;
+  if (text) element.textContent = text;
+  return element;
+};
+
+const groupEmoji = (group) => {
+  const match = GROUP_EMOJI.find(([word]) => group.toLowerCase().includes(word));
+  return match ? match[1] : "•";
+};
+
+// ---------- loading ----------
+
+const addTimeline = (data, fileName) => {
+  const title = data.title && data.title.text && data.title.text.headline;
+  state.timelines.push({
+    name: title || fileName,
+    color: COLORS[state.timelines.length % COLORS.length],
+    visible: true,
+    hiddenGroups: [],
+    collapsedGroups: [],   // lanes squeezed into one row of dots
+    data: data
+  });
+  render();
+};
+
+const handleFileText = (fileName, text) => {
+  if (/\.ged(com)?$/i.test(fileName)) {
+    openPersonDialog(parseGedcom(text));
+    return;
+  }
+  const data = JSON.parse(text);
+  if (!Array.isArray(data.events)) {
+    alertUser(fileName + " has no \"events\" list, so it is not a timeline file.");
+    return;
+  }
+  addTimeline(data, fileName);
+};
+
+const readFiles = (fileList) => {
+  Array.from(fileList).forEach((file) => {
+    file.text()
+      .then((text) => handleFileText(file.name, text))
+      .catch(() => alertUser(file.name + " could not be read as a timeline. Check that it is valid JSON or GEDCOM."));
+  });
+};
+
+const loadDefaultFiles = () => {
+  const fromAddress = new URLSearchParams(location.search).get("files");
+  const names = fromAddress ? fromAddress.split(",") : DEFAULT_FILES;
+  // Load one after another so the order (and the colors) stay the same every time.
+  names.reduce(
+    (previous, name) => previous
+      .then(() => fetch(name))
+      .then((response) => response.json())
+      .then((data) => addTimeline(data, name))
+      .catch(() => {}),   // file not there: the empty state explains what to do
+    Promise.resolve()
+  );
+};
+
+const alertUser = (message) => {
+  document.getElementById("notes").prepend(make("p", "", "⚠️ " + message));
+};
+
+// ---------- GEDCOM ----------
+
+// Turns GEDCOM text into a tree of { tag, value, xref, children } plus an index by @ID@.
+const parseGedcom = (text) => {
+  const index = {};
+  const people = [];
+  const stack = [];
+  text.split(/\r?\n/).forEach((line) => {
+    const parts = line.match(/^\s*(\d+)\s+(?:(@[^@]+@)\s+)?(\S+)(?: (.*))?$/);
+    if (!parts) return;
+    const level = Number(parts[1]);
+    const node = { tag: parts[3].toUpperCase(), value: parts[4] || "", xref: parts[2], children: [] };
+    const parent = stack[level - 1];
+    if (node.tag === "CONT" && parent) { parent.value += "\n" + node.value; return; }
+    if (node.tag === "CONC" && parent) { parent.value += node.value; return; }
+    if (level === 0 && node.xref) index[node.xref] = node;
+    if (level === 0 && node.tag === "INDI") people.push(node);
+    if (level > 0 && parent) parent.children.push(node);
+    stack[level] = node;
+    stack.length = level + 1;
+  });
+  return { index, people };
+};
+
+const child = (node, tag) => node.children.find((item) => item.tag === tag);
+const childValue = (node, tag) => (child(node, tag) || { value: "" }).value;
+const personName = (person) => childValue(person, "NAME").replace(/\//g, "").replace(/\s+/g, " ").trim() || "(no name)";
+
+// "BET 14 SEP 1863 AND 1870" -> { start_date, end_date, display_date }
+const gedcomDate = (raw) => {
+  const text = raw.replace(/@#D[^@]*@/g, "").toUpperCase();
+  const pattern = /(?:(\d{1,2})\s+)?(?:(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)\s+)?(\d{3,4})/g;
+  const found = Array.from(text.matchAll(pattern)).map((match) => {
+    const date = { year: Number(match[3]) };
+    if (match[2]) date.month = GED_MONTHS.indexOf(match[2]) + 1;
+    if (match[1] && match[2]) date.day = Number(match[1]);
+    return date;
+  });
+  if (!found.length) return null;
+  const result = { start_date: found[0] };
+  if (found[1] && /BET|FROM/.test(text)) result.end_date = found[1];
+  // Keep the original wording when it says more than a plain date (about, before, Julian...).
+  const readable = raw.replace(/@#D([^@]*)@/g, "$1").replace(/GREGORIAN/i, "").trim();
+  if (/[A-Z]{3,}/.test(readable.toUpperCase().replace(pattern, ""))) result.display_date = readable;
+  return result;
+};
+
+const gedcomSources = (node, index) =>
+  node.children.filter((item) => item.tag === "SOUR").map((source) => {
+    const record = index[source.value];
+    return record ? childValue(record, "TITL") || source.value : source.value;
+  }).filter(Boolean);
+
+const gedcomEvent = (node, headline, group, index) => {
+  const date = gedcomDate(childValue(node, "DATE"));
+  if (!date) return null;
+  return Object.assign(date, {
+    text: { headline: headline, text: childValue(node, "NOTE") },
+    group: group,
+    location: childValue(node, "PLAC"),
+    sources: gedcomSources(node, index)
+  });
+};
+
+const personToTimeline = (gedcom, person) => {
+  const name = personName(person);
+  const events = [];
+
+  person.children.filter((node) => GED_EVENTS[node.tag]).forEach((node) => {
+    const detail = childValue(node, "TYPE") || (node.value === "Y" ? "" : node.value);
+    const headline = node.tag === "EVEN" && detail ? detail : GED_EVENTS[node.tag] + (detail ? ": " + detail : "");
+    events.push(gedcomEvent(node, headline, "Life", gedcom.index));
+  });
+
+  person.children.filter((node) => node.tag === "FAMS").forEach((link) => {
+    const family = gedcom.index[link.value];
+    if (!family) return;
+    const spouseLink = family.children.find((node) => (node.tag === "HUSB" || node.tag === "WIFE") && node.value !== person.xref);
+    const spouse = spouseLink && gedcom.index[spouseLink.value];
+    family.children.filter((node) => GED_FAMILY_EVENTS[node.tag]).forEach((node) => {
+      events.push(gedcomEvent(node, GED_FAMILY_EVENTS[node.tag] + " " + (spouse ? personName(spouse) : "(unknown)"), "Family", gedcom.index));
+    });
+    family.children.filter((node) => node.tag === "CHIL").forEach((childLink) => {
+      const kid = gedcom.index[childLink.value];
+      const birth = kid && child(kid, "BIRT");
+      if (birth) events.push(gedcomEvent(birth, "Birth of " + personName(kid), "Family", gedcom.index));
+    });
+  });
+
+  return { title: { text: { headline: name, text: "From GEDCOM" } }, events: events.filter(Boolean) };
+};
+
+const fillPersonSelect = () => {
+  const filter = document.getElementById("personFilter").value.toLowerCase();
+  const select = document.getElementById("personSelect");
+  select.replaceChildren();
+  state.gedcom.people.forEach((person, number) => {
+    const birth = child(person, "BIRT");
+    const death = child(person, "DEAT");
+    const years = [birth, death].map((node) => (node && childValue(node, "DATE").match(/\d{3,4}/) || [""])[0]);
+    const label = personName(person) + (years.join("") ? " (" + years.join("–") + ")" : "");
+    if (!label.toLowerCase().includes(filter)) return;
+    const option = make("option", "", label);
+    option.value = number;
+    select.append(option);
+  });
+};
+
+const openPersonDialog = (gedcom) => {
+  if (!gedcom.people.length) { alertUser("That GEDCOM file has no people in it."); return; }
+  gedcom.people.sort((a, b) => personName(a).localeCompare(personName(b)));
+  state.gedcom = gedcom;
+  document.getElementById("personFilter").value = "";
+  fillPersonSelect();
+  document.getElementById("personDialog").showModal();
+};
+
+const addChosenPerson = () => {
+  const select = document.getElementById("personSelect");
+  if (select.value === "") return;
+  const person = state.gedcom.people[Number(select.value)];
+  document.getElementById("personDialog").close();
+  addTimeline(personToTimeline(state.gedcom, person), personName(person));
+};
+
+const closePersonDialog = () => document.getElementById("personDialog").close();
+
+// ---------- rendering ----------
+
+const makeCard = (event, timeline) => {
+  const card = make("article", "card");
+
+  if (event.media && event.media.url) {
+    const figure = make("figure");
+    const image = make("img");
+    image.src = event.media.url;
+    image.alt = event.media.caption || event.text.headline;
+    image.loading = "lazy";
+    image.addEventListener("error", () => figure.remove());
+    figure.append(image);
+    const caption = [event.media.caption, event.media.credit].filter(Boolean).join(". ");
+    if (caption) figure.append(make("figcaption", "", caption));
+    card.append(figure);
+  }
+
+  const dateLine = make("div");
+  dateLine.append(make("span", "when", formatDate(event)));
+  if (event.location) dateLine.append(make("span", "where", ", " + event.location));
+  card.append(dateLine);
+
+  card.append(make("h3", "", event.text.headline));
+  if (event.text.text) card.append(make("p", "", event.text.text));
+
+  const meta = make("div", "meta", event.group ? groupEmoji(event.group) + " " + event.group : "");
+  if (event.wikipedia && /^https?:/.test(event.wikipedia)) {
+    const link = make("a", "", "Wikipedia");
+    link.href = event.wikipedia;
+    link.target = "_blank";
+    link.rel = "noopener";
+    if (event.group) meta.append(", ");
+    meta.append(link);
+  }
+  if (meta.textContent) card.append(meta);
+
+  if (event.sources && event.sources.length) {
+    const details = make("details");
+    details.append(make("summary", "", "Sources (" + event.sources.length + ")"));
+    const list = make("ul");
+    event.sources.forEach((source) => list.append(make("li", "", source)));
+    details.append(list);
+    card.append(details);
+  }
+  return card;
+};
+
+// Everything that goes down the page, in date order: events and era headings.
+const buildItems = () => {
+  const visible = state.timelines.filter((timeline) => timeline.visible);
+  const items = [];
+  visible.forEach((timeline, side) => {
+    timeline.data.events
+      .filter((event) => !timeline.hiddenGroups.includes(event.group || ""))
+      .forEach((event) => items.push({ key: sortKey(event.start_date), event, timeline, side }));
+    (timeline.data.eras || []).forEach((era) => items.push({ key: sortKey(era.start_date) - 0.5, era, timeline }));
+  });
+  items.sort((a, b) => a.key - b.key);
+  return { items, visibleCount: visible.length };
+};
+
+const renderScroll = () => {
+  const scroll = document.getElementById("scroll");
+  const decades = document.getElementById("decades");
+  const { items, visibleCount } = buildItems();
+  const eventItems = items.filter((item) => item.event);
+  scroll.replaceChildren();
+  decades.replaceChildren();
+  scroll.hidden = !eventItems.length;
+  document.getElementById("empty").hidden = state.timelines.length > 0;
+  if (!eventItems.length) return;
+
+  const firstKey = eventItems[0].key;
+  const lastKey = eventItems[eventItems.length - 1].key;
+  let lastYear = null;
+  let lastDecade = null;
+  let count = 0;
+
+  items.forEach((item) => {
+    if (item.era) {
+      // Skip eras that end before the first event or start after the last one.
+      if (sortKey(item.era.end_date) < firstKey || item.key > lastKey) return;
+      const banner = make("div", "era");
+      const box = make("div", "", item.era.text.headline);
+      const years = [item.era.start_date.year, item.era.end_date.year];
+      box.append(make("em", "", years[0] === years[1] ? String(years[0]) : years.join(" – ")));
+      banner.append(box);
+      scroll.append(banner);
+      return;
+    }
+
+    const year = item.event.start_date.year;
+    if (year !== lastYear) {
+      const marker = make("div", "year");
+      marker.id = "y" + year;
+      marker.append(make("span", "", String(year)));
+      scroll.append(marker);
+      lastYear = year;
+      const decade = Math.floor(year / 10) * 10;
+      if (decade !== lastDecade) {
+        const link = make("a", "", decade + "s");
+        link.href = "#y" + year;
+        decades.append(link);
+        lastDecade = decade;
+      }
+    }
+
+    // One timeline: cards alternate sides. Several: each timeline keeps its own side.
+    const onLeft = visibleCount === 1 ? count % 2 === 0 : item.side % 2 === 0;
+    const row = make("div", "row " + (onLeft ? "left" : "right"));
+    row.style.setProperty("--tl", item.timeline.color);
+    row.append(makeCard(item.event, item.timeline));
+    scroll.append(row);
+    count += 1;
+  });
+};
+
+// ---------- lanes view ----------
+
+const measureContext = document.createElement("canvas").getContext("2d");
+
+const textWidth = (text) => {
+  measureContext.font = "14px " + getComputedStyle(document.body).fontFamily;
+  return measureContext.measureText(text).width;
+};
+
+// Builds one lane: a sticky label on the left and a track with the events on the right.
+// Events that would overlap are moved down to the next free row.
+// A collapsed lane shows every event as a dot on a single row, without its headline.
+const makeLane = (timeline, timelineNumber, group, xOf) => {
+  const collapsed = timeline.collapsedGroups.includes(group);
+  const laneEvents = timeline.data.events
+    .map((event, eventNumber) => ({ event, eventNumber }))
+    .filter((item) => (item.event.group || "") === group)
+    .sort((a, b) => sortKey(a.event.start_date) - sortKey(b.event.start_date));
+
+  const lane = make("div", "lane");
+  const label = make("div", "lane-label");
+  label.style.width = LANE.labelWidth + "px";
+  const name = group ? groupEmoji(group) + " " + group : "Events";
+  const toggle = make("button", "", (collapsed ? "▸ " : "▾ ") + name + (collapsed ? " (" + laneEvents.length + ")" : ""));
+  toggle.title = collapsed ? "Expand this lane" : "Collapse this lane to one row";
+  toggle.setAttribute("aria-expanded", String(!collapsed));
+  toggle.dataset.collapse = group;
+  toggle.dataset.timeline = timelineNumber;
+  label.append(toggle);
+  const track = make("div", "track");
+  const rowEnds = [];   // for each row, the x where its last event ends
+
+  laneEvents.forEach(({ event, eventNumber }) => {
+      const x = xOf(dateToYears(event.start_date));
+      const barWidth = event.end_date ? xOf(endToYears(event.end_date)) - x : 0;
+      const labelWidth = Math.min(textWidth(event.text.headline), LANE.maxLabel);
+      const width = Math.max(barWidth, labelWidth + 20);
+      const freeRow = collapsed ? 0 : rowEnds.findIndex((end) => end + 10 < x);
+      const row = freeRow === -1 ? rowEnds.length : freeRow;
+      rowEnds[row] = x + width;
+
+      const button = make("button", "ev");
+      button.style.left = (x - 4) + "px";
+      button.style.top = (4 + row * LANE.rowHeight) + "px";
+      button.title = formatDate(event) + ": " + event.text.headline;
+      button.dataset.timeline = timelineNumber;
+      button.dataset.event = eventNumber;
+      if (barWidth) {
+        const bar = make("span", "bar");
+        bar.style.width = barWidth + "px";
+        button.append(bar);
+      }
+      button.append(make("span", "dot"));
+      if (!collapsed) {
+        const text = make("span", "label", event.text.headline);
+        text.style.maxWidth = LANE.maxLabel + "px";
+        button.append(text);
+      }
+      track.append(button);
+    });
+
+  track.style.height = (8 + rowEnds.length * LANE.rowHeight) + "px";
+  lane.append(label, track);
+  return lane;
+};
+
+const renderLanes = () => {
+  const lanes = document.getElementById("lanes");
+  const visible = state.timelines.filter((timeline) => timeline.visible);
+  const shown = (timeline) => timeline.data.events.filter((event) => !timeline.hiddenGroups.includes(event.group || ""));
+  const allEvents = visible.flatMap(shown);
+  lanes.replaceChildren();
+  lanes.hidden = !allEvents.length;
+  if (!allEvents.length) return;
+
+  const pixelsPerYear = Number(state.settings.zoom);
+  const minYear = Math.min(...allEvents.map((event) => event.start_date.year));
+  const maxYear = Math.max(...allEvents.map((event) => (event.end_date || event.start_date).year)) + 1;
+  const xOf = (years) => (years - minYear) * pixelsPerYear;
+
+  const inner = make("div", "lanes-inner");
+  inner.style.width = (LANE.labelWidth + xOf(maxYear) + LANE.maxLabel + 40) + "px";
+  inner.style.setProperty("--ppy", pixelsPerYear + "px");
+  inner.style.setProperty("--decade-offset", xOf(Math.ceil(minYear / 10) * 10) + "px");
+
+  // Eras: tinted bands behind everything.
+  visible.flatMap((timeline) => timeline.data.eras || []).forEach((era, number) => {
+    const start = Math.max(dateToYears(era.start_date), minYear);
+    const end = Math.min(dateToYears(era.end_date), maxYear);
+    if (end <= start) return;
+    const band = make("div", "era-band tint" + (number % 2));
+    band.style.left = (LANE.labelWidth + xOf(start)) + "px";
+    band.style.width = (xOf(end) - xOf(start)) + "px";
+    band.title = era.text.headline;
+    band.append(make("span", "", era.text.headline));
+    inner.append(band);
+  });
+
+  // Space at the top for the era names.
+  inner.append(make("div", "axis"));
+
+  // Year labels: every year when zoomed in, every 5 or 10 when zoomed out.
+  const step = pixelsPerYear >= 44 ? 1 : pixelsPerYear >= 22 ? 5 : 10;
+  const addYearTicks = (container) => {
+    for (let year = Math.ceil(minYear / step) * step; year <= maxYear; year += step) {
+      const tick = make("span", "tick", String(year));
+      tick.style.left = (LANE.labelWidth + xOf(year)) + "px";
+      container.append(tick);
+    }
+  };
+
+  state.timelines.forEach((timeline, timelineNumber) => {
+    if (!timeline.visible) return;
+    const head = make("div", "lane-head");
+    head.style.setProperty("--tl", timeline.color);
+    head.append(make("span", "name", timeline.name));
+    addYearTicks(head);   // each timeline gets its own row of years
+    inner.append(head);
+    const groups = Array.from(new Set(shown(timeline).map((event) => event.group || "")));
+    groups.forEach((group) => {
+      const lane = makeLane(timeline, timelineNumber, group, xOf);
+      lane.style.setProperty("--tl", timeline.color);
+      inner.append(lane);
+    });
+  });
+
+  lanes.append(inner);
+};
+
+// Every group name used in a timeline ("" for events without a group).
+const groupsOf = (timeline) => Array.from(new Set(timeline.data.events.map((event) => event.group || "")));
+
+const allLanesCollapsed = () =>
+  state.timelines.length > 0 &&
+  state.timelines.every((timeline) => groupsOf(timeline).every((group) => timeline.collapsedGroups.includes(group)));
+
+const showDetail = (event, timeline) => {
+  const detail = document.getElementById("detail");
+  const close = make("button", "close", "✕ Close");
+  close.dataset.close = "yes";
+  detail.replaceChildren(close, makeCard(event, timeline));
+  detail.style.setProperty("--tl", timeline.color);
+  detail.hidden = false;
+};
+
+const hideDetail = () => { document.getElementById("detail").hidden = true; };
+
+const renderLegend = () => {
+  const legend = document.getElementById("legend");
+  const chips = document.getElementById("chips");
+  legend.replaceChildren();
+  chips.replaceChildren();
+
+  state.timelines.forEach((timeline, number) => {
+    const label = make("label");
+    label.style.setProperty("--tl", timeline.color);
+    const box = make("input");
+    box.type = "checkbox";
+    box.checked = timeline.visible;
+    box.dataset.timeline = number;
+    label.append(box, make("span", "swatch"), make("span", "", timeline.name));
+    const remove = make("button", "remove", "✕");
+    remove.title = "Remove " + timeline.name;
+    remove.dataset.remove = number;
+    const entry = make("span", "entry");
+    entry.append(label, remove);
+    legend.append(entry);
+
+    if (!timeline.visible) return;
+    const groups = Array.from(new Set(timeline.data.events.map((event) => event.group || ""))).filter(Boolean);
+    groups.forEach((group) => {
+      const chip = make("button", "chip", groupEmoji(group) + " " + group);
+      chip.style.setProperty("--tl", timeline.color);
+      chip.dataset.timeline = number;
+      chip.dataset.group = group;
+      chip.setAttribute("aria-pressed", String(!timeline.hiddenGroups.includes(group)));
+      chips.append(chip);
+    });
+  });
+};
+
+const renderHeader = () => {
+  const visible = state.timelines.filter((timeline) => timeline.visible);
+  const first = visible[0];
+  const others = visible.slice(1).map((timeline) => timeline.name);
+  document.getElementById("pageTitle").textContent = first ? first.name : "Timeline Viewer";
+  const subtitle = first && first.data.title && first.data.title.text.text || "";
+  document.getElementById("pageSubtitle").textContent = first
+    ? [subtitle, others.length ? "Alongside " + others.join(" and ") + "." : ""].filter(Boolean).join(" ")
+    : "Load a timeline to begin.";
+  document.title = first ? first.name + " — Timeline" : "Timeline Viewer";
+};
+
+const renderNotes = () => {
+  const notes = document.getElementById("notes");
+  notes.querySelectorAll(".note").forEach((note) => note.remove());
+  state.timelines.forEach((timeline) => {
+    const meta = timeline.data.meta || {};
+    [meta.calendar_note, meta.source_note].filter(Boolean).forEach((text) => {
+      notes.append(make("p", "note", timeline.name + ": " + text));
+    });
+  });
+};
+
+const render = () => {
+  const lanesView = state.settings.view === "lanes";
+  document.body.classList.toggle("compact", state.settings.compact && !lanesView);
+  document.querySelectorAll("#views button").forEach((button) => {
+    button.setAttribute("aria-pressed", String(button.dataset.view === state.settings.view));
+  });
+  document.getElementById("compactLabel").hidden = lanesView;
+  document.getElementById("zoomLabel").hidden = !lanesView;
+  const collapseAllButton = document.getElementById("collapseAllButton");
+  collapseAllButton.hidden = !lanesView;
+  collapseAllButton.textContent = allLanesCollapsed() ? "▾ Expand all" : "▸ Collapse all";
+  document.getElementById("empty").hidden = state.timelines.length > 0;
+  hideDetail();
+  renderHeader();
+  renderLegend();
+  if (lanesView) {
+    document.getElementById("scroll").hidden = true;
+    document.getElementById("decades").replaceChildren();
+    renderLanes();
+  } else {
+    document.getElementById("lanes").hidden = true;
+    renderScroll();
+  }
+  renderNotes();
+};
+
+// ---------- event handlers ----------
+
+const onOpenClick = () => document.getElementById("fileInput").click();
+
+const onFilesChosen = (event) => {
+  readFiles(event.target.files);
+  event.target.value = "";
+};
+
+const onCompactChange = (event) => {
+  state.settings.compact = event.target.checked;
+  saveSettings();
+  render();
+};
+
+const onViewClick = (event) => {
+  const view = event.target.dataset.view;
+  if (!view) return;
+  state.settings.view = view;
+  saveSettings();
+  render();
+};
+
+const onZoomInput = (event) => {
+  state.settings.zoom = Number(event.target.value);
+  saveSettings();
+  render();
+};
+
+const onLaneClick = (event) => {
+  const toggle = event.target.closest("[data-collapse]");
+  if (toggle) {
+    const lanes = document.getElementById("lanes");
+    const scrollLeft = lanes.scrollLeft;
+    const owner = state.timelines[toggle.dataset.timeline];
+    const group = toggle.dataset.collapse;
+    owner.collapsedGroups = owner.collapsedGroups.includes(group)
+      ? owner.collapsedGroups.filter((name) => name !== group)
+      : owner.collapsedGroups.concat(group);
+    render();
+    lanes.scrollLeft = scrollLeft;   // stay at the same years
+    return;
+  }
+  const button = event.target.closest(".ev");
+  if (!button) return;
+  const timeline = state.timelines[button.dataset.timeline];
+  showDetail(timeline.data.events[button.dataset.event], timeline);
+};
+
+const onCollapseAllClick = () => {
+  const lanes = document.getElementById("lanes");
+  const scrollLeft = lanes.scrollLeft;
+  const expand = allLanesCollapsed();
+  state.timelines.forEach((timeline) => {
+    timeline.collapsedGroups = expand ? [] : groupsOf(timeline);
+  });
+  render();
+  lanes.scrollLeft = scrollLeft;   // stay at the same years
+};
+
+const onDetailClick = (event) => {
+  if (event.target.dataset.close) hideDetail();
+};
+
+const onLegendChange = (event) => {
+  const number = event.target.dataset.timeline;
+  if (number === undefined) return;
+  state.timelines[number].visible = event.target.checked;
+  render();
+};
+
+const onLegendClick = (event) => {
+  const number = event.target.dataset.remove;
+  if (number === undefined) return;
+  state.timelines.splice(number, 1);
+  render();
+};
+
+const onChipClick = (event) => {
+  const group = event.target.dataset.group;
+  if (!group) return;
+  const timeline = state.timelines[event.target.dataset.timeline];
+  timeline.hiddenGroups = timeline.hiddenGroups.includes(group)
+    ? timeline.hiddenGroups.filter((name) => name !== group)
+    : timeline.hiddenGroups.concat(group);
+  render();
+};
+
+const onDragOver = (event) => {
+  event.preventDefault();
+  document.body.classList.add("dragging");
+};
+
+const onDragLeave = () => document.body.classList.remove("dragging");
+
+const onDrop = (event) => {
+  event.preventDefault();
+  document.body.classList.remove("dragging");
+  readFiles(event.dataTransfer.files);
+};
+
+// ---------- start ----------
+
+loadSettings();
+document.getElementById("compactBox").checked = state.settings.compact;
+document.getElementById("zoomRange").value = state.settings.zoom;
+render();
+loadDefaultFiles();
+
+document.getElementById("openButton").addEventListener("click", onOpenClick);
+document.getElementById("fileInput").addEventListener("change", onFilesChosen);
+document.getElementById("compactBox").addEventListener("change", onCompactChange);
+document.getElementById("views").addEventListener("click", onViewClick);
+document.getElementById("zoomRange").addEventListener("input", onZoomInput);
+document.getElementById("lanes").addEventListener("click", onLaneClick);
+document.getElementById("collapseAllButton").addEventListener("click", onCollapseAllClick);
+document.getElementById("detail").addEventListener("click", onDetailClick);
+document.getElementById("legend").addEventListener("change", onLegendChange);
+document.getElementById("legend").addEventListener("click", onLegendClick);
+document.getElementById("chips").addEventListener("click", onChipClick);
+document.getElementById("personFilter").addEventListener("input", fillPersonSelect);
+document.getElementById("personAdd").addEventListener("click", addChosenPerson);
+document.getElementById("personSelect").addEventListener("dblclick", addChosenPerson);
+document.getElementById("personCancel").addEventListener("click", closePersonDialog);
+document.addEventListener("dragover", onDragOver);
+document.addEventListener("dragleave", onDragLeave);
+document.addEventListener("drop", onDrop);
+</script>
+</body>
+</html>

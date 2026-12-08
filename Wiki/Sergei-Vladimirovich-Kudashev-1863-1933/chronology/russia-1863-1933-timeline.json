@@ -1,0 +1,1249 @@
+{
+  "format": "TimelineJS3 JSON + extension fields (wikipedia, meta)",
+  "meta": {
+    "id": "russia-1863-1933",
+    "version": "1 (draft)",
+    "created": "2026-12-07",
+    "subject": "Russian history, 1863–1933",
+    "calendar_note": "All dates are Gregorian (New Style). Old Style (Julian) dates are noted in the text for events before February 1918.",
+    "source_note": "Drafted from general knowledge as context for the Koudacheff chronology; not yet checked line by line against sources. Wikipedia links have not been click-tested."
+  },
+  "title": {
+    "text": {
+      "headline": "Russia, 1863–1933",
+      "text": "Context for the life of Prince Serge Koudacheff."
+    }
+  },
+  "eras": [
+    {
+      "start_date": {
+        "year": 1855,
+        "month": 3,
+        "day": 2
+      },
+      "end_date": {
+        "year": 1881,
+        "month": 3,
+        "day": 13
+      },
+      "text": {
+        "headline": "Alexander II"
+      }
+    },
+    {
+      "start_date": {
+        "year": 1881,
+        "month": 3,
+        "day": 13
+      },
+      "end_date": {
+        "year": 1894,
+        "month": 11,
+        "day": 1
+      },
+      "text": {
+        "headline": "Alexander III"
+      }
+    },
+    {
+      "start_date": {
+        "year": 1894,
+        "month": 11,
+        "day": 1
+      },
+      "end_date": {
+        "year": 1917,
+        "month": 3,
+        "day": 15
+      },
+      "text": {
+        "headline": "Nicholas II"
+      }
+    },
+    {
+      "start_date": {
+        "year": 1917,
+        "month": 3,
+        "day": 15
+      },
+      "end_date": {
+        "year": 1917,
+        "month": 11,
+        "day": 7
+      },
+      "text": {
+        "headline": "Provisional Government"
+      }
+    },
+    {
+      "start_date": {
+        "year": 1917,
+        "month": 11,
+        "day": 7
+      },
+      "end_date": {
+        "year": 1922,
+        "month": 12,
+        "day": 30
+      },
+      "text": {
+        "headline": "Soviet Russia & Civil War"
+      }
+    },
+    {
+      "start_date": {
+        "year": 1922,
+        "month": 12,
+        "day": 30
+      },
+      "end_date": {
+        "year": 1933,
+        "month": 12,
+        "day": 31
+      },
+      "text": {
+        "headline": "USSR"
+      }
+    }
+  ],
+  "events": [
+    {
+      "unique_id": "ru-1863-january-uprising-in-poland",
+      "start_date": {
+        "year": 1863,
+        "month": 1,
+        "day": 22
+      },
+      "end_date": {
+        "year": 1864
+      },
+      "text": {
+        "headline": "January Uprising in Poland",
+        "text": "Polish–Lithuanian insurrection against Russian rule; suppressed by 1864."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/January_Uprising"
+    },
+    {
+      "unique_id": "ru-1864-zemstvo-reform",
+      "start_date": {
+        "year": 1864,
+        "month": 1,
+        "day": 13
+      },
+      "text": {
+        "headline": "Zemstvo reform",
+        "text": "Elected local self-government bodies created (1 Jan Old Style)."
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zemstvo"
+    },
+    {
+      "unique_id": "ru-1864-judicial-reform",
+      "start_date": {
+        "year": 1864,
+        "month": 12,
+        "day": 2
+      },
+      "text": {
+        "headline": "Judicial reform",
+        "text": "Independent courts, jury trials, and a professional bar introduced (20 Nov O.S.)."
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/Judicial_reform_of_Alexander_II"
+    },
+    {
+      "unique_id": "ru-1865-russian-forces-take-tashkent",
+      "start_date": {
+        "year": 1865,
+        "month": 6
+      },
+      "text": {
+        "headline": "Russian forces take Tashkent",
+        "text": "A milestone in the conquest of Central Asia."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Russian_conquest_of_Central_Asia"
+    },
+    {
+      "unique_id": "ru-1866-karakozov-attempts-to-shoot-alexander-ii",
+      "start_date": {
+        "year": 1866,
+        "month": 4,
+        "day": 16
+      },
+      "text": {
+        "headline": "Karakozov attempts to shoot Alexander II",
+        "text": "First attempt on the tsar’s life (4 Apr O.S.); reform slows afterward."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dmitry_Karakozov"
+    },
+    {
+      "unique_id": "ru-1867-alaska-sold-to-the-united-states",
+      "start_date": {
+        "year": 1867,
+        "month": 3,
+        "day": 30
+      },
+      "text": {
+        "headline": "Alaska sold to the United States",
+        "text": "Treaty signed for $7.2 million."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alaska_Purchase"
+    },
+    {
+      "unique_id": "ru-1869-mendeleev-publishes-the-periodic-table-war-and-p",
+      "start_date": {
+        "year": 1869
+      },
+      "text": {
+        "headline": "Mendeleev publishes the periodic table; “War and Peace” completed",
+        "text": ""
+      },
+      "group": "Economy & society",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev"
+    },
+    {
+      "unique_id": "ru-1870-birth-of-vladimir-ulyanov-lenin",
+      "start_date": {
+        "year": 1870,
+        "month": 4,
+        "day": 22
+      },
+      "text": {
+        "headline": "Birth of Vladimir Ulyanov (Lenin)",
+        "text": "Born in Simbirsk (10 Apr O.S.)."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_Lenin"
+    },
+    {
+      "unique_id": "ru-1873-league-of-the-three-emperors",
+      "start_date": {
+        "year": 1873
+      },
+      "text": {
+        "headline": "League of the Three Emperors",
+        "text": "Alignment of Russia, Germany, and Austria-Hungary."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/League_of_the_Three_Emperors"
+    },
+    {
+      "unique_id": "ru-1874-universal-military-service-introduced",
+      "start_date": {
+        "year": 1874,
+        "month": 1
+      },
+      "text": {
+        "headline": "Universal military service introduced",
+        "text": "Milyutin’s reform makes all classes liable for conscription."
+      },
+      "group": "State & reform"
+    },
+    {
+      "unique_id": "ru-1874-going-to-the-people",
+      "start_date": {
+        "year": 1874
+      },
+      "text": {
+        "headline": "“Going to the People”",
+        "text": "Populist students go to the villages; mass arrests follow."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Going_to_the_People"
+    },
+    {
+      "unique_id": "ru-1877-russo-turkish-war",
+      "start_date": {
+        "year": 1877,
+        "month": 4,
+        "day": 24
+      },
+      "end_date": {
+        "year": 1878,
+        "month": 3,
+        "day": 3
+      },
+      "text": {
+        "headline": "Russo-Turkish War",
+        "text": "Ends with the Treaty of San Stefano."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Russo-Turkish_War_(1877%E2%80%931878)"
+    },
+    {
+      "unique_id": "ru-1878-congress-of-berlin",
+      "start_date": {
+        "year": 1878,
+        "month": 6,
+        "day": 13
+      },
+      "end_date": {
+        "year": 1878,
+        "month": 7,
+        "day": 13
+      },
+      "text": {
+        "headline": "Congress of Berlin",
+        "text": "Great powers revise San Stefano, trimming Russian gains."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Congress_of_Berlin"
+    },
+    {
+      "unique_id": "ru-1879-narodnaya-volya-people-s-will-founded",
+      "start_date": {
+        "year": 1879
+      },
+      "text": {
+        "headline": "Narodnaya Volya (People’s Will) founded",
+        "text": "Revolutionary organization committed to assassinating the tsar."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Narodnaya_Volya"
+    },
+    {
+      "unique_id": "ru-1881-alexander-ii-assassinated",
+      "start_date": {
+        "year": 1881,
+        "month": 3,
+        "day": 13
+      },
+      "text": {
+        "headline": "Alexander II assassinated",
+        "text": "Killed by a Narodnaya Volya bomb in St. Petersburg (1 Mar O.S.); Alexander III succeeds."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Assassination_of_Alexander_II_of_Russia"
+    },
+    {
+      "unique_id": "ru-1881-counter-reforms-begin",
+      "start_date": {
+        "year": 1881
+      },
+      "text": {
+        "headline": "Counter-reforms begin",
+        "text": "Manifesto on Unshakable Autocracy and emergency security statute; wave of anti-Jewish pogroms."
+      },
+      "group": "State & reform"
+    },
+    {
+      "unique_id": "ru-1882-may-laws",
+      "start_date": {
+        "year": 1882,
+        "month": 5
+      },
+      "text": {
+        "headline": "May Laws",
+        "text": "Restrictions on Jewish residence and business."
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/May_Laws"
+    },
+    {
+      "unique_id": "ru-1885-panjdeh-incident",
+      "start_date": {
+        "year": 1885,
+        "month": 3,
+        "day": 30
+      },
+      "text": {
+        "headline": "Panjdeh incident",
+        "text": "Clash with Afghan forces brings Russia and Britain close to war."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Panjdeh_incident"
+    },
+    {
+      "unique_id": "ru-1885-state-land-bank-of-the-nobility-founded",
+      "start_date": {
+        "year": 1885
+      },
+      "text": {
+        "headline": "State Land Bank of the Nobility founded",
+        "text": "State mortgage bank for the landed gentry."
+      },
+      "group": "Economy & society"
+    },
+    {
+      "unique_id": "ru-1887-aleksandr-ulyanov-executed",
+      "start_date": {
+        "year": 1887,
+        "month": 5,
+        "day": 20
+      },
+      "text": {
+        "headline": "Aleksandr Ulyanov executed",
+        "text": "Lenin’s elder brother hanged for a plot against Alexander III (8 May O.S.)."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aleksandr_Ulyanov"
+    },
+    {
+      "unique_id": "ru-1891-construction-of-the-trans-siberian-railway-begin",
+      "start_date": {
+        "year": 1891,
+        "month": 5,
+        "day": 31
+      },
+      "text": {
+        "headline": "Construction of the Trans-Siberian Railway begins",
+        "text": "Inaugurated at Vladivostok by Tsesarevich Nicholas."
+      },
+      "group": "Economy & society",
+      "wikipedia": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+    },
+    {
+      "unique_id": "ru-1891-famine-of-1891-1892",
+      "start_date": {
+        "year": 1891
+      },
+      "end_date": {
+        "year": 1892
+      },
+      "text": {
+        "headline": "Famine of 1891–1892",
+        "text": "Crop failure along the Volga; hundreds of thousands die."
+      },
+      "group": "Economy & society",
+      "wikipedia": "https://en.wikipedia.org/wiki/Russian_famine_of_1891%E2%80%931892"
+    },
+    {
+      "unique_id": "ru-1892-sergei-witte-becomes-minister-of-finance",
+      "start_date": {
+        "year": 1892,
+        "month": 9
+      },
+      "text": {
+        "headline": "Sergei Witte becomes Minister of Finance",
+        "text": "Era of state-led industrialization and foreign investment begins."
+      },
+      "group": "Economy & society",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sergei_Witte"
+    },
+    {
+      "unique_id": "ru-1894-franco-russian-alliance-takes-effect",
+      "start_date": {
+        "year": 1894,
+        "month": 1,
+        "day": 4
+      },
+      "text": {
+        "headline": "Franco-Russian Alliance takes effect",
+        "text": ""
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Franco-Russian_Alliance"
+    },
+    {
+      "unique_id": "ru-1894-death-of-alexander-iii-nicholas-ii-accedes",
+      "start_date": {
+        "year": 1894,
+        "month": 11,
+        "day": 1
+      },
+      "text": {
+        "headline": "Death of Alexander III; Nicholas II accedes",
+        "text": "(20 Oct O.S.)"
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nicholas_II"
+    },
+    {
+      "unique_id": "ru-1896-coronation-of-nicholas-ii",
+      "start_date": {
+        "year": 1896,
+        "month": 5,
+        "day": 26
+      },
+      "text": {
+        "headline": "Coronation of Nicholas II",
+        "text": "In Moscow (14 May O.S.); the Khodynka crush four days later kills more than a thousand."
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/Khodynka_Tragedy"
+    },
+    {
+      "unique_id": "ru-1897-rouble-placed-on-the-gold-standard",
+      "start_date": {
+        "year": 1897,
+        "month": 1
+      },
+      "text": {
+        "headline": "Rouble placed on the gold standard",
+        "text": "Witte’s monetary reform."
+      },
+      "group": "Economy & society"
+    },
+    {
+      "unique_id": "ru-1897-first-general-census-of-the-russian-empire",
+      "start_date": {
+        "year": 1897,
+        "month": 2,
+        "day": 9
+      },
+      "text": {
+        "headline": "First general census of the Russian Empire",
+        "text": "(28 Jan O.S.)"
+      },
+      "group": "Economy & society",
+      "wikipedia": "https://en.wikipedia.org/wiki/Russian_Empire_census"
+    },
+    {
+      "unique_id": "ru-1898-russian-social-democratic-labour-party-founded",
+      "start_date": {
+        "year": 1898,
+        "month": 3,
+        "day": 13
+      },
+      "text": {
+        "headline": "Russian Social Democratic Labour Party founded",
+        "text": "First congress, Minsk."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/1st_Congress_of_the_Russian_Social_Democratic_Labour_Party"
+    },
+    {
+      "unique_id": "ru-1899-first-hague-peace-conference-opens",
+      "start_date": {
+        "year": 1899,
+        "month": 5,
+        "day": 18
+      },
+      "text": {
+        "headline": "First Hague Peace Conference opens",
+        "text": "Convened on the initiative of Nicholas II."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hague_Conventions_of_1899_and_1907"
+    },
+    {
+      "unique_id": "ru-1903-kishinev-pogrom",
+      "start_date": {
+        "year": 1903,
+        "month": 4,
+        "day": 19
+      },
+      "text": {
+        "headline": "Kishinev pogrom",
+        "text": ""
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kishinev_pogrom"
+    },
+    {
+      "unique_id": "ru-1903-bolshevik-menshevik-split",
+      "start_date": {
+        "year": 1903,
+        "month": 7,
+        "day": 30
+      },
+      "end_date": {
+        "year": 1903,
+        "month": 8,
+        "day": 23
+      },
+      "text": {
+        "headline": "Bolshevik–Menshevik split",
+        "text": "Second RSDLP congress, Brussels and London."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/2nd_Congress_of_the_Russian_Social_Democratic_Labour_Party"
+    },
+    {
+      "unique_id": "ru-1904-russo-japanese-war",
+      "start_date": {
+        "year": 1904,
+        "month": 2,
+        "day": 8
+      },
+      "end_date": {
+        "year": 1905,
+        "month": 9,
+        "day": 5
+      },
+      "text": {
+        "headline": "Russo-Japanese War",
+        "text": "Begins with the Japanese attack on Port Arthur; ends with the Treaty of Portsmouth."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Russo-Japanese_War"
+    },
+    {
+      "unique_id": "ru-1904-interior-minister-plehve-assassinated",
+      "start_date": {
+        "year": 1904,
+        "month": 7,
+        "day": 28
+      },
+      "text": {
+        "headline": "Interior Minister Plehve assassinated",
+        "text": "(15 July O.S.)"
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vyacheslav_von_Plehve"
+    },
+    {
+      "unique_id": "ru-1905-bloody-sunday",
+      "start_date": {
+        "year": 1905,
+        "month": 1,
+        "day": 22
+      },
+      "text": {
+        "headline": "Bloody Sunday",
+        "text": "Troops fire on petitioners in St. Petersburg (9 Jan O.S.); the 1905 Revolution begins."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bloody_Sunday_(1905)"
+    },
+    {
+      "unique_id": "ru-1905-battle-of-tsushima",
+      "start_date": {
+        "year": 1905,
+        "month": 5,
+        "day": 27
+      },
+      "text": {
+        "headline": "Battle of Tsushima",
+        "text": "Russian Baltic Fleet destroyed."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tsushima"
+    },
+    {
+      "unique_id": "ru-1905-october-manifesto",
+      "start_date": {
+        "year": 1905,
+        "month": 10,
+        "day": 30
+      },
+      "text": {
+        "headline": "October Manifesto",
+        "text": "Nicholas II grants civil liberties and an elected Duma (17 Oct O.S.)."
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/October_Manifesto"
+    },
+    {
+      "unique_id": "ru-1906-first-state-duma-opens",
+      "start_date": {
+        "year": 1906,
+        "month": 5,
+        "day": 10
+      },
+      "text": {
+        "headline": "First State Duma opens",
+        "text": "(27 Apr O.S.) The Fundamental Laws had been issued days earlier."
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/State_Duma_(Russian_Empire)"
+    },
+    {
+      "unique_id": "ru-1906-stolypin-agrarian-reform",
+      "start_date": {
+        "year": 1906,
+        "month": 11,
+        "day": 22
+      },
+      "text": {
+        "headline": "Stolypin agrarian reform",
+        "text": "Decree letting peasants leave the commune (9 Nov O.S.)."
+      },
+      "group": "Economy & society",
+      "wikipedia": "https://en.wikipedia.org/wiki/Stolypin_reform"
+    },
+    {
+      "unique_id": "ru-1907-coup-of-june-1907",
+      "start_date": {
+        "year": 1907,
+        "month": 6,
+        "day": 16
+      },
+      "text": {
+        "headline": "Coup of June 1907",
+        "text": "Second Duma dissolved and the electoral law changed (3 June O.S.)."
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/Coup_of_June_1907"
+    },
+    {
+      "unique_id": "ru-1907-anglo-russian-convention",
+      "start_date": {
+        "year": 1907,
+        "month": 8,
+        "day": 31
+      },
+      "text": {
+        "headline": "Anglo-Russian Convention",
+        "text": "Completes the Triple Entente."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Anglo-Russian_Convention"
+    },
+    {
+      "unique_id": "ru-1911-stolypin-shot-in-kiev",
+      "start_date": {
+        "year": 1911,
+        "month": 9,
+        "day": 14
+      },
+      "text": {
+        "headline": "Stolypin shot in Kiev",
+        "text": "Prime minister fatally wounded at the opera (1 Sept O.S.)."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pyotr_Stolypin"
+    },
+    {
+      "unique_id": "ru-1912-lena-goldfields-massacre",
+      "start_date": {
+        "year": 1912,
+        "month": 4,
+        "day": 17
+      },
+      "text": {
+        "headline": "Lena goldfields massacre",
+        "text": "Troops fire on striking miners (4 Apr O.S.); strike wave follows."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lena_massacre"
+    },
+    {
+      "unique_id": "ru-1913-romanov-tercentenary",
+      "start_date": {
+        "year": 1913,
+        "month": 3,
+        "day": 6
+      },
+      "text": {
+        "headline": "Romanov tercentenary",
+        "text": "300 years of the dynasty celebrated (21 Feb O.S.)."
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/Romanov_Tercentenary"
+    },
+    {
+      "unique_id": "ru-1914-germany-declares-war-on-russia",
+      "start_date": {
+        "year": 1914,
+        "month": 8,
+        "day": 1
+      },
+      "text": {
+        "headline": "Germany declares war on Russia",
+        "text": "Russia enters the First World War."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Russian_entry_into_World_War_I"
+    },
+    {
+      "unique_id": "ru-1914-battle-of-tannenberg",
+      "start_date": {
+        "year": 1914,
+        "month": 8,
+        "day": 26
+      },
+      "end_date": {
+        "year": 1914,
+        "month": 8,
+        "day": 30
+      },
+      "text": {
+        "headline": "Battle of Tannenberg",
+        "text": "Russian Second Army destroyed in East Prussia."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Tannenberg"
+    },
+    {
+      "unique_id": "ru-1914-st-petersburg-renamed-petrograd",
+      "start_date": {
+        "year": 1914,
+        "month": 9,
+        "day": 1
+      },
+      "text": {
+        "headline": "St. Petersburg renamed Petrograd",
+        "text": "(18 Aug O.S.)"
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/Saint_Petersburg"
+    },
+    {
+      "unique_id": "ru-1915-the-great-retreat",
+      "start_date": {
+        "year": 1915,
+        "month": 5
+      },
+      "end_date": {
+        "year": 1915,
+        "month": 9
+      },
+      "text": {
+        "headline": "The Great Retreat",
+        "text": "Russian armies withdraw from Poland and Galicia; Nicholas II takes personal command in September."
+      },
+      "group": "War & diplomacy"
+    },
+    {
+      "unique_id": "ru-1916-brusilov-offensive",
+      "start_date": {
+        "year": 1916,
+        "month": 6,
+        "day": 4
+      },
+      "end_date": {
+        "year": 1916,
+        "month": 9
+      },
+      "text": {
+        "headline": "Brusilov offensive",
+        "text": ""
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Brusilov_offensive"
+    },
+    {
+      "unique_id": "ru-1916-rasputin-murdered",
+      "start_date": {
+        "year": 1916,
+        "month": 12,
+        "day": 30
+      },
+      "text": {
+        "headline": "Rasputin murdered",
+        "text": "(17 Dec O.S.)"
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Grigori_Rasputin"
+    },
+    {
+      "unique_id": "ru-1917-february-revolution-begins",
+      "start_date": {
+        "year": 1917,
+        "month": 3,
+        "day": 8
+      },
+      "text": {
+        "headline": "February Revolution begins",
+        "text": "Strikes and mutiny in Petrograd (23 Feb O.S.)."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/February_Revolution"
+    },
+    {
+      "unique_id": "ru-1917-nicholas-ii-abdicates",
+      "start_date": {
+        "year": 1917,
+        "month": 3,
+        "day": 15
+      },
+      "text": {
+        "headline": "Nicholas II abdicates",
+        "text": "(2 Mar O.S.) Provisional Government formed."
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/Abdication_of_Nicholas_II"
+    },
+    {
+      "unique_id": "ru-1917-lenin-returns-to-petrograd",
+      "start_date": {
+        "year": 1917,
+        "month": 4,
+        "day": 16
+      },
+      "text": {
+        "headline": "Lenin returns to Petrograd",
+        "text": "Arrives at the Finland Station (3 Apr O.S.)."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/April_Theses"
+    },
+    {
+      "unique_id": "ru-1917-july-days",
+      "start_date": {
+        "year": 1917,
+        "month": 7,
+        "day": 16
+      },
+      "end_date": {
+        "year": 1917,
+        "month": 7,
+        "day": 20
+      },
+      "text": {
+        "headline": "July Days",
+        "text": "Failed armed demonstrations in Petrograd."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/July_Days"
+    },
+    {
+      "unique_id": "ru-1917-kornilov-affair",
+      "start_date": {
+        "year": 1917,
+        "month": 9
+      },
+      "text": {
+        "headline": "Kornilov affair",
+        "text": ""
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kornilov_affair"
+    },
+    {
+      "unique_id": "ru-1917-october-revolution",
+      "start_date": {
+        "year": 1917,
+        "month": 11,
+        "day": 7
+      },
+      "text": {
+        "headline": "October Revolution",
+        "text": "Bolsheviks seize power in Petrograd (25 Oct O.S.)."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/October_Revolution"
+    },
+    {
+      "unique_id": "ru-1917-estates-titles-and-civil-ranks-abolished",
+      "start_date": {
+        "year": 1917,
+        "month": 11,
+        "day": 23
+      },
+      "text": {
+        "headline": "Estates, titles, and civil ranks abolished",
+        "text": "Decree of 10 Nov O.S. ends noble status and titles such as “prince”."
+      },
+      "group": "State & reform"
+    },
+    {
+      "unique_id": "ru-1917-finland-declares-independence",
+      "start_date": {
+        "year": 1917,
+        "month": 12,
+        "day": 6
+      },
+      "text": {
+        "headline": "Finland declares independence",
+        "text": ""
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Finnish_Declaration_of_Independence"
+    },
+    {
+      "unique_id": "ru-1917-cheka-founded",
+      "start_date": {
+        "year": 1917,
+        "month": 12,
+        "day": 20
+      },
+      "text": {
+        "headline": "Cheka founded",
+        "text": "(7 Dec O.S.)"
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cheka"
+    },
+    {
+      "unique_id": "ru-1917-private-banks-nationalized",
+      "start_date": {
+        "year": 1917,
+        "month": 12,
+        "day": 27
+      },
+      "text": {
+        "headline": "Private banks nationalized",
+        "text": "Decree of 14 Dec O.S."
+      },
+      "group": "Economy & society"
+    },
+    {
+      "unique_id": "ru-1918-constituent-assembly-meets-and-is-dissolved",
+      "start_date": {
+        "year": 1918,
+        "month": 1,
+        "day": 18
+      },
+      "text": {
+        "headline": "Constituent Assembly meets and is dissolved",
+        "text": "Dispersed after one session (5–6 Jan O.S.)."
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/Russian_Constituent_Assembly"
+    },
+    {
+      "unique_id": "ru-1918-russia-adopts-the-gregorian-calendar",
+      "start_date": {
+        "year": 1918,
+        "month": 2,
+        "day": 14
+      },
+      "text": {
+        "headline": "Russia adopts the Gregorian calendar",
+        "text": "31 January is followed by 14 February."
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/Adoption_of_the_Gregorian_calendar"
+    },
+    {
+      "unique_id": "ru-1918-treaty-of-brest-litovsk",
+      "start_date": {
+        "year": 1918,
+        "month": 3,
+        "day": 3
+      },
+      "text": {
+        "headline": "Treaty of Brest-Litovsk",
+        "text": "Russia leaves the war, ceding vast western territories."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Treaty_of_Brest-Litovsk"
+    },
+    {
+      "unique_id": "ru-1918-capital-moved-to-moscow",
+      "start_date": {
+        "year": 1918,
+        "month": 3,
+        "day": 12
+      },
+      "text": {
+        "headline": "Capital moved to Moscow",
+        "text": ""
+      },
+      "group": "State & reform"
+    },
+    {
+      "unique_id": "ru-1918-nicholas-ii-and-his-family-killed",
+      "start_date": {
+        "year": 1918,
+        "month": 7,
+        "day": 17
+      },
+      "text": {
+        "headline": "Nicholas II and his family killed",
+        "text": "Yekaterinburg."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Murder_of_the_Romanov_family"
+    },
+    {
+      "unique_id": "ru-1918-red-terror-decreed",
+      "start_date": {
+        "year": 1918,
+        "month": 9,
+        "day": 5
+      },
+      "text": {
+        "headline": "Red Terror decreed",
+        "text": ""
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Red_Terror"
+    },
+    {
+      "unique_id": "ru-1919-communist-international-founded",
+      "start_date": {
+        "year": 1919,
+        "month": 3,
+        "day": 2
+      },
+      "text": {
+        "headline": "Communist International founded",
+        "text": "Moscow."
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/Communist_International"
+    },
+    {
+      "unique_id": "ru-1920-wrangel-s-army-evacuates-crimea",
+      "start_date": {
+        "year": 1920,
+        "month": 11,
+        "day": 13
+      },
+      "end_date": {
+        "year": 1920,
+        "month": 11,
+        "day": 16
+      },
+      "text": {
+        "headline": "Wrangel’s army evacuates Crimea",
+        "text": "End of the White movement in southern Russia; some 150,000 leave."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pyotr_Wrangel"
+    },
+    {
+      "unique_id": "ru-1921-kronstadt-rebellion-new-economic-policy-adopted",
+      "start_date": {
+        "year": 1921,
+        "month": 3
+      },
+      "text": {
+        "headline": "Kronstadt rebellion; New Economic Policy adopted",
+        "text": ""
+      },
+      "group": "Revolution & unrest",
+      "wikipedia": "https://en.wikipedia.org/wiki/New_Economic_Policy"
+    },
+    {
+      "unique_id": "ru-1921-famine-of-1921-1922",
+      "start_date": {
+        "year": 1921
+      },
+      "end_date": {
+        "year": 1922
+      },
+      "text": {
+        "headline": "Famine of 1921–1922",
+        "text": "Millions die, chiefly in the Volga region."
+      },
+      "group": "Economy & society",
+      "wikipedia": "https://en.wikipedia.org/wiki/Russian_famine_of_1921%E2%80%931922"
+    },
+    {
+      "unique_id": "ru-1921-e-migre-s-stripped-of-citizenship",
+      "start_date": {
+        "year": 1921,
+        "month": 12,
+        "day": 15
+      },
+      "text": {
+        "headline": "Émigrés stripped of citizenship",
+        "text": "Decree leaves most Russians abroad stateless."
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/White_%C3%A9migr%C3%A9"
+    },
+    {
+      "unique_id": "ru-1922-treaty-of-rapallo",
+      "start_date": {
+        "year": 1922,
+        "month": 4,
+        "day": 16
+      },
+      "text": {
+        "headline": "Treaty of Rapallo",
+        "text": "Germany and Soviet Russia restore relations."
+      },
+      "group": "War & diplomacy",
+      "wikipedia": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1922)"
+    },
+    {
+      "unique_id": "ru-1922-ussr-founded",
+      "start_date": {
+        "year": 1922,
+        "month": 12,
+        "day": 30
+      },
+      "text": {
+        "headline": "USSR founded",
+        "text": ""
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/Treaty_on_the_Creation_of_the_Union_of_Soviet_Socialist_Republics"
+    },
+    {
+      "unique_id": "ru-1924-death-of-lenin",
+      "start_date": {
+        "year": 1924,
+        "month": 1,
+        "day": 21
+      },
+      "text": {
+        "headline": "Death of Lenin",
+        "text": "Petrograd is renamed Leningrad five days later."
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Vladimir_Lenin"
+    },
+    {
+      "unique_id": "ru-1924-france-recognizes-the-ussr",
+      "start_date": {
+        "year": 1924,
+        "month": 10,
+        "day": 28
+      },
+      "text": {
+        "headline": "France recognizes the USSR",
+        "text": "Italy and Britain had done so in February."
+      },
+      "group": "War & diplomacy"
+    },
+    {
+      "unique_id": "ru-1927-trotsky-expelled-from-the-communist-party",
+      "start_date": {
+        "year": 1927,
+        "month": 11
+      },
+      "text": {
+        "headline": "Trotsky expelled from the Communist Party",
+        "text": "Exiled from the USSR in 1929."
+      },
+      "group": "State & reform",
+      "wikipedia": "https://en.wikipedia.org/wiki/Leon_Trotsky"
+    },
+    {
+      "unique_id": "ru-1928-first-five-year-plan-begins",
+      "start_date": {
+        "year": 1928,
+        "month": 10,
+        "day": 1
+      },
+      "text": {
+        "headline": "First Five-Year Plan begins",
+        "text": ""
+      },
+      "group": "Economy & society",
+      "wikipedia": "https://en.wikipedia.org/wiki/First_five-year_plan"
+    },
+    {
+      "unique_id": "ru-1929-forced-collectivization-launched",
+      "start_date": {
+        "year": 1929,
+        "month": 11
+      },
+      "text": {
+        "headline": "Forced collectivization launched",
+        "text": "Stalin’s “Great Break”."
+      },
+      "group": "Economy & society",
+      "wikipedia": "https://en.wikipedia.org/wiki/Collectivization_in_the_Soviet_Union"
+    },
+    {
+      "unique_id": "ru-1930-dizzy-with-success",
+      "start_date": {
+        "year": 1930,
+        "month": 3,
+        "day": 2
+      },
+      "text": {
+        "headline": "“Dizzy with Success”",
+        "text": "Stalin’s Pravda article briefly slows collectivization."
+      },
+      "group": "Economy & society",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dizzy_with_Success"
+    },
+    {
+      "unique_id": "ru-1932-soviet-famine",
+      "start_date": {
+        "year": 1932
+      },
+      "end_date": {
+        "year": 1933
+      },
+      "text": {
+        "headline": "Soviet famine",
+        "text": "Millions die in Ukraine, Kazakhstan, and southern Russia."
+      },
+      "group": "Economy & society",
+      "wikipedia": "https://en.wikipedia.org/wiki/Soviet_famine_of_1930%E2%80%931933"
+    }
+  ]
+}
