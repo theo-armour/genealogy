@@ -1,5 +1,13 @@
 # Genealogy Agenda
 
+
+## Roadmap
+
+* Start Genealogy Gear organization. genealophilia?
+* Transfer genealogy, Gedcom viewer, and timeline to the organization.
+* Set up Kudashev, Burrage, and Armour organizations.
+
+
 ## Website
 
 * ~~Create GEDCOM viewer~~ ✅ 2026-11-22 ~ the viewer shows the master tree, and every biography links to it
@@ -53,4 +61,5 @@ What do you think of renaming the current biography of files to README-<person>.
 * https://www.geni.com/people/Leutfrid-duke-of-the-Alemannians/6000000009305090835
 * https://www.geni.com/people/William-S-Fulton-Gov-AR-Terr-US-Senator/6000000016419488081
 * https://www.google.com/search?sca_esv=f3de7034d550a016&hl=en&sxsrf=APpeQntP05jf4GKS9puv8iBYVTF5k0ksJg:1790799874997&q=inauthor:%22Albert+Cameron+Burrage%22&udm=36
-* https://www.google.com/imgres?q=albert%20c%20burrage&imgurl=https%3A%2F%2Fimages.findagrave.com%2Fphotos%2F2021%2F249%2F120475193_4ed893b7-b020-42a5-8fea-1949c84f1ff3.jpeg&imgrefurl=https%3A%2F%2Fwww.findagrave.com%2Fmemorial%2F120475193%2Falbert_cameron-burrage&docid=Jjz1-Cyq1wIpbM&tbnid=FdgE8dOw9Io3EM&vet=12ahUKEwixtJmUlZeXAxVMHTQIHVOuMa0QnPAOegQIfhAA..i&w=750&h=2126&hcb=2&ved=2ahUKEwixtJmUlZeXAxVMHTQIHVOuMa0QnPAOegQIfhAA
+* https://images.findagrave.com/photos/2021/249/120475193_4ed893b7-b020-42a5-8fea-1949c84f1ff3.jpeg
+
