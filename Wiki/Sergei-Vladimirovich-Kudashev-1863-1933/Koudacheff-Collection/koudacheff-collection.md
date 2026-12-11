@@ -4,6 +4,8 @@ Birth and death dates below follow the supplement unless otherwise noted. Repeat
 
 Work-specific web references are linked beneath entries when a title, provenance, or identifying details support the match. Potential matches are labeled as uncertain; unrelated works with similar titles are not included as identifications.
 
+See also: [XXV Tableaux de la Collection du Prince Serge Wladimirowitch Koudacheff (1902)](../../../Kudashev/documents/2023-03-27-calabuchov-emails/SWK-koudacheff-collection-1902.md), the prince's own album of 24 plates, with his preface in French and English.
+
 
 ## Willem van Aelst (1627–1683)
 - Wikipedia: [Willem van Aelst](https://en.wikipedia.org/wiki/Willem_van_Aelst)

@@ -1,10 +1,6 @@
 # The Kudashevs ~ and the von Nieroths and Trepovs
 
-
-
 My "Granny" was Princess [Maria Sergeyevna Kudasheva](../Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md) (1896–1990), known as Myra. She was born in Saint Petersburg, married my grandfather Norman Armour Sr, and died in New York. This folder is about her side of the family: the Kudashevs through her father, and the von Nieroths and Trepovs through her mother.
-
-[Theo: a sentence or two on what Granny meant to you, or what she told you about Russia]
 
 ## How the three families join
 
@@ -74,3 +70,4 @@ Anastasia's brothers:
 * [The Kudashev-von Nieroth Family.jpg](<The Kudashev-von Nieroth Family.jpg>) ~ family chart
 * [Neroths.md](Neroths.md) and [Trepov.md](Trepov.md) ~ notes on the related families
 * [kudashev-research-notes.md](kudashev-research-notes.md) ~ working links and loose ends
+* [documents/2023-03-27-calabuchov-emails/](documents/2023-03-27-calabuchov-emails/README-2023-calabuchov-emails.md) ~ 2023 emails from Juri Calabuchov about Granny's friend Olga von Reutern, with newspaper clippings and translations

@@ -2,6 +2,8 @@
 
 Text and summary of the two PDFs Juri Calabuchov sent on 2023-03-28: [SWK_4.pdf](attachments/SWK_4.pdf) and [SWK_5.pdf](attachments/SWK_5.pdf).
 
+See also: [Artists in the Koudacheff Painting Collection supplement](../../../Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/Koudacheff-Collection/koudacheff-collection.md), the fuller list of the collection's artists and works, built from the collection supplement.
+
 ## Summary
 
 * **Both PDFs are the same book.** Each is a 28-page scan of the same library copy (shelf mark "4° F 758"). `SWK_5.pdf` is the larger file (6.7 MB against 5.6 MB); the pages are identical.
