@@ -7,6 +7,8 @@ Email correspondence between Juri Calabuchov, Theo Armour and Tania Becker, 2023
 * Attachments are listed under each message. The files are in [attachments/](attachments/), under their original names.
 * The two SWK PDFs are summarized and transcribed in [SWK-koudacheff-collection-1902.md](SWK-koudacheff-collection-1902.md).
 
+_Important note: TheoL I'm quite certain that not all the articles are about our Prince Serge Vladimirovich Koudacheff. Some may refer to other members of the Koudacheff princely family._
+
 ## Thread 1: Mira Koudasheff
 
 ### 2023-03-26 09:35, Juri Calabuchov to Theo Armour
