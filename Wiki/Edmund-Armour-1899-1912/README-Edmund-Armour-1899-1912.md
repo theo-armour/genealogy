@@ -1,6 +1,6 @@
 # Edmund Armour (1899–1912)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Edmund-Armour-1899-1912)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Edmund-Armour-1899-1912)
 
 > 🚧 **Placeholder.** This page holds only what Geni records about him, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
 

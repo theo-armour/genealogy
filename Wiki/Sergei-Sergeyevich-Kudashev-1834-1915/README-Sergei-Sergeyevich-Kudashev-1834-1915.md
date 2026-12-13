@@ -1,6 +1,6 @@
 # Prince Sergei Sergeyevich Kudashev (1834–1915)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Sergei-Sergeyevich-Kudashev-1834-1915)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Sergei-Sergeyevich-Kudashev-1834-1915)
 
 No portrait of him is held in this folder.
 

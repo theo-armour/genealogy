@@ -1,6 +1,6 @@
 # Melitina Vladimirovna Kudasheva Volkovitskaya (1858–?) ~ Мелитина Владимировна Кудашева
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Melitina-Vladimirovna-Kudasheva-Volkovitskaya-1858-unknown)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Melitina-Vladimirovna-Kudasheva-Volkovitskaya-1858-unknown)
 
 > 🚧 **Placeholder.** This page holds only what Geni records about her, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
 

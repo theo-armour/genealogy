@@ -1,6 +1,6 @@
 # Yekaterina Sergeyevna Kudasheva (1831–1919) ~ Екатерина Сергеевна Кудашева
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Yekaterina-Sergeyevna-Kudasheva-1831-1919)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Yekaterina-Sergeyevna-Kudasheva-1831-1919)
 
 > 🚧 **Placeholder.** This page holds only what Geni records about her, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
 

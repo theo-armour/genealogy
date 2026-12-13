@@ -1,6 +1,6 @@
 # Charlotte Green Haskell Bullard (1845–1897)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Charlotte-Green-Haskell-Bullard-1845-1897)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Charlotte-Green-Haskell-Bullard-1845-1897)
 
 > 🚧 **Placeholder.** This page holds only what Geni records about her, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
 

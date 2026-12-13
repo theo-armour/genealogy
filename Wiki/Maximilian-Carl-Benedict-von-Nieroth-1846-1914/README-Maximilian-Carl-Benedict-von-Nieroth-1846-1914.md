@@ -1,6 +1,6 @@
 # Count Maximilian von Nieroth
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Maximilian-Carl-Benedict-von-Nieroth-1846-1914)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Maximilian-Carl-Benedict-von-Nieroth-1846-1914)
 
 ![Count Maximilian von Nieroth](images/nieroth_maximilian_large.jpg)
 

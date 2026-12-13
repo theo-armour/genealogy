@@ -1,6 +1,6 @@
 # Lev Nikolaevich Horvat (1829–1829) ~ Лев Николаевич Хорват
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Lev-Nikolaevich-Horvat-1829-1829)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Lev-Nikolaevich-Horvat-1829-1829)
 
 > 🚧 **Placeholder.** This page holds only what Geni records about him, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
 

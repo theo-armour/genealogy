@@ -1,6 +1,6 @@
 # Allison Armour (1897–1945)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Allison-Armour-1897-1945)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Allison-Armour-1897-1945)
 
 > 🚧 **Placeholder.** This page holds only what Geni records about him, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
 

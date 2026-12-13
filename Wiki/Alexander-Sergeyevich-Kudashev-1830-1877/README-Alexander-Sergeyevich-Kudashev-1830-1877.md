@@ -1,6 +1,6 @@
 # Prince Alexander Sergeyevich Kudashev (1830–1877)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Alexander-Sergeyevich-Kudashev-1830-1877)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Alexander-Sergeyevich-Kudashev-1830-1877)
 
 No portrait of him is held in this folder.
 

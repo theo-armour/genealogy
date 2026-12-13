@@ -1,6 +1,6 @@
 # William Henry Burrage (1854–1854)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=William-Henry-Burrage-1854-1854)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=William-Henry-Burrage-1854-1854)
 
 > 🚧 **Placeholder.** This page holds only what Geni records about him, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
 

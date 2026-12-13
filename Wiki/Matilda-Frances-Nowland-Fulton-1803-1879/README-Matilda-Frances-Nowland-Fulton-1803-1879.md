@@ -1,6 +1,6 @@
 # Matilda Frances Nowland Fulton (1803–1879)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Matilda-Frances-Nowland-Fulton-1803-1879)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Matilda-Frances-Nowland-Fulton-1803-1879)
 
 No portrait of her is held in this folder.
 

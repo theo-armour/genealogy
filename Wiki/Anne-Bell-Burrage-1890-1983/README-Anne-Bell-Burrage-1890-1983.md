@@ -1,6 +1,6 @@
 # Anne Bell Shirk Burrage
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Anne-Bell-Burrage-1890-1983)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Anne-Bell-Burrage-1890-1983)
 
 ![Anne Bell Burrage](images/anne-burrage.jpg)
 

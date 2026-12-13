@@ -1,6 +1,6 @@
 # Nikolai Sergeyevich Kudashev (1829–1899) ~ Николай Сергеевич Кудашев
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Nikolai-Sergeyevich-Kudashev-1829-1899)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Nikolai-Sergeyevich-Kudashev-1829-1899)
 
 > 🚧 **Placeholder.** This page holds only what Geni records about him, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
 

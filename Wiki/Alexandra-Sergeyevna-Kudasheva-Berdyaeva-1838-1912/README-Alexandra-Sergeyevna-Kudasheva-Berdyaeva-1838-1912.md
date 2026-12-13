@@ -1,6 +1,6 @@
 # Alexandra Sergeyevna Kudasheva Berdyaeva (1838–1912) ~ Александра Сергеевна Кудашева
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912)
 
 > 🚧 **Placeholder.** This page holds only what Geni records about her, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
 

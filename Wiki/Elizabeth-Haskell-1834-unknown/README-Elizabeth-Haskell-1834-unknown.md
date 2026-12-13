@@ -1,6 +1,6 @@
 # Elizabeth Haskell (1834–?)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Elizabeth-Haskell-1834-unknown)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Elizabeth-Haskell-1834-unknown)
 
 > 🚧 **Placeholder.** This page holds only what Geni records about her, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
 

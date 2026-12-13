@@ -1,6 +1,6 @@
 # Meredyth Whitehouse (1891–1916)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Meredyth-Whitehouse-1891-1916)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Meredyth-Whitehouse-1891-1916)
 
 No portrait of him is held in this folder.
 

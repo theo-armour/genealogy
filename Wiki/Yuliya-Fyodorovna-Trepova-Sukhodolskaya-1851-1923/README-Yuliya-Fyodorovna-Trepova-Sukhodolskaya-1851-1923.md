@@ -1,6 +1,6 @@
 # Yuliya Fyodorovna Trepova Sukhodolskaya (1851–1923) ~ Юлия Фёдоровна Трепова
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Yuliya-Fyodorovna-Trepova-Sukhodolskaya-1851-1923)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Yuliya-Fyodorovna-Trepova-Sukhodolskaya-1851-1923)
 
 > 🚧 **Placeholder.** This page holds only what Geni records about her, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
 

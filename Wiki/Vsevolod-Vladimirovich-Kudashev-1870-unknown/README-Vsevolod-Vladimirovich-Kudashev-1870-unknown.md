@@ -1,6 +1,6 @@
 # Vsevolod Vladimirovich Kudashev (1870–?) ~ Всеволод Владимирович Кудашев
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Vsevolod-Vladimirovich-Kudashev-1870-unknown)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Vsevolod-Vladimirovich-Kudashev-1870-unknown)
 
 > 🚧 **Placeholder.** This page holds only what Geni records about him, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
 

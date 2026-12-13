@@ -1,6 +1,6 @@
 # Vera Vasilyevna Trepova, born Lukashevich (1821–1866)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Vera-Vasilyevna-Lukashevich-Trepova-1821-1866)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Vera-Vasilyevna-Lukashevich-Trepova-1821-1866)
 
 No portrait of her is held in this folder.
 

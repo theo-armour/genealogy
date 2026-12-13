@@ -1,6 +1,6 @@
 # Mary Greenlee Armour Whitehouse (1868–1958)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Mary-Greenlee-Armour-Whitehouse-1868-1958)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Mary-Greenlee-Armour-Whitehouse-1868-1958)
 
 No portrait of her is held in this folder.
 

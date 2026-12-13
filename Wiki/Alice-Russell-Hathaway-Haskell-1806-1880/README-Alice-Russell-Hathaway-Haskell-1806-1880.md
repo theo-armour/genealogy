@@ -1,6 +1,6 @@
 # Alice Russell Hathaway Haskell (1806–1880)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Alice-Russell-Hathaway-Haskell-1806-1880)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Alice-Russell-Hathaway-Haskell-1806-1880)
 
 No portrait of her is held in this folder.
 

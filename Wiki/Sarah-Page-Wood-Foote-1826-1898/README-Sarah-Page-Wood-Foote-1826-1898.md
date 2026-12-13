@@ -1,6 +1,6 @@
 # Sarah Page Wood Foote (1826–1898)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Sarah-Page-Wood-Foote-1826-1898)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Sarah-Page-Wood-Foote-1826-1898)
 
 No portrait of her is held in this folder.
 

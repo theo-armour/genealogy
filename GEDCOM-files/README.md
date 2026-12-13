@@ -17,11 +17,11 @@ It's one undated file, updated in place; git keeps the earlier versions. Started
 2 TYPE Wiki
 ```
 
-When a biography is added, add the person to the tree with this line, and give the biography a `🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=<folder>)` line just below the page title, as the others have. When a Wiki folder is renamed, change the line to match. The GEDCOM Viewer uses it to link people to their biographies, even when the tree's years differ from the folder name. `REFN` is a standard GEDCOM tag, so other programs keep it, showing it at most as a reference number.
+When a biography is added, add the person to the tree with this line, and give the biography a `🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=<folder>)` line just below the page title, as the others have. When a Wiki folder is renamed, change the line to match. The GEDCOM Viewer uses it to link people to their biographies, even when the tree's years differ from the folder name. `REFN` is a standard GEDCOM tag, so other programs keep it, showing it at most as a reference number.
 
 ## Start here
 
-* [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) ~ my viewer: opens the master tree (the exports below are left out, since they hold details of living people), links people to their Wiki pages and shows the biographies ~ source in its own repo, [theo-armour/gedcom-viewer](https://github.com/theo-armour/gedcom-viewer)
+* [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html) ~ my viewer: opens the master tree (the exports below are left out, since they hold details of living people), links people to their Wiki pages and shows the biographies ~ source in its own repo, [theo-armour/gedcom-viewer](https://github.com/theo-armour/gedcom-viewer)
 * [0-gedcom.md](0-gedcom.md) ~ notes and links on the GEDCOM format, and the viewer I like
 
 ## Exports

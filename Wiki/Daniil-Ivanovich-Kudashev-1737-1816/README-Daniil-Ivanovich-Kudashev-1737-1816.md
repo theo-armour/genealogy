@@ -1,6 +1,6 @@
 # Prince Daniil Ivanovich Kudashev (1737–1816)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Daniil-Ivanovich-Kudashev-1737-1816)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Daniil-Ivanovich-Kudashev-1737-1816)
 
 No portrait of him is held in this folder.
 

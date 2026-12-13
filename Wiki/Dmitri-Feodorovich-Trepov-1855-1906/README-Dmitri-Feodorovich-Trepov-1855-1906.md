@@ -1,6 +1,6 @@
 # General Dmitri Fyodorovich Trepov
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Dmitri-Feodorovich-Trepov-1855-1906)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Dmitri-Feodorovich-Trepov-1855-1906)
 
 ![Dmitri Fyodorovich Trepov, 1905](images/dmitri-trepov-1905.jpg)
 

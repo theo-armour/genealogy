@@ -1,6 +1,6 @@
 # Princess Yekaterina Sergeyevna Kudasheva, born Princess Baratova (1764–1847)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847)
 
 No portrait of her is held in this folder.
 

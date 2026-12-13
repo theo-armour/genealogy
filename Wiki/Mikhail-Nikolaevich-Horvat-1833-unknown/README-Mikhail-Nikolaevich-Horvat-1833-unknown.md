@@ -1,6 +1,6 @@
 # Mikhail Nikolaevich Horvat (1833–?) ~ Михаил Николаевич Хорват
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Mikhail-Nikolaevich-Horvat-1833-unknown)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Mikhail-Nikolaevich-Horvat-1833-unknown)
 
 > 🚧 **Placeholder.** This page holds only what Geni records about him, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
 

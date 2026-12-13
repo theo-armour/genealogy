@@ -6,21 +6,21 @@ This is my genealogy repository. It holds information about my family lineage an
 
 The primary folder is [Wiki](Wiki/README.md). Following the principles of Wikipedia article organization, each person has their own folder. Inside it is their biography, named `README-` plus the folder name. There are 66 so far, covering my ancestors back to my great-great-grandparents and Sergio Pelà's line back to his. Another 47 are placeholders for my ancestors' brothers and sisters, holding only what Geni records until they're filled in. Each biography opens with a 🌳 "See in the GEDCOM Viewer" link that opens the viewer on that person. The conventions are in the [Genealogy Reference Manual](Wiki/0-genealgy-reference-manual.md).
 
-The [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) shows my master tree, [armour-genealogy.ged](GEDCOM-files/armour-genealogy.ged), a [GEDCOM file](https://github.com/theo-armour/gedcom-viewer#whats-a-gedcom-file) I keep by hand. It has one person for each Wiki biography plus the few needed to connect them, and in the viewer each person links back to their biography. More in the [GEDCOM Files read me](GEDCOM-files/README.md).
+The [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html) shows my master tree, [armour-genealogy.ged](GEDCOM-files/armour-genealogy.ged), a [GEDCOM file](https://github.com/theo-armour/gedcom-viewer#whats-a-gedcom-file) I keep by hand. It has one person for each Wiki biography plus the few needed to connect them, and in the viewer each person links back to their biography. More in the [GEDCOM Files read me](GEDCOM-files/README.md).
 
 There are also folders for four families. The folders are named after the birth surnames of my grandparents: [Armour](Armour/README-Armour.md), [Kudashev](Kudashev/README-Kudashev.md), [Burrage](Burrage/README-Burrage.md) and [Shirk](Shirk/README-Shirk.md).
 
 Good places to start:
 
-* [The GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) ~ everyone with a biography, connected
+* [The GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html) ~ everyone with a biography, connected
 * [Peeps in My Family](Peeps-in-My-Family.md) ~ the notable people in the four families, with my recollections
 * [Granny's lineage chart](Kudashev/kudashev-lineage-chart.html) ~ my grandmother's ancestors and relatives, with portraits and dates
 
 ## 🌳 My ancestors at a glance
 
-[![A fan chart of Theo Armour's ancestors back to his great-great-grandparents](GEDCOM-files/theo-armour-ancestors-fan.png)](https://theo-armour.github.io/gedcom-viewer/#wiki=Norman-Theo-Armour-III-1947&layout=fan)
+[![A fan chart of Theo Armour's ancestors back to his great-great-grandparents](GEDCOM-files/theo-armour-ancestors-fan.png)](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Norman-Theo-Armour-III-1947&layout=fan)
 
-Four colors for my four grandparents' lines: Armour, Kudashev, Burrage and Shirk. Click the fan to open it in the [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Norman-Theo-Armour-III-1947&layout=fan), where every name links to its biography.
+Four colors for my four grandparents' lines: Armour, Kudashev, Burrage and Shirk. Click the fan to open it in the [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Norman-Theo-Armour-III-1947&layout=fan), where every name links to its biography.
 
 ## ✨ Did you know?
 

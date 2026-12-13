@@ -1,6 +1,6 @@
 # Eliza Carlton Foote (1798–1880)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Eliza-Carlton-Foote-1798-1880)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Eliza-Carlton-Foote-1798-1880)
 
 No portrait of her is held in this folder.
 

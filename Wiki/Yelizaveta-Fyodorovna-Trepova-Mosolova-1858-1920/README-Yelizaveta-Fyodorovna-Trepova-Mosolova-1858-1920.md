@@ -1,6 +1,6 @@
 # Yelizaveta Fyodorovna Trepova Mosolova (1858–1920) ~ Елизавета Фёдоровна Трепова
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920)
 
 > 🚧 **Placeholder.** This page holds only what Geni records about her, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
 

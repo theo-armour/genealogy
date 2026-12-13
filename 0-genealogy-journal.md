@@ -6,6 +6,10 @@ Newest first. Each one is a tagged snapshot of this repository on GitHub.
 
 * [v1.0.0](https://github.com/theo-armour/genealogy/releases/tag/v1.0.0) — 2026-11-22 — First numbered snapshot: 66 biographies, the master GEDCOM tree and the ancestor fan chart
 
+## 2026-12-12
+
+* **Viewer links follow the move.** The GEDCOM viewer now lives at `gedcom-viewer/viewers/family-tree-2d.html` (its repo's front page becomes TooToo), so every "See in the GEDCOM Viewer" link in the Wiki biographies, the README, `GEDCOM-files/README.md` and the AGENTS.md rule points there: 133 links in 127 files, rewritten mechanically. `GEDCOM-files/gedcom-viewer.html`, the old redirect page, now sends readers there too
+
 ## 2026-12-10
 
 * **Calabuchov emails saved.** The March 2023 correspondence with Juri Calabuchov is now in [Kudashev/documents/2023-03-27-calabuchov-emails/](Kudashev/documents/2023-03-27-calabuchov-emails/), copied from Gmail with Claude. Juri was tracing his great-grandmother and found that Olga von Reutern (Strukov, then Tyszkiewicz) was a friend of my grandmother Mira Koudasheff, from a passage in Serge Obolensky's *One Man in His Time*. Four threads, 18 messages, oldest first, in [README-2023-calabuchov-emails.md](Kudashev/documents/2023-03-27-calabuchov-emails/README-2023-calabuchov-emails.md). Email addresses and a phone number are left out.

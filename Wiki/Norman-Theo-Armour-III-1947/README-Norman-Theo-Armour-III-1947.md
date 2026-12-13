@@ -1,6 +1,6 @@
 # Norman "Theo" Armour III (1947–)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Norman-Theo-Armour-III-1947)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Norman-Theo-Armour-III-1947)
 
 _**2026-11-29** Updated biography and genealogy information. Unfortunately, this bio feels is if it's the story of somebody else. Needs much fixing. When will I ever have the time? ;-) - Theo_
 
@@ -134,7 +134,7 @@ According to the Geni chart, Theo descends from John Howland, a passenger on the
 
 * [github.com/theo-armour](https://github.com/theo-armour) ~ open-source projects; [theo-armour.github.io](https://theo-armour.github.io/)
 * This genealogy ~ [site](https://theo-armour.github.io/genealogy/) and [repository](https://github.com/theo-armour/genealogy)
-* [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) ~ single-file family tree viewer for GEDCOM files, with fan, tree and family layouts, used to browse the master tree of this genealogy ([repository](https://github.com/theo-armour/gedcom-viewer))
+* [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html) ~ single-file family tree viewer for GEDCOM files, with fan, tree and family layouts, used to browse the master tree of this genealogy ([repository](https://github.com/theo-armour/gedcom-viewer))
 * TooToo ~ single-file GitHub repo viewer used across his projects
 * London ~ renovations with Solon Housing Association, including 74 houses on Atherfold Road and 168 Brixton Road; with R. J. Lattimore and Associates, pubs for Truman's, officers' messes in Cyprus and a house for Pete Townshend[6]
 * Hong Kong ~ helped design twelve subway stations[6]
@@ -171,7 +171,7 @@ According to the Geni chart, Theo descends from John Howland, a passenger on the
 
 1. Geni, profile of Norman "Theo" Armour III and the chart of his descent from John Howland, created 2025-11-23. <https://www.geni.com/family-tree/index/6000000004118029730>
 2. Theo Armour, notes on his own life, written 2023.
-3. *GEDCOM Viewer*, <https://theo-armour.github.io/gedcom-viewer/>, and the master tree `GEDCOM-files/armour-genealogy.ged` in this repository.
+3. *GEDCOM Viewer*, <https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html>, and the master tree `GEDCOM-files/armour-genealogy.ged` in this repository.
 4. Theo Armour, 2026-11-29, confirming the place given in the MyHeritage GEDCOM export (`GEDCOM-files/2025/2025-08-18-myheritage-armour.ged`).
 5. Krieger, Myra. "Early computer nerd – now a regular at future-focused public space with bar – slowly realized he 'was in the middle of something big'". *San Francisco Senior Beat*, 18 April 2025. Read 2026-11-29. <https://sfseniorbeat.com/2025/04/18/early-computer-nerd-now-a-regular-at-future-focused-public-space-with-bar-slowly-realized-he-was-in-the-middle-of-something-big/>
 6. Theo Armour, "About Theo Armour". His own biography, with an overview and sections by period from 1947 to the present, on theo-armour.github.io. Read 2026-11-29 from the local copy of the repository. <https://theo-armour.github.io/#about/README-theo.md>

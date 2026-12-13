@@ -1,6 +1,6 @@
 # Sofya Fyodorovna Trepova von Nieroth (1854–1927) ~ Софья Фёдоровна Трепова
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/#wiki=Sofya-Fyodorovna-Trepova-von-Nieroth-1854-1927)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Sofya-Fyodorovna-Trepova-von-Nieroth-1854-1927)
 
 > 🚧 **Placeholder.** This page holds only what Geni records about her, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
 
