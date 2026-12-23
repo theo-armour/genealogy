@@ -4,7 +4,14 @@
 
 Newest first. Each one is a tagged snapshot of this repository on GitHub.
 
+* [v1.1.0](https://github.com/theo-armour/genealogy/releases/tag/v1.1.0) — 2026-12-22 — The wider Kudashev family: the Kudashev tree from Ferrand, 102 placeholder pages made from it, and a master tree of 226 people
 * [v1.0.0](https://github.com/theo-armour/genealogy/releases/tag/v1.0.0) — 2026-11-22 — First numbered snapshot: 66 biographies, the master GEDCOM tree and the ancestor fan chart
+
+## 2026-12-22
+
+* **Kudashev tree from Ferrand.** `GEDCOM-files/kudashev-ferrand.ged` now agrees with the master tree for the 32 people in both: the master's names, dates and places, each marked with a note. Where the two disagree (Daniil, Nikolay Danilovich, Vladimir Vladimirovich, Olga von Pistohlkors, Sergei Sergeyevich b. 1901), the master's record comes first and the document's follows
+* **102 placeholder Wiki pages.** Everyone in the Kudashev tree who was not yet in the Wiki has a folder and a placeholder page, made from that file alone and citing Ferrand's pages. All 102 are in the master tree too (now 226 people, 86 families), the living by name only. Several early princes share a name and have no dates, so their folders carry the father's name, e.g. `Ivan-Kudashev-son-of-Alei-unknown-unknown`
+* **Open question.** Ferrand's Mathilda Wladimirovna (b. 1857) may be the Melitina Vladimirovna (b. 1858) the master tree has from Geni; both pages stay until that is settled
 
 ## 2026-12-12
 

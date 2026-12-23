@@ -6,7 +6,7 @@ The master tree, which I maintain by hand, is [armour-genealogy.ged](armour-gene
 
 ## Master tree
 
-* [armour-genealogy.ged](armour-genealogy.ged) ~ GEDCOM 5.5.1, UTF-8 ~ one person for each Wiki biography (66), plus 10 people needed to connect them, plus 47 brothers and sisters of my ancestors with placeholder Wiki pages (facts from Geni only, each with a NOTE saying so) ~ facts taken from the biographies, each person cited to their Wiki page and given a `REFN` of `TYPE Wiki` naming their Wiki folder (the GEDCOM Viewer uses it for biography links), with notes where sources disagree ~ living people by name only ~ [open in Topola](https://pewu.github.io/topola-viewer/#/view?url=https://theo-armour.github.io/genealogy/GEDCOM-files/armour-genealogy.ged)
+* [armour-genealogy.ged](armour-genealogy.ged) ~ GEDCOM 5.5.1, UTF-8 ~ one person for each Wiki biography (66), plus 10 people needed to connect them, plus 47 brothers and sisters of my ancestors with placeholder Wiki pages (facts from Geni only, each with a NOTE saying so), plus 102 people from the Kudashev tree below, also with placeholder Wiki pages (facts from Ferrand and the descendant chart only; the living by name only) ~ facts taken from the biographies, each person cited to their Wiki page and given a `REFN` of `TYPE Wiki` naming their Wiki folder (the GEDCOM Viewer uses it for biography links), with notes where sources disagree ~ living people by name only ~ [open in Topola](https://pewu.github.io/topola-viewer/#/view?url=https://theo-armour.github.io/genealogy/GEDCOM-files/armour-genealogy.ged)
 
 It's one undated file, updated in place; git keeps the earlier versions. Started 22 November 2026.
 
@@ -18,6 +18,10 @@ It's one undated file, updated in place; git keeps the earlier versions. Started
 ```
 
 When a biography is added, add the person to the tree with this line, and give the biography a `🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=<folder>)` line just below the page title, as the others have. When a Wiki folder is renamed, change the line to match. The GEDCOM Viewer uses it to link people to their biographies, even when the tree's years differ from the folder name. `REFN` is a standard GEDCOM tag, so other programs keep it, showing it at most as a reference number.
+
+## Kudashev tree from Ferrand
+
+* [kudashev-ferrand.ged](kudashev-ferrand.ged) ~ GEDCOM 5.5.1, UTF-8 ~ 134 people and 67 families, from two documents only: Jacques Ferrand's chapter on the family ([koudachev-geneology.pdf](../Kudashev/documents/koudachev-geneology.pdf)) and the [descendant chart of Daniel Kudashev](../Kudashev/images/Arbre%20de%20descendance%20D.%20Kudashev%2012.08.10-cropped.png) ~ made for importing to Geni, Ancestry or MyHeritage ~ every person and family cites its page ~ the 32 people who are also in my master tree have its names, dates and places, each marked with a note; where it disagrees with the documents (five people), its record comes first and the document's follows ~ living people included, with the dates Ferrand gives ~ made 22 December 2026
 
 ## Start here
 

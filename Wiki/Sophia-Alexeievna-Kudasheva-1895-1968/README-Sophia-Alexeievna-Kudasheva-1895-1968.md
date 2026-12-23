@@ -1,0 +1,53 @@
+# Sophia Alexéievna Kudasheva (1895–1968)
+
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Sophia-Alexeievna-Kudasheva-1895-1968)
+
+> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Nothing here has been checked against other sources yet.
+
+**Sophia Alexéievna Kudasheva** (1895–1968) was a daughter of [Alexis Alexandrovitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Kudashev-1861-1901/README-Alexis-Alexandrovitch-Kudashev-1861-1901.md) and [Maria Constantinovna Gortchakov](https://theo-armour.github.io/genealogy/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md) and the wife of [Gaspard Patrick Hunter Blair](https://theo-armour.github.io/genealogy/#Wiki/Gaspard-Patrick-Hunter-Blair-1895-1941/README-Gaspard-Patrick-Hunter-Blair-1895-1941.md) and [Robert Cathcart Kemble Lambert](https://theo-armour.github.io/genealogy/#Wiki/Robert-Cathcart-Kemble-Lambert-1874-1950/README-Robert-Cathcart-Kemble-Lambert-1874-1950.md).
+
+| **Sophia Alexéievna Kudasheva** | |
+| :--- | :--- |
+| **Title** | Princess |
+| **Born** | 26 November 1895, St. Petersburg, Russian Empire |
+| **Died** | 19 October 1968, Straiton, Maybole, Scotland |
+| **Also written** | Sophia Alexéievna Koudachev |
+| **Parents** | [Alexis Alexandrovitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Kudashev-1861-1901/README-Alexis-Alexandrovitch-Kudashev-1861-1901.md) (1861–1901) and [Maria Constantinovna Gortchakov](https://theo-armour.github.io/genealogy/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md) (1871–1924) |
+| **Spouses** | [Gaspard Patrick Hunter Blair](https://theo-armour.github.io/genealogy/#Wiki/Gaspard-Patrick-Hunter-Blair-1895-1941/README-Gaspard-Patrick-Hunter-Blair-1895-1941.md) (1895–1941), married 12 May 1929, Aubourn, Lincoln, England<br>[Robert Cathcart Kemble Lambert](https://theo-armour.github.io/genealogy/#Wiki/Robert-Cathcart-Kemble-Lambert-1874-1950/README-Robert-Cathcart-Kemble-Lambert-1874-1950.md) (1874–1950), married 18 July 1945, Ayr, Scotland |
+| **Children** | [Francis John Hunter Blair](https://theo-armour.github.io/genealogy/#Wiki/Francis-John-Hunter-Blair-1930/README-Francis-John-Hunter-Blair-1930.md) (born 1930)<br>[Catherine Isabel Hunter Blair](https://theo-armour.github.io/genealogy/#Wiki/Catherine-Isabel-Hunter-Blair-1933/README-Catherine-Isabel-Hunter-Blair-1933.md) (born 1933) |
+| **Siblings** | [Maria Alexéievna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexeievna-Kudasheva-1901-1967/README-Maria-Alexeievna-Kudasheva-1901-1967.md) (1901–1967) |
+
+## Genealogy
+
+* Birth: 26 November 1895, St. Petersburg, Russian Empire
+* Death: 19 October 1968, Straiton, Maybole, Scotland
+* Parents: [Alexis Alexandrovitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Kudashev-1861-1901/README-Alexis-Alexandrovitch-Kudashev-1861-1901.md) and [Maria Constantinovna Gortchakov](https://theo-armour.github.io/genealogy/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md)
+* Marriage: [Gaspard Patrick Hunter Blair](https://theo-armour.github.io/genealogy/#Wiki/Gaspard-Patrick-Hunter-Blair-1895-1941/README-Gaspard-Patrick-Hunter-Blair-1895-1941.md) (1895–1941), married 12 May 1929, Aubourn, Lincoln, England
+* Children with Gaspard Patrick Hunter Blair: [Francis John Hunter Blair](https://theo-armour.github.io/genealogy/#Wiki/Francis-John-Hunter-Blair-1930/README-Francis-John-Hunter-Blair-1930.md) and [Catherine Isabel Hunter Blair](https://theo-armour.github.io/genealogy/#Wiki/Catherine-Isabel-Hunter-Blair-1933/README-Catherine-Isabel-Hunter-Blair-1933.md)
+* Marriage: [Robert Cathcart Kemble Lambert](https://theo-armour.github.io/genealogy/#Wiki/Robert-Cathcart-Kemble-Lambert-1874-1950/README-Robert-Cathcart-Kemble-Lambert-1874-1950.md) (1874–1950), married 18 July 1945, Ayr, Scotland
+* Note on the family: s.p. (sans postérité: no issue).
+
+## Names and Spellings
+
+* Used here: Sophia Alexéievna Kudasheva
+* Also written: Sophia Alexéievna Koudachev
+* Title: Princess
+* Ferrand writes the family name Koudachev
+
+## Life
+
+## Open questions
+
+* **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
+
+## References
+
+1. Jacques Ferrand, *Les familles princières de l'ancien Empire de Russie*, 2ème édition: Koudachev (Paris, 1997, first edition), Filiation 1, p. 6. Read in "The Koudachev Family", Revision 1.0, 11 September 2000, a scan of the chapter, left in French: [koudachev-geneology.pdf](https://theo-armour.github.io/genealogy/Kudashev/documents/koudachev-geneology.pdf). Page numbers are those of the PDF.
+
+All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
+
+## Links
+
+* [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+
+## My Comments

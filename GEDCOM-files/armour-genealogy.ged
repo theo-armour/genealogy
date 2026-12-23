@@ -2,7 +2,7 @@
 1 SOUR THEO-ARMOUR-GENEALOGY
 2 NAME Theo Armour Genealogy
 1 DEST ANY
-1 DATE 22 NOV 2026
+1 DATE 22 DEC 2026
 1 SUBM @U1@
 1 FILE armour-genealogy.ged
 1 GEDC
@@ -11,7 +11,7 @@
 1 CHAR UTF-8
 1 LANG English
 1 NOTE Master tree for https://theo-armour.github.io/genealogy.
-2 CONT One person for each Wiki biography, plus the people needed to connect them.
+2 CONT One person for each Wiki page, biographies and placeholders alike.
 2 CONT Facts are taken from the Wiki biographies, which are cited on every person.
 2 CONT Where sources disagree, the date the biography prefers is given and a NOTE records the alternatives.
 2 CONT Living people are recorded by name only.
@@ -58,6 +58,7 @@
 2 PLAC New York, New York, USA
 1 FAMC @F02@
 1 FAMS @F01@
+1 FAMS @F70@
 1 REFN geni:6000000002789967025
 2 TYPE Geni
 1 NOTE Married second Cynthia Brooks Howe.
@@ -352,6 +353,7 @@
 1 BURI
 2 PLAC Père Lachaise Cemetery, Paris, France
 1 FAMC @F05@
+1 FAMS @F72@
 1 REFN Sergei-Sergeyevich-Kudashev-1901-1991
 2 TYPE Wiki
 1 REFN geni:364523971280006970
@@ -1107,6 +1109,7 @@
 1 BURI
 2 PLAC St. Alexis Memorial Church of Russian Glory, Leipzig
 1 FAMC @F22@
+1 FAMS @F46@
 1 NOTE Married Yekaterina Mikhailovna Golenishcheva-Kutuzova (1787-1826).
 1 REFN Nikolay-Danilovich-Kudashev-1784-1813
 2 TYPE Wiki
@@ -1511,6 +1514,7 @@
 2 NOTE Reznik; place from Geni. VGD gives about 1840; Russian Wikipedia and two Ancestry trees give 1845.
 1 OCCU Colonel
 1 FAMS @F22@
+1 FAMC @F45@
 1 REFN geni:6000000002659953365
 2 TYPE Geni
 1 REFN Daniil-Ivanovich-Kudashev-1737-1816
@@ -1603,6 +1607,7 @@
 2 DATE 1986
 1 OCCU Translator
 1 FAMS @F29@
+1 FAMC @F73@
 1 NOTE His parents are not recorded.
 1 REFN geni:3967018815730030193
 2 TYPE Geni
@@ -1836,6 +1841,7 @@
 1 CHIL @I70@
 1 CHIL @I71@
 1 CHIL @I72@
+1 CHIL @I179@
 0 @F11@ FAM
 1 HUSB @I27@
 1 WIFE @I28@
@@ -1928,9 +1934,18 @@
 1 WIFE @C11@
 1 CHIL @I48@
 1 CHIL @I39@
+1 CHIL @I137@
+1 CHIL @I139@
+1 CHIL @I141@
+1 CHIL @I143@
 0 @F23@ FAM
 1 HUSB @C04@
 1 CHIL @I49@
+1 CHIL @I145@
+1 CHIL @I146@
+1 CHIL @I147@
+1 CHIL @I148@
+1 CHIL @I149@
 0 @F24@ FAM
 1 HUSB @C05@
 1 CHIL @I50@
@@ -1961,6 +1976,8 @@
 1 HUSB @C14@
 1 WIFE @C13@
 1 CHIL @I56@
+1 CHIL @I187@
+1 CHIL @I188@
 1 MARR
 2 DATE 1955
 0 @F30@ FAM
@@ -2121,6 +2138,7 @@
 1 BIRT
 2 DATE 1870
 1 FAMC @F10@
+1 FAMS @F74@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:364535199680002431
 2 TYPE Geni
@@ -2134,6 +2152,7 @@
 2 SURN Kudasheva
 1 SEX F
 1 FAMC @F10@
+1 FAMS @F69@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:364556440970013773
 2 TYPE Geni
@@ -2798,4 +2817,1675 @@
 2 TYPE Wiki
 1 SOUR @S1@
 2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Charlotte-Green-Haskell-Bullard-1845-1897/README-Charlotte-Green-Haskell-Bullard-1845-1897.md
+0 @I111@ INDI
+1 NAME Koudache mourza
+2 GIVN Koudache mourza
+1 SEX M
+1 DEAT Y
+1 FAMS @F33@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Koudache-mourza-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Koudache-mourza-unknown-unknown/README-Koudache-mourza-unknown-unknown.md
+0 @I112@ INDI
+1 NAME Tchepaï mourza /Kudashev/
+2 GIVN Tchepaï mourza
+2 SURN Kudashev
+1 NAME Tchepaï mourza /Koudachev/
+2 TYPE aka
+1 SEX M
+1 DEAT Y
+1 FAMC @F33@
+1 FAMS @F34@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Tchepai-mourza-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Tchepai-mourza-Kudashev-unknown-unknown/README-Tchepai-mourza-Kudashev-unknown-unknown.md
+0 @I113@ INDI
+1 NAME Kapkoun Tchepaïev syn /Kudashev/
+2 GIVN Kapkoun Tchepaïev syn
+2 SURN Kudashev
+2 NPFX Prince
+1 NAME Kapkoun Tchepaïev syn /Koudachev/
+2 TYPE aka
+1 NAME Moïsseï /Kudashev/
+2 TYPE aka
+1 SEX M
+1 DEAT Y
+1 FAMC @F34@
+1 FAMS @F35@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Kapkoun-Tchepaiev-syn-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Kapkoun-Tchepaiev-syn-Kudashev-unknown-unknown/README-Kapkoun-Tchepaiev-syn-Kudashev-unknown-unknown.md
+0 @I114@ INDI
+1 NAME Seït Tchepaïev syn /Kudashev/
+2 GIVN Seït Tchepaïev syn
+2 SURN Kudashev
+2 NPFX Prince
+1 NAME Seït Tchepaïev syn /Koudachev/
+2 TYPE aka
+1 SEX M
+1 DEAT Y
+1 FAMC @F34@
+1 FAMS @F40@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Seit-Tchepaiev-syn-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Seit-Tchepaiev-syn-Kudashev-unknown-unknown/README-Seit-Tchepaiev-syn-Kudashev-unknown-unknown.md
+0 @I115@ INDI
+1 NAME Aleï Tchepaïev syn /Kudashev/
+2 GIVN Aleï Tchepaïev syn
+2 SURN Kudashev
+2 NPFX Prince
+1 NAME Aleï Tchepaïev syn /Koudachev/
+2 TYPE aka
+1 NAME Vassili /Kudashev/
+2 TYPE aka
+1 SEX M
+1 DEAT Y
+1 FAMC @F34@
+1 FAMS @F43@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alei-Tchepaiev-syn-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alei-Tchepaiev-syn-Kudashev-unknown-unknown/README-Alei-Tchepaiev-syn-Kudashev-unknown-unknown.md
+0 @I116@ INDI
+1 NAME Boris /Kudashev/
+2 GIVN Boris
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F35@
+1 FAMS @F36@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Boris-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Boris-Kudashev-unknown-unknown/README-Boris-Kudashev-unknown-unknown.md
+0 @I117@ INDI
+1 NAME Féodor /Kudashev/
+2 GIVN Féodor
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F36@
+1 FAMS @F37@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Feodor-Kudashev-son-of-Boris-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Feodor-Kudashev-son-of-Boris-unknown-unknown/README-Feodor-Kudashev-son-of-Boris-unknown-unknown.md
+0 @I118@ INDI
+1 NAME Egor /Kudashev/
+2 GIVN Egor
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F37@
+1 FAMS @F38@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Egor-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Egor-Kudashev-unknown-unknown/README-Egor-Kudashev-unknown-unknown.md
+0 @I119@ INDI
+1 NAME Féodor /Kudashev/
+2 GIVN Féodor
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F38@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Feodor-Kudashev-son-of-Egor-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Feodor-Kudashev-son-of-Egor-unknown-unknown/README-Feodor-Kudashev-son-of-Egor-unknown-unknown.md
+0 @I120@ INDI
+1 NAME Ivan /Kudashev/
+2 GIVN Ivan
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F38@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Ivan-Kudashev-son-of-Egor-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Ivan-Kudashev-son-of-Egor-unknown-unknown/README-Ivan-Kudashev-son-of-Egor-unknown-unknown.md
+0 @I121@ INDI
+1 NAME Nil /Kudashev/
+2 GIVN Nil
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F38@
+1 FAMS @F39@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Nil-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Nil-Kudashev-unknown-unknown/README-Nil-Kudashev-unknown-unknown.md
+0 @I122@ INDI
+1 NAME Alexandre /Kudashev/
+2 GIVN Alexandre
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F38@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexandre-Kudashev-son-of-Egor-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Kudashev-son-of-Egor-unknown-unknown/README-Alexandre-Kudashev-son-of-Egor-unknown-unknown.md
+0 @I123@ INDI
+1 NAME Alexandre /Kudashev/
+2 GIVN Alexandre
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F39@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexandre-Kudashev-son-of-Nil-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Kudashev-son-of-Nil-unknown-unknown/README-Alexandre-Kudashev-son-of-Nil-unknown-unknown.md
+0 @I124@ INDI
+1 NAME Alexis /Kudashev/
+2 GIVN Alexis
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F39@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexis-Kudashev-son-of-Nil-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexis-Kudashev-son-of-Nil-unknown-unknown/README-Alexis-Kudashev-son-of-Nil-unknown-unknown.md
+0 @I125@ INDI
+1 NAME André /Kudashev/
+2 GIVN André
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F40@
+1 FAMS @F41@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Andre-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Andre-Kudashev-unknown-unknown/README-Andre-Kudashev-unknown-unknown.md
+0 @I126@ INDI
+1 NAME Féodor /Kudashev/
+2 GIVN Féodor
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F41@
+1 FAMS @F42@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Feodor-Kudashev-son-of-Andre-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Feodor-Kudashev-son-of-Andre-unknown-unknown/README-Feodor-Kudashev-son-of-Andre-unknown-unknown.md
+0 @I127@ INDI
+1 NAME Alexis /Kudashev/
+2 GIVN Alexis
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F42@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexis-Kudashev-son-of-Feodor-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexis-Kudashev-son-of-Feodor-unknown-unknown/README-Alexis-Kudashev-son-of-Feodor-unknown-unknown.md
+0 @I128@ INDI
+1 NAME Ossip /Kudashev/
+2 GIVN Ossip
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F42@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Ossip-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Ossip-Kudashev-unknown-unknown/README-Ossip-Kudashev-unknown-unknown.md
+0 @I129@ INDI
+1 NAME Ivan /Kudashev/
+2 GIVN Ivan
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F43@
+1 FAMS @F44@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Ivan-Kudashev-son-of-Alei-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Ivan-Kudashev-son-of-Alei-unknown-unknown/README-Ivan-Kudashev-son-of-Alei-unknown-unknown.md
+0 @I130@ INDI
+1 NAME Maxime /Kudashev/
+2 GIVN Maxime
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F44@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Maxime-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Maxime-Kudashev-unknown-unknown/README-Maxime-Kudashev-unknown-unknown.md
+0 @I131@ INDI
+1 NAME Ivan /Kudashev/
+2 GIVN Ivan
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F44@
+1 FAMS @F45@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Ivan-Kudashev-son-of-Ivan-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Ivan-Kudashev-son-of-Ivan-unknown-unknown/README-Ivan-Kudashev-son-of-Ivan-unknown-unknown.md
+0 @I132@ INDI
+1 NAME Féodor /Kudashev/
+2 GIVN Féodor
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F44@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Feodor-Kudashev-son-of-Ivan-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Feodor-Kudashev-son-of-Ivan-unknown-unknown/README-Feodor-Kudashev-son-of-Ivan-unknown-unknown.md
+0 @I133@ INDI
+1 NAME Alexandre /Kudashev/
+2 GIVN Alexandre
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F44@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexandre-Kudashev-son-of-Ivan-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Kudashev-son-of-Ivan-unknown-unknown/README-Alexandre-Kudashev-son-of-Ivan-unknown-unknown.md
+0 @I134@ INDI
+1 NAME Semen /Kudashev/
+2 GIVN Semen
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F44@
+1 FAMS @F52@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Semen-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Semen-Kudashev-unknown-unknown/README-Semen-Kudashev-unknown-unknown.md
+0 @I135@ INDI
+1 NAME Michel /Kudashev/
+2 GIVN Michel
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F44@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Michel-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Michel-Kudashev-unknown-unknown/README-Michel-Kudashev-unknown-unknown.md
+0 @I136@ INDI
+1 NAME Catherine /Golenitscheff-Koutouzof/
+2 GIVN Catherine
+2 SURN Golenitscheff-Koutouzof
+2 NPFX Countess
+1 SEX F
+1 BIRT
+2 DATE 26 JUL 1787
+1 DEAT
+2 DATE 31 DEC 1826
+1 FAMS @F46@
+1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN Catherine-Golenitscheff-Koutouzof-1787-1826
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Catherine-Golenitscheff-Koutouzof-1787-1826/README-Catherine-Golenitscheff-Koutouzof-1787-1826.md
+0 @I137@ INDI
+1 NAME Elisabeth /Kudasheva/
+2 GIVN Elisabeth
+2 SURN Kudasheva
+2 NPFX Princess
+1 SEX F
+1 BIRT
+2 DATE 1787
+1 DEAT Y
+1 FAMC @F22@
+1 FAMS @F47@
+1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN Elisabeth-Kudasheva-1787-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Elisabeth-Kudasheva-1787-unknown/README-Elisabeth-Kudasheva-1787-unknown.md
+0 @I138@ INDI
+1 NAME /Belsky/
+2 SURN Belsky
+1 SEX M
+1 DEAT Y
+1 FAMS @F47@
+1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN Belsky-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Belsky-unknown-unknown/README-Belsky-unknown-unknown.md
+0 @I139@ INDI
+1 NAME Alexandra /Kudasheva/
+2 GIVN Alexandra
+2 SURN Kudasheva
+2 NPFX Princess
+1 SEX F
+1 BIRT
+2 DATE 1789
+1 DEAT Y
+1 FAMC @F22@
+1 FAMS @F48@
+1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN Alexandra-Kudasheva-1789-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexandra-Kudasheva-1789-unknown/README-Alexandra-Kudasheva-1789-unknown.md
+0 @I140@ INDI
+1 NAME Nicolas /Manveloff/
+2 GIVN Nicolas
+2 SURN Manveloff
+1 SEX M
+1 DEAT Y
+1 FAMS @F48@
+1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN Nicolas-Manveloff-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Nicolas-Manveloff-unknown-unknown/README-Nicolas-Manveloff-unknown-unknown.md
+0 @I141@ INDI
+1 NAME Marie /Kudasheva/
+2 GIVN Marie
+2 SURN Kudasheva
+2 NPFX Princess
+1 SEX F
+1 BIRT
+2 DATE 1790
+1 DEAT Y
+1 FAMC @F22@
+1 FAMS @F49@
+1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN Marie-Kudasheva-1790-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Marie-Kudasheva-1790-unknown/README-Marie-Kudasheva-1790-unknown.md
+0 @I142@ INDI
+1 NAME Egor /Akhte/
+2 GIVN Egor
+2 SURN Akhte
+1 SEX M
+1 DEAT Y
+1 FAMS @F49@
+1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN Egor-Akhte-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Egor-Akhte-unknown-unknown/README-Egor-Akhte-unknown-unknown.md
+0 @I143@ INDI
+1 NAME Marthe /Kudasheva/
+2 GIVN Marthe
+2 SURN Kudasheva
+2 NPFX Princess
+1 SEX F
+1 BIRT
+2 DATE 1794
+1 DEAT Y
+1 FAMC @F22@
+1 FAMS @F50@
+1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN Marthe-Kudasheva-1794-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Marthe-Kudasheva-1794-unknown/README-Marthe-Kudasheva-1794-unknown.md
+0 @I144@ INDI
+1 NAME Karl /Gerbel/
+2 GIVN Karl
+2 SURN Gerbel
+1 SEX M
+1 DEAT Y
+1 FAMS @F50@
+1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN Karl-Gerbel-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Karl-Gerbel-unknown-unknown/README-Karl-Gerbel-unknown-unknown.md
+0 @I145@ INDI
+1 NAME Serge /Kudashev/
+2 GIVN Serge
+2 SURN Kudashev
+1 SEX M
+1 BIRT
+2 DATE 1857
+1 DEAT
+2 DATE 1918
+1 FAMC @F23@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Serge-Kudashev-1857-1918
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Serge-Kudashev-1857-1918/README-Serge-Kudashev-1857-1918.md
+0 @I146@ INDI
+1 NAME Ivan /Kudashev/
+2 GIVN Ivan
+2 SURN Kudashev
+1 SEX M
+1 BIRT
+2 DATE 1859
+1 DEAT
+2 DATE 1933
+1 FAMC @F23@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Ivan-Kudashev-1859-1933
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Ivan-Kudashev-1859-1933/README-Ivan-Kudashev-1859-1933.md
+0 @I147@ INDI
+1 NAME Alexandre /Kudashev/
+2 GIVN Alexandre
+2 SURN Kudashev
+1 SEX M
+1 BIRT
+2 DATE 1860
+1 DEAT Y
+1 FAMC @F23@
+1 FAMS @F51@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexandre-Kudashev-1860-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Kudashev-1860-unknown/README-Alexandre-Kudashev-1860-unknown.md
+0 @I148@ INDI
+1 NAME Victor /Kudashev/
+2 GIVN Victor
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F23@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Victor-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Victor-Kudashev-unknown-unknown/README-Victor-Kudashev-unknown-unknown.md
+0 @I149@ INDI
+1 NAME Alexis Alexandrovitch /Kudashev/
+2 GIVN Alexis Alexandrovitch
+2 SURN Kudashev
+2 NPFX Prince
+1 NAME Alexis Alexandrovitch /Koudachev/
+2 TYPE aka
+1 SEX M
+1 BIRT
+2 DATE 1861
+1 DEAT
+2 DATE 11 NOV 1901
+1 FAMC @F23@
+1 FAMS @F57@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexis-Alexandrovitch-Kudashev-1861-1901
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Kudashev-1861-1901/README-Alexis-Alexandrovitch-Kudashev-1861-1901.md
+0 @I150@ INDI
+1 NAME Alexandre /Kudashev/
+2 GIVN Alexandre
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F51@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexandre-Kudashev-son-of-Alexandre-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Kudashev-son-of-Alexandre-unknown-unknown/README-Alexandre-Kudashev-son-of-Alexandre-unknown-unknown.md
+0 @I151@ INDI
+1 NAME Vassili /Kudashev/
+2 GIVN Vassili
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F52@
+1 FAMS @F53@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Vassili-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Vassili-Kudashev-unknown-unknown/README-Vassili-Kudashev-unknown-unknown.md
+0 @I152@ INDI
+1 NAME Grégori /Kudashev/
+2 GIVN Grégori
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F53@
+1 FAMS @F54@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Gregori-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Gregori-Kudashev-unknown-unknown/README-Gregori-Kudashev-unknown-unknown.md
+0 @I153@ INDI
+1 NAME Paul /Kudashev/
+2 GIVN Paul
+2 SURN Kudashev
+1 SEX M
+1 DEAT Y
+1 FAMC @F54@
+1 FAMS @F55@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Paul-Kudashev-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Paul-Kudashev-unknown-unknown/README-Paul-Kudashev-unknown-unknown.md
+0 @I154@ INDI
+1 NAME Nicolas Pavlovitch /Kudashev/
+2 GIVN Nicolas Pavlovitch
+2 SURN Kudashev
+2 NPFX Prince
+1 NAME Nicolas Pavlovitch /Koudachev/
+2 TYPE aka
+1 SEX M
+1 BIRT
+2 DATE 1831
+2 PLAC Dokchokovo, Nalchik, Terek, Caucasus, Russian Empire
+1 DEAT
+2 DATE 1919
+2 PLAC Dokchokovo, Nalchik, Terek, Caucasus, Russia
+1 FAMC @F55@
+1 FAMS @F78@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Nicolas-Pavlovitch-Kudashev-1831-1919
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Nicolas-Pavlovitch-Kudashev-1831-1919/README-Nicolas-Pavlovitch-Kudashev-1831-1919.md
+0 @I155@ INDI
+1 NAME Maria Constantinovna /Gortchakov/
+2 GIVN Maria Constantinovna
+2 SURN Gortchakov
+2 NPFX Princess
+1 SEX F
+1 BIRT
+2 DATE 3 JUL 1871
+2 PLAC Tsarskoye Selo, Russian Empire
+1 DEAT
+2 DATE 15 MAY 1924
+2 PLAC 16th arrondissement, Paris, France
+1 FAMC @F56@
+1 FAMS @F57@
+1 FAMS @F58@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Maria-Constantinovna-Gortchakov-1871-1924
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md
+0 @I156@ INDI
+1 NAME Constantin Alexandrovitch /Gortchakov/
+2 GIVN Constantin Alexandrovitch
+2 SURN Gortchakov
+2 NPFX Prince
+1 SEX M
+1 DEAT Y
+1 FAMS @F56@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Constantin-Alexandrovitch-Gortchakov-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Constantin-Alexandrovitch-Gortchakov-unknown-unknown/README-Constantin-Alexandrovitch-Gortchakov-unknown-unknown.md
+0 @I157@ INDI
+1 NAME Maria Mikhailovna /Sturdza/
+2 GIVN Maria Mikhailovna
+2 SURN Sturdza
+1 SEX F
+1 DEAT Y
+1 FAMS @F56@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Maria-Mikhailovna-Sturdza-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Maria-Mikhailovna-Sturdza-unknown-unknown/README-Maria-Mikhailovna-Sturdza-unknown-unknown.md
+0 @I158@ INDI
+1 NAME Alexandre Nicolaiévitch /Briantchaninov/
+2 GIVN Alexandre Nicolaiévitch
+2 SURN Briantchaninov
+1 SEX M
+1 BIRT
+2 DATE 6 JUN 1874
+1 DEAT
+2 DATE 26 DEC 1910
+1 FAMS @F58@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexandre-Nicolaievitch-Briantchaninov-1874-1910
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Nicolaievitch-Briantchaninov-1874-1910/README-Alexandre-Nicolaievitch-Briantchaninov-1874-1910.md
+0 @I159@ INDI
+1 NAME Sophia Alexéievna /Kudasheva/
+2 GIVN Sophia Alexéievna
+2 SURN Kudasheva
+2 NPFX Princess
+1 NAME Sophia Alexéievna /Koudachev/
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 26 NOV 1895
+2 PLAC St. Petersburg, Russian Empire
+1 DEAT
+2 DATE 19 OCT 1968
+2 PLAC Straiton, Maybole, Scotland
+1 FAMC @F57@
+1 FAMS @F60@
+1 FAMS @F64@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Sophia-Alexeievna-Kudasheva-1895-1968
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Sophia-Alexeievna-Kudasheva-1895-1968/README-Sophia-Alexeievna-Kudasheva-1895-1968.md
+0 @I160@ INDI
+1 NAME Maria Alexéievna /Kudasheva/
+2 GIVN Maria Alexéievna
+2 SURN Kudasheva
+2 NPFX Princess
+1 NAME Maria Alexéievna /Koudachev/
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 21 FEB 1901
+2 PLAC St. Petersburg, Russian Empire
+1 DEAT
+2 DATE 22 MAY 1967
+2 PLAC Beirut, Lebanon
+1 FAMC @F57@
+1 FAMS @F66@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Maria-Alexeievna-Kudasheva-1901-1967
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexeievna-Kudasheva-1901-1967/README-Maria-Alexeievna-Kudasheva-1901-1967.md
+0 @I161@ INDI
+1 NAME Gaspard Patrick /Hunter Blair/
+2 GIVN Gaspard Patrick
+2 SURN Hunter Blair
+1 SEX M
+1 BIRT
+2 DATE 21 SEP 1895
+2 PLAC Portpatrick, Wigtownshire, Scotland
+1 DEAT
+2 DATE 1 JUN 1941
+2 PLAC Crete, Greece
+1 OCCU Commander (capitaine de frégate), Royal Navy
+1 FAMC @F59@
+1 FAMS @F60@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Gaspard-Patrick-Hunter-Blair-1895-1941
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Gaspard-Patrick-Hunter-Blair-1895-1941/README-Gaspard-Patrick-Hunter-Blair-1895-1941.md
+0 @I162@ INDI
+1 NAME Edward /Hunter Blair/
+2 GIVN Edward
+2 SURN Hunter Blair
+2 NPFX Sir
+1 SEX M
+1 DEAT Y
+1 FAMS @F59@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Edward-Hunter-Blair-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Edward-Hunter-Blair-unknown-unknown/README-Edward-Hunter-Blair-unknown-unknown.md
+0 @I163@ INDI
+1 NAME Cecilia Dora /Farrer/
+2 GIVN Cecilia Dora
+2 SURN Farrer
+1 SEX F
+1 DEAT Y
+1 FAMS @F59@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Cecilia-Dora-Farrer-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Cecilia-Dora-Farrer-unknown-unknown/README-Cecilia-Dora-Farrer-unknown-unknown.md
+0 @I164@ INDI
+1 NAME Francis John /Hunter Blair/
+2 GIVN Francis John
+2 SURN Hunter Blair
+1 SEX M
+1 NOTE Living. Personal details are omitted.
+1 FAMC @F60@
+1 FAMS @F61@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Francis-John-Hunter-Blair-1930
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Francis-John-Hunter-Blair-1930/README-Francis-John-Hunter-Blair-1930.md
+0 @I165@ INDI
+1 NAME Joyce Adeline Mary /Graham/
+2 GIVN Joyce Adeline Mary
+2 SURN Graham
+1 SEX F
+1 NOTE Living. Personal details are omitted.
+1 FAMS @F61@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Joyce-Adeline-Mary-Graham-1937
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Joyce-Adeline-Mary-Graham-1937/README-Joyce-Adeline-Mary-Graham-1937.md
+0 @I166@ INDI
+1 NAME Catherine Isabel /Hunter Blair/
+2 GIVN Catherine Isabel
+2 SURN Hunter Blair
+1 SEX F
+1 NOTE Living. Personal details are omitted.
+1 FAMC @F60@
+1 FAMS @F62@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Catherine-Isabel-Hunter-Blair-1933
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Catherine-Isabel-Hunter-Blair-1933/README-Catherine-Isabel-Hunter-Blair-1933.md
+0 @I167@ INDI
+1 NAME Michaël /Stidworthy/
+2 GIVN Michaël
+2 SURN Stidworthy
+1 SEX M
+1 NOTE Living. Personal details are omitted.
+1 FAMS @F62@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Michael-Stidworthy-1936
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Michael-Stidworthy-1936/README-Michael-Stidworthy-1936.md
+0 @I168@ INDI
+1 NAME Robert Cathcart Kemble /Lambert/
+2 GIVN Robert Cathcart Kemble
+2 SURN Lambert
+1 SEX M
+1 BIRT
+2 DATE 7 JUN 1874
+2 PLAC West Derby, Lancashire, England
+1 DEAT
+2 DATE 31 OCT 1950
+2 PLAC Nocton, Lincolnshire, England
+1 OCCU Rear admiral (contre-amiral), Royal Navy
+1 FAMC @F63@
+1 FAMS @F64@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Robert-Cathcart-Kemble-Lambert-1874-1950
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Robert-Cathcart-Kemble-Lambert-1874-1950/README-Robert-Cathcart-Kemble-Lambert-1874-1950.md
+0 @I169@ INDI
+1 NAME Robert Carr /Lambert/
+2 GIVN Robert Carr
+2 SURN Lambert
+1 SEX M
+1 DEAT Y
+1 FAMS @F63@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Robert-Carr-Lambert-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Robert-Carr-Lambert-unknown-unknown/README-Robert-Carr-Lambert-unknown-unknown.md
+0 @I170@ INDI
+1 NAME Mary Mabel /Hamilton/
+2 GIVN Mary Mabel
+2 SURN Hamilton
+1 SEX F
+1 DEAT Y
+1 FAMS @F63@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Mary-Mabel-Hamilton-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Mary-Mabel-Hamilton-unknown-unknown/README-Mary-Mabel-Hamilton-unknown-unknown.md
+0 @I171@ INDI
+1 NAME Alexandre Mikhailovitch /Poutiatine/
+2 GIVN Alexandre Mikhailovitch
+2 SURN Poutiatine
+2 NPFX Prince
+1 SEX M
+1 BIRT
+2 DATE 29 MAY 1897
+2 PLAC St. Petersburg, Russian Empire
+1 DEAT
+2 DATE 22 FEB 1954
+2 PLAC Cambridge, Massachusetts, USA
+1 FAMC @F65@
+1 FAMS @F66@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexandre-Mikhailovitch-Poutiatine-1897-1954
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Mikhailovitch-Poutiatine-1897-1954/README-Alexandre-Mikhailovitch-Poutiatine-1897-1954.md
+0 @I172@ INDI
+1 NAME Michel Serguéiévitch /Poutiatine/
+2 GIVN Michel Serguéiévitch
+2 SURN Poutiatine
+2 NPFX Prince
+1 SEX M
+1 DEAT Y
+1 OCCU Major general (général-major)
+1 FAMS @F65@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Michel-Sergueievitch-Poutiatine-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Michel-Sergueievitch-Poutiatine-unknown-unknown/README-Michel-Sergueievitch-Poutiatine-unknown-unknown.md
+0 @I173@ INDI
+1 NAME Sophia Serguéievna /Paltov/
+2 GIVN Sophia Serguéievna
+2 SURN Paltov
+1 SEX F
+1 DEAT Y
+1 FAMS @F65@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Sophia-Sergueievna-Paltov-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Sophia-Sergueievna-Paltov-unknown-unknown/README-Sophia-Sergueievna-Paltov-unknown-unknown.md
+0 @I174@ INDI
+1 NAME Maria Alexandrovna /Poutiatine/
+2 GIVN Maria Alexandrovna
+2 SURN Poutiatine
+2 NPFX Princess
+1 SEX F
+1 NOTE Living. Personal details are omitted.
+1 FAMC @F66@
+1 FAMS @F67@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Maria-Alexandrovna-Poutiatine-1922
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922/README-Maria-Alexandrovna-Poutiatine-1922.md
+0 @I175@ INDI
+1 NAME Alexandre /Ediss/
+2 GIVN Alexandre
+2 SURN Ediss
+1 SEX M
+1 NOTE Living. Personal details are omitted.
+1 FAMS @F67@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexandre-Ediss-1920
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Ediss-1920/README-Alexandre-Ediss-1920.md
+0 @I176@ INDI
+1 NAME Alexis Alexandrovitch /Poutiatine/
+2 GIVN Alexis Alexandrovitch
+2 SURN Poutiatine
+2 NPFX Prince
+1 SEX M
+1 BIRT
+2 DATE 7 JUL 1924
+2 PLAC 17th arrondissement, Paris, France
+1 DEAT
+2 DATE 17 MAR 1945
+2 PLAC Italy
+1 FAMC @F66@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexis-Alexandrovitch-Poutiatine-1924-1945
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Poutiatine-1924-1945/README-Alexis-Alexandrovitch-Poutiatine-1924-1945.md
+0 @I177@ INDI
+1 NAME Dimitri Alexandrovitch /Poutiatine/
+2 GIVN Dimitri Alexandrovitch
+2 SURN Poutiatine
+2 NPFX Prince
+1 SEX M
+1 NOTE Living. Personal details are omitted.
+1 FAMC @F66@
+1 FAMS @F68@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Dimitri-Alexandrovitch-Poutiatine-1926
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926/README-Dimitri-Alexandrovitch-Poutiatine-1926.md
+0 @I178@ INDI
+1 NAME Irina /Sirotinine/
+2 GIVN Irina
+2 SURN Sirotinine
+1 SEX F
+1 NOTE Living. Personal details are omitted.
+1 FAMS @F68@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Irina-Sirotinine-1925
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Irina-Sirotinine-1925/README-Irina-Sirotinine-1925.md
+0 @I179@ INDI
+1 NAME Mathilda Wladimirovna /Kudasheva/
+2 GIVN Mathilda Wladimirovna
+2 SURN Kudasheva
+2 NPFX Princess
+1 NAME Mathilda Wladimirovna /Koudachev/
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 1857
+1 DEAT Y
+1 FAMC @F10@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Mathilda-Wladimirovna-Kudasheva-1857-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Mathilda-Wladimirovna-Kudasheva-1857-unknown/README-Mathilda-Wladimirovna-Kudasheva-1857-unknown.md
+0 @I180@ INDI
+1 NAME Alexis Alexéiévitch /Guirey/
+2 GIVN Alexis Alexéiévitch
+2 SURN Guirey
+2 NPFX Prince
+1 SEX M
+1 DEAT Y
+1 OCCU State Councillor; captain in the Grenadier Guards regiment
+1 FAMS @F69@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexis-Alexeievitch-Guirey-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexeievitch-Guirey-unknown-unknown/README-Alexis-Alexeievitch-Guirey-unknown-unknown.md
+0 @I181@ INDI
+1 NAME Cynthia /Howe/
+2 GIVN Cynthia
+2 SURN Howe
+1 SEX F
+1 NOTE Living. Personal details are omitted.
+1 FAMS @F70@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Cynthia-Howe-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Cynthia-Howe-unknown-unknown/README-Cynthia-Howe-unknown-unknown.md
+0 @I182@ INDI
+1 NAME Maria del Pilar /Robert/
+2 GIVN Maria del Pilar
+2 SURN Robert
+1 SEX F
+1 NOTE Living. Personal details are omitted.
+1 FAMC @F71@
+1 FAMS @F72@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Maria-del-Pilar-Robert-1919
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Maria-del-Pilar-Robert-1919/README-Maria-del-Pilar-Robert-1919.md
+0 @I183@ INDI
+1 NAME Fernando /Robert/
+2 GIVN Fernando
+2 SURN Robert
+1 SEX M
+1 DEAT Y
+1 FAMS @F71@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Fernando-Robert-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Fernando-Robert-unknown-unknown/README-Fernando-Robert-unknown-unknown.md
+0 @I184@ INDI
+1 NAME Amalia /Asensio/
+2 GIVN Amalia
+2 SURN Asensio
+1 SEX F
+1 DEAT Y
+1 FAMS @F71@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Amalia-Asensio-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Amalia-Asensio-unknown-unknown/README-Amalia-Asensio-unknown-unknown.md
+0 @I185@ INDI
+1 NAME Alfredo /Pela/
+2 GIVN Alfredo
+2 SURN Pela
+1 SEX M
+1 DEAT Y
+1 FAMS @F73@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alfredo-Pela-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alfredo-Pela-unknown-unknown/README-Alfredo-Pela-unknown-unknown.md
+0 @I186@ INDI
+1 NAME Elda /Chiesa/
+2 GIVN Elda
+2 SURN Chiesa
+1 SEX F
+1 DEAT Y
+1 FAMS @F73@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Elda-Chiesa-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Elda-Chiesa-unknown-unknown/README-Elda-Chiesa-unknown-unknown.md
+0 @I187@ INDI
+1 NAME Alexandra /Pelà/
+2 GIVN Alexandra
+2 SURN Pelà
+1 NAME Alexandra /Pela/
+2 TYPE aka
+1 SEX F
+1 NOTE Living. Personal details are omitted.
+1 FAMC @F29@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexandra-Pela-1956
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexandra-Pela-1956/README-Alexandra-Pela-1956.md
+0 @I188@ INDI
+1 NAME Olga /Pelà/
+2 GIVN Olga
+2 SURN Pelà
+1 NAME Olga /Pela/
+2 TYPE aka
+1 SEX F
+1 NOTE Living. Personal details are omitted.
+1 FAMC @F29@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Olga-Pela-1964
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Olga-Pela-1964/README-Olga-Pela-1964.md
+0 @I189@ INDI
+1 NAME Nicolas Vsevolodovitch /Kudashev/
+2 GIVN Nicolas Vsevolodovitch
+2 SURN Kudashev
+2 NPFX Prince
+1 NAME Nicolas Vsevolodovitch /Koudachev/
+2 TYPE aka
+1 SEX M
+1 BIRT
+2 DATE 1903
+2 PLAC Kremenchug, Poltava Governorate, Russian Empire
+1 DEAT
+2 DATE 3 SEP 1978
+2 PLAC New York, USA
+1 FAMC @F74@
+1 FAMS @F75@
+1 FAMS @F76@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Nicolas-Vsevolodovitch-Kudashev-1903-1978
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Nicolas-Vsevolodovitch-Kudashev-1903-1978/README-Nicolas-Vsevolodovitch-Kudashev-1903-1978.md
+0 @I190@ INDI
+1 NAME Tamara Sergueievna /Politansky/
+2 GIVN Tamara Sergueievna
+2 SURN Politansky
+1 SEX F
+1 BIRT
+2 DATE 1903
+2 PLAC Russia
+1 DEAT
+2 DATE 1928
+2 PLAC Subotica, Yugoslavia
+1 FAMS @F75@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Tamara-Sergueievna-Politansky-1903-1928
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Tamara-Sergueievna-Politansky-1903-1928/README-Tamara-Sergueievna-Politansky-1903-1928.md
+0 @I191@ INDI
+1 NAME Claudia Gavrilovna /Nikolaiev/
+2 GIVN Claudia Gavrilovna
+2 SURN Nikolaiev
+1 SEX F
+1 BIRT
+2 DATE 13 DEC 1907
+2 PLAC Russia
+1 DEAT Y
+1 FAMS @F76@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Claudia-Gavrilovna-Nikolaiev-1907-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Claudia-Gavrilovna-Nikolaiev-1907-unknown/README-Claudia-Gavrilovna-Nikolaiev-1907-unknown.md
+0 @I192@ INDI
+1 NAME Alexis Nicolaiévitch /Kudashev/
+2 GIVN Alexis Nicolaiévitch
+2 SURN Kudashev
+2 NPFX Prince
+1 NAME Alexis Nicolaiévitch /Koudachev/
+2 TYPE aka
+1 SEX M
+1 NOTE Living. Personal details are omitted.
+1 FAMC @F75@
+1 FAMS @F77@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexis-Nicolaievitch-Kudashev-1927
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927/README-Alexis-Nicolaievitch-Kudashev-1927.md
+0 @I193@ INDI
+1 NAME Ludmila Seraphimovna /Bohensky/
+2 GIVN Ludmila Seraphimovna
+2 SURN Bohensky
+1 SEX F
+1 NOTE Living. Personal details are omitted.
+1 FAMS @F77@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Ludmila-Seraphimovna-Bohensky-1928
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Ludmila-Seraphimovna-Bohensky-1928/README-Ludmila-Seraphimovna-Bohensky-1928.md
+0 @I194@ INDI
+1 NAME Tamara Alexéievna /Kudasheva/
+2 GIVN Tamara Alexéievna
+2 SURN Kudasheva
+2 NPFX Princess
+1 NAME Tamara Alexéievna /Koudachev/
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 6 MAR 1953
+2 PLAC São Paulo, Brazil
+1 DEAT
+2 DATE 13 DEC 1973
+2 PLAC New York, USA
+1 FAMC @F77@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Tamara-Alexeievna-Kudasheva-1953-1973
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Tamara-Alexeievna-Kudasheva-1953-1973/README-Tamara-Alexeievna-Kudasheva-1953-1973.md
+0 @I195@ INDI
+1 NAME Nicolas Alexéiévitch /Kudashev/
+2 GIVN Nicolas Alexéiévitch
+2 SURN Kudashev
+2 NPFX Prince
+1 NAME Nicolas Alexéiévitch /Koudachev/
+2 TYPE aka
+1 SEX M
+1 NOTE Living. Personal details are omitted.
+1 FAMC @F77@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Nicolas-Alexeievitch-Kudashev-1956
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Nicolas-Alexeievitch-Kudashev-1956/README-Nicolas-Alexeievitch-Kudashev-1956.md
+0 @I196@ INDI
+1 NAME Jane /Dautokov/
+2 GIVN Jane
+2 SURN Dautokov
+1 SEX F
+1 BIRT
+2 DATE 1848
+2 PLAC Daotokov, Nalchik, Terek, Caucasus, Russian Empire
+1 DEAT
+2 DATE 1915
+2 PLAC Dokchokovo, Nalchik, Terek, Caucasus, Russian Empire
+1 FAMS @F78@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Jane-Dautokov-1848-1915
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Jane-Dautokov-1848-1915/README-Jane-Dautokov-1848-1915.md
+0 @I197@ INDI
+1 NAME Wladimir Nicolaiévitch /Kudashev/
+2 GIVN Wladimir Nicolaiévitch
+2 SURN Kudashev
+2 NPFX Prince
+1 NAME Wladimir Nicolaiévitch /Koudachev/
+2 TYPE aka
+1 SEX M
+1 BIRT
+2 DATE 10 JUN 1865
+2 PLAC Dokchokovo, Nalchik, Terek, Caucasus, Russian Empire
+1 DEAT
+2 DATE 26 JAN 1945
+2 PLAC Vallauris, Alpes-Maritimes, France
+1 FAMC @F78@
+1 FAMS @F80@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Wladimir-Nicolaievitch-Kudashev-1865-1945
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Wladimir-Nicolaievitch-Kudashev-1865-1945/README-Wladimir-Nicolaievitch-Kudashev-1865-1945.md
+0 @I198@ INDI
+1 NAME Anna Elisséievna /Kotchanovsky/
+2 GIVN Anna Elisséievna
+2 SURN Kotchanovsky
+1 SEX F
+1 BIRT
+2 DATE 3 FEB 1877
+2 PLAC Worgol, Putivl, Kursk, Russian Empire
+1 DEAT Y
+1 FAMC @F79@
+1 FAMS @F80@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Anna-Elisseievna-Kotchanovsky-1877-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Anna-Elisseievna-Kotchanovsky-1877-unknown/README-Anna-Elisseievna-Kotchanovsky-1877-unknown.md
+0 @I199@ INDI
+1 NAME Elisseï Vassiliévitch /Kotchanovsky/
+2 GIVN Elisseï Vassiliévitch
+2 SURN Kotchanovsky
+1 SEX M
+1 DEAT Y
+1 FAMS @F79@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Elissei-Vassilievitch-Kotchanovsky-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Elissei-Vassilievitch-Kotchanovsky-unknown-unknown/README-Elissei-Vassilievitch-Kotchanovsky-unknown-unknown.md
+0 @I200@ INDI
+1 NAME Anna Pétrovna /Chetkov/
+2 GIVN Anna Pétrovna
+2 SURN Chetkov
+1 SEX F
+1 DEAT Y
+1 FAMS @F79@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Anna-Petrovna-Chetkov-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Anna-Petrovna-Chetkov-unknown-unknown/README-Anna-Petrovna-Chetkov-unknown-unknown.md
+0 @I201@ INDI
+1 NAME Wladimir Wladimirovitch /Kudashev/
+2 GIVN Wladimir Wladimirovitch
+2 SURN Kudashev
+2 NPFX Prince
+1 NAME Wladimir Wladimirovitch /Koudachev/
+2 TYPE aka
+1 SEX M
+1 BIRT
+2 DATE 5 SEP 1905
+2 PLAC St. Petersburg, Russian Empire
+1 DEAT
+2 DATE 7 DEC 1979
+2 PLAC Munich, Bavaria, Germany
+1 FAMC @F80@
+1 FAMS @F82@
+1 FAMS @F84@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Wladimir-Wladimirovitch-Kudashev-1905-1979
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Wladimir-Wladimirovitch-Kudashev-1905-1979/README-Wladimir-Wladimirovitch-Kudashev-1905-1979.md
+0 @I202@ INDI
+1 NAME Ruth Julia /von Elert/
+2 GIVN Ruth Julia
+2 SURN von Elert
+1 SEX F
+1 BIRT
+2 DATE 10 NOV 1896
+2 PLAC Gross Nossim, Germany
+1 DEAT
+2 DATE 11 MAR 1945
+2 PLAC Budow, Pomerania, Germany
+1 FAMC @F81@
+1 FAMS @F82@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Ruth-Julia-von-Elert-1896-1945
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Ruth-Julia-von-Elert-1896-1945/README-Ruth-Julia-von-Elert-1896-1945.md
+0 @I203@ INDI
+1 NAME Paul Ferdinand Alexis /von Elert/
+2 GIVN Paul Ferdinand Alexis
+2 SURN von Elert
+1 SEX M
+1 DEAT Y
+1 FAMS @F81@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Paul-Ferdinand-Alexis-von-Elert-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Paul-Ferdinand-Alexis-von-Elert-unknown-unknown/README-Paul-Ferdinand-Alexis-von-Elert-unknown-unknown.md
+0 @I204@ INDI
+1 NAME Julie /Boddinghaus/
+2 GIVN Julie
+2 SURN Boddinghaus
+1 SEX F
+1 DEAT Y
+1 FAMS @F81@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Julie-Boddinghaus-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Julie-Boddinghaus-unknown-unknown/README-Julie-Boddinghaus-unknown-unknown.md
+0 @I205@ INDI
+1 NAME Maria Gisela /Rupp/
+2 GIVN Maria Gisela
+2 SURN Rupp
+1 SEX F
+1 NOTE Living. Personal details are omitted.
+1 FAMC @F83@
+1 FAMS @F84@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Maria-Gisela-Rupp-1925
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Maria-Gisela-Rupp-1925/README-Maria-Gisela-Rupp-1925.md
+0 @I206@ INDI
+1 NAME Ernst Johann /Rupp/
+2 GIVN Ernst Johann
+2 SURN Rupp
+1 SEX M
+1 DEAT Y
+1 OCCU General
+1 FAMS @F83@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Ernst-Johann-Rupp-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Ernst-Johann-Rupp-unknown-unknown/README-Ernst-Johann-Rupp-unknown-unknown.md
+0 @I207@ INDI
+1 NAME Elsa Dina Sophie /Heidemann/
+2 GIVN Elsa Dina Sophie
+2 SURN Heidemann
+1 SEX F
+1 DEAT Y
+1 FAMS @F83@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Elsa-Dina-Sophie-Heidemann-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Elsa-Dina-Sophie-Heidemann-unknown-unknown/README-Elsa-Dina-Sophie-Heidemann-unknown-unknown.md
+0 @I208@ INDI
+1 NAME Alexandre Wladimirovitch /Kudashev/
+2 GIVN Alexandre Wladimirovitch
+2 SURN Kudashev
+2 NPFX Prince
+1 NAME Alexandre Wladimirovitch /Koudachev/
+2 TYPE aka
+1 SEX M
+1 NOTE Living. Personal details are omitted.
+1 FAMC @F84@
+1 FAMS @F86@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Alexandre-Wladimirovitch-Kudashev-1951
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Wladimirovitch-Kudashev-1951/README-Alexandre-Wladimirovitch-Kudashev-1951.md
+0 @I209@ INDI
+1 NAME Cornelia Hedwig Martha /Sudbrack/
+2 GIVN Cornelia Hedwig Martha
+2 SURN Sudbrack
+1 SEX F
+1 NOTE Living. Personal details are omitted.
+1 FAMC @F85@
+1 FAMS @F86@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Cornelia-Hedwig-Martha-Sudbrack-1952
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Cornelia-Hedwig-Martha-Sudbrack-1952/README-Cornelia-Hedwig-Martha-Sudbrack-1952.md
+0 @I210@ INDI
+1 NAME Gustav /Sudbrack/
+2 GIVN Gustav
+2 SURN Sudbrack
+1 SEX M
+1 NOTE Living. Personal details are omitted.
+1 FAMS @F85@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Gustav-Sudbrack-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Gustav-Sudbrack-unknown-unknown/README-Gustav-Sudbrack-unknown-unknown.md
+0 @I211@ INDI
+1 NAME Waltraut /Laasch/
+2 GIVN Waltraut
+2 SURN Laasch
+1 SEX F
+1 NOTE Living. Personal details are omitted.
+1 FAMS @F85@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Waltraut-Laasch-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Waltraut-Laasch-unknown-unknown/README-Waltraut-Laasch-unknown-unknown.md
+0 @I212@ INDI
+1 NAME Nina (Valéria) Alexandrovna /Kudasheva/
+2 GIVN Nina (Valéria) Alexandrovna
+2 SURN Kudasheva
+2 NPFX Princess
+1 NAME Nina (Valéria) Alexandrovna /Koudachev/
+2 TYPE aka
+1 SEX F
+1 NOTE Living. Personal details are omitted.
+1 FAMC @F86@
+1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN Nina-Valeria-Alexandrovna-Kudasheva-1983
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Nina-Valeria-Alexandrovna-Kudasheva-1983/README-Nina-Valeria-Alexandrovna-Kudasheva-1983.md
+0 @F33@ FAM
+1 HUSB @I111@
+1 CHIL @I112@
+0 @F34@ FAM
+1 HUSB @I112@
+1 CHIL @I113@
+1 CHIL @I114@
+1 CHIL @I115@
+0 @F35@ FAM
+1 HUSB @I113@
+1 CHIL @I116@
+0 @F36@ FAM
+1 HUSB @I116@
+1 CHIL @I117@
+0 @F37@ FAM
+1 HUSB @I117@
+1 CHIL @I118@
+0 @F38@ FAM
+1 HUSB @I118@
+1 CHIL @I119@
+1 CHIL @I120@
+1 CHIL @I121@
+1 CHIL @I122@
+0 @F39@ FAM
+1 HUSB @I121@
+1 CHIL @I123@
+1 CHIL @I124@
+0 @F40@ FAM
+1 HUSB @I114@
+1 CHIL @I125@
+0 @F41@ FAM
+1 HUSB @I125@
+1 CHIL @I126@
+0 @F42@ FAM
+1 HUSB @I126@
+1 CHIL @I127@
+1 CHIL @I128@
+0 @F43@ FAM
+1 HUSB @I115@
+1 CHIL @I129@
+0 @F44@ FAM
+1 HUSB @I129@
+1 CHIL @I130@
+1 CHIL @I131@
+1 CHIL @I132@
+1 CHIL @I133@
+1 CHIL @I134@
+1 CHIL @I135@
+0 @F45@ FAM
+1 HUSB @I131@
+1 CHIL @C10@
+0 @F46@ FAM
+1 HUSB @I48@
+1 WIFE @I136@
+0 @F47@ FAM
+1 HUSB @I138@
+1 WIFE @I137@
+0 @F48@ FAM
+1 HUSB @I140@
+1 WIFE @I139@
+0 @F49@ FAM
+1 HUSB @I142@
+1 WIFE @I141@
+0 @F50@ FAM
+1 HUSB @I144@
+1 WIFE @I143@
+0 @F51@ FAM
+1 HUSB @I147@
+1 CHIL @I150@
+0 @F52@ FAM
+1 HUSB @I134@
+1 CHIL @I151@
+0 @F53@ FAM
+1 HUSB @I151@
+1 CHIL @I152@
+0 @F54@ FAM
+1 HUSB @I152@
+1 CHIL @I153@
+0 @F55@ FAM
+1 HUSB @I153@
+1 CHIL @I154@
+0 @F56@ FAM
+1 HUSB @I156@
+1 WIFE @I157@
+1 CHIL @I155@
+0 @F57@ FAM
+1 HUSB @I149@
+1 WIFE @I155@
+1 CHIL @I159@
+1 CHIL @I160@
+1 MARR
+2 DATE 16 APR 1893
+2 PLAC St. Petersburg, Russian Empire
+0 @F58@ FAM
+1 HUSB @I158@
+1 WIFE @I155@
+1 MARR
+2 DATE 28 SEP 1906
+2 PLAC St. Petersburg, Russian Empire
+0 @F59@ FAM
+1 HUSB @I162@
+1 WIFE @I163@
+1 CHIL @I161@
+0 @F60@ FAM
+1 HUSB @I161@
+1 WIFE @I159@
+1 CHIL @I164@
+1 CHIL @I166@
+1 MARR
+2 DATE 12 MAY 1929
+2 PLAC Aubourn, Lincoln, England
+0 @F61@ FAM
+1 HUSB @I164@
+1 WIFE @I165@
+0 @F62@ FAM
+1 HUSB @I167@
+1 WIFE @I166@
+0 @F63@ FAM
+1 HUSB @I169@
+1 WIFE @I170@
+1 CHIL @I168@
+0 @F64@ FAM
+1 HUSB @I168@
+1 WIFE @I159@
+1 MARR
+2 DATE 18 JUL 1945
+2 PLAC Ayr, Scotland
+0 @F65@ FAM
+1 HUSB @I172@
+1 WIFE @I173@
+1 CHIL @I171@
+0 @F66@ FAM
+1 HUSB @I171@
+1 WIFE @I160@
+1 CHIL @I174@
+1 CHIL @I176@
+1 CHIL @I177@
+1 MARR
+2 DATE 29 JAN 1922
+2 PLAC 7th arrondissement, Paris, France
+0 @F67@ FAM
+1 HUSB @I175@
+1 WIFE @I174@
+0 @F68@ FAM
+1 HUSB @I177@
+1 WIFE @I178@
+0 @F69@ FAM
+1 HUSB @I180@
+1 WIFE @I72@
+0 @F70@ FAM
+1 HUSB @I02@
+1 WIFE @I181@
+0 @F71@ FAM
+1 HUSB @I183@
+1 WIFE @I184@
+1 CHIL @I182@
+0 @F72@ FAM
+1 HUSB @I15@
+1 WIFE @I182@
+0 @F73@ FAM
+1 HUSB @I185@
+1 WIFE @I186@
+1 CHIL @C14@
+0 @F74@ FAM
+1 HUSB @I71@
+1 CHIL @I189@
+0 @F75@ FAM
+1 HUSB @I189@
+1 WIFE @I190@
+1 CHIL @I192@
+0 @F76@ FAM
+1 HUSB @I189@
+1 WIFE @I191@
+0 @F77@ FAM
+1 HUSB @I192@
+1 WIFE @I193@
+1 CHIL @I194@
+1 CHIL @I195@
+0 @F78@ FAM
+1 HUSB @I154@
+1 WIFE @I196@
+1 CHIL @I197@
+0 @F79@ FAM
+1 HUSB @I199@
+1 WIFE @I200@
+1 CHIL @I198@
+0 @F80@ FAM
+1 HUSB @I197@
+1 WIFE @I198@
+1 CHIL @I201@
+1 DIV Y
+0 @F81@ FAM
+1 HUSB @I203@
+1 WIFE @I204@
+1 CHIL @I202@
+0 @F82@ FAM
+1 HUSB @I201@
+1 WIFE @I202@
+1 MARR
+2 DATE 22 SEP 1934
+2 PLAC 17th arrondissement, Paris, France
+0 @F83@ FAM
+1 HUSB @I206@
+1 WIFE @I207@
+1 CHIL @I205@
+0 @F84@ FAM
+1 HUSB @I201@
+1 WIFE @I205@
+1 CHIL @I208@
+0 @F85@ FAM
+1 HUSB @I210@
+1 WIFE @I211@
+1 CHIL @I209@
+0 @F86@ FAM
+1 HUSB @I208@
+1 WIFE @I209@
+1 CHIL @I212@
 0 TRLR

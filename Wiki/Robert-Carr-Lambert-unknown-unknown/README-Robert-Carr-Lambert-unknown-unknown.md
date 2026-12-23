@@ -1,0 +1,43 @@
+# Robert Carr Lambert (?–?)
+
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Robert-Carr-Lambert-unknown-unknown)
+
+> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Nothing here has been checked against other sources yet.
+
+**Robert Carr Lambert** was the husband of [Mary Mabel Hamilton](https://theo-armour.github.io/genealogy/#Wiki/Mary-Mabel-Hamilton-unknown-unknown/README-Mary-Mabel-Hamilton-unknown-unknown.md).
+
+| **Robert Carr Lambert** | |
+| :--- | :--- |
+| **Spouse** | [Mary Mabel Hamilton](https://theo-armour.github.io/genealogy/#Wiki/Mary-Mabel-Hamilton-unknown-unknown/README-Mary-Mabel-Hamilton-unknown-unknown.md) |
+| **Children** | [Robert Cathcart Kemble Lambert](https://theo-armour.github.io/genealogy/#Wiki/Robert-Cathcart-Kemble-Lambert-1874-1950/README-Robert-Cathcart-Kemble-Lambert-1874-1950.md) (1874–1950) |
+
+## Genealogy
+
+* Marriage: [Mary Mabel Hamilton](https://theo-armour.github.io/genealogy/#Wiki/Mary-Mabel-Hamilton-unknown-unknown/README-Mary-Mabel-Hamilton-unknown-unknown.md)
+* Children with Mary Mabel Hamilton: [Robert Cathcart Kemble Lambert](https://theo-armour.github.io/genealogy/#Wiki/Robert-Cathcart-Kemble-Lambert-1874-1950/README-Robert-Cathcart-Kemble-Lambert-1874-1950.md)
+
+## Names and Spellings
+
+* Used here: Robert Carr Lambert
+
+## Life
+
+The PDF reads "Roben Carr LAMBERT", taken here as a scanning error for Robert.[1]
+
+## Open questions
+
+* **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
+* **Birth.** No date is given.
+* **Death.** No date is given.
+
+## References
+
+1. Jacques Ferrand, *Les familles princières de l'ancien Empire de Russie*, 2ème édition: Koudachev (Paris, 1997, first edition), Filiation 1, p. 6. Read in "The Koudachev Family", Revision 1.0, 11 September 2000, a scan of the chapter, left in French: [koudachev-geneology.pdf](https://theo-armour.github.io/genealogy/Kudashev/documents/koudachev-geneology.pdf). Page numbers are those of the PDF.
+
+All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
+
+## Links
+
+* [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+
+## My Comments
