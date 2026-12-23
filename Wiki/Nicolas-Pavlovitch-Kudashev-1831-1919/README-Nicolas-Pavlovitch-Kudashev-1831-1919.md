@@ -36,6 +36,7 @@
 ## Open questions
 
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
+* **Geni.** He was not on Geni until I added him on 22 December 2026. The other Николай Павлович Кудашев there (https://www.geni.com/profile/index/6000000050690124919) is another man: his profile gives a birth in 1931, a home at Mordovskaya Karmalka in Tatarstan, a sentence of exile to Sverdlovsk oblast in June 1931 and rehabilitation in 1993, citing the lists of victims of political terror in the USSR. Checked 22 December 2026.
 
 ## References
 
@@ -47,5 +48,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000229032053386 (profile I added on 22 December 2026, from Ferrand alone)
 
 ## My Comments

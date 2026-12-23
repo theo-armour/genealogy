@@ -39,7 +39,7 @@
 ## Open questions
 
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
-* **Geni.** Geni gives her no dates, and only her first husband, Gaspard Hunter Blair.
+* **Geni.** Geni gives her no dates, and only her first husband, Gaspard Hunter Blair. On 22 December 2026 I added her second husband, Robert Lambert, and his parents to Geni, from Ferrand alone.
 
 ## References
 

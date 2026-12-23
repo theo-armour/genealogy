@@ -29,7 +29,7 @@ Of Sandhurst Lodge.[1]
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
 * **Birth.** No date is given.
 * **Death.** No date is given.
-* **Geni.** Geni has a wife of Edward Hunter-Blair, 6th Baronet, born Farrer, a daughter of William James Farrer and Anna-Maria. Her profile is private, so I could not confirm the name or link it.
+* **Geni.** Geni has a wife of Edward Hunter-Blair, 6th Baronet, born Farrer, a daughter of William James Farrer and Anna-Maria. Her profile is private, so I could not confirm the name or link it. On 22 December 2026, when I connected Gaspard to his parents on Geni, its form named her as Cecilia Dora, with a death year of 1951 (Geni only). The profile is still private, so it is not linked here.
 
 ## References
 

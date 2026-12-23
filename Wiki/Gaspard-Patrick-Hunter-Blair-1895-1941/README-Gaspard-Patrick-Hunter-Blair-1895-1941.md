@@ -33,7 +33,7 @@
 ## Open questions
 
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
-* **Geni.** Geni gives him no dates and no parents.
+* **Geni.** Geni gives him no dates and no parents. On 22 December 2026 I connected him there to Edward Hunter-Blair, 6th Baronet (1858–1945), and his wife, born Farrer, as their son. I also marked him deceased there and entered Ferrand's dates, 21 September 1895 and 1 June 1941, so on Geni those now come from Ferrand, not from a second source.
 
 ## References
 
