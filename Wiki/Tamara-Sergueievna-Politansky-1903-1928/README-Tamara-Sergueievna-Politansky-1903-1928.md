@@ -11,14 +11,14 @@
 | **Born** | 1903, Russia |
 | **Died** | 1928, Subotica, Yugoslavia |
 | **Spouse** | [Nicolas Vsevolodovitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Nicolas-Vsevolodovitch-Kudashev-1903-1978/README-Nicolas-Vsevolodovitch-Kudashev-1903-1978.md) (1903–1978) |
-| **Children** | [Alexis Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927/README-Alexis-Nicolaievitch-Kudashev-1927.md) (born 1927) |
+| **Children** | [Alexis Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md) (1927–1985) |
 
 ## Genealogy
 
 * Birth: 1903, Russia
 * Death: 1928, Subotica, Yugoslavia
 * Marriage: [Nicolas Vsevolodovitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Nicolas-Vsevolodovitch-Kudashev-1903-1978/README-Nicolas-Vsevolodovitch-Kudashev-1903-1978.md) (1903–1978)
-* Children with Nicolas Vsevolodovitch Kudashev: [Alexis Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927/README-Alexis-Nicolaievitch-Kudashev-1927.md)
+* Children with Nicolas Vsevolodovitch Kudashev: [Alexis Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md)
 
 ## Names and Spellings
 
@@ -29,6 +29,7 @@
 ## Open questions
 
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
+* **Geni.** Geni gives her dates as 1902 – 29 July 1928, died Belgrade; Ferrand gives her birth as 1903.
 
 ## References
 
@@ -39,5 +40,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000185446672830
 
 ## My Comments

@@ -4,17 +4,17 @@
 
 > 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Nothing here has been checked against other sources yet.
 
-**Alexandre Ediss** (born 1920) is the husband of [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922/README-Maria-Alexandrovna-Poutiatine-1922.md).
+**Alexandre Ediss** (born 1920) is the husband of [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922-1983/README-Maria-Alexandrovna-Poutiatine-1922-1983.md).
 
 | **Alexandre Ediss** | |
 | :--- | :--- |
 | **Born** | 30 September 1920, Sevastopol, Crimea, Russia |
-| **Spouse** | [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922/README-Maria-Alexandrovna-Poutiatine-1922.md) (born 1922), married 21 March 1943, New York, USA |
+| **Spouse** | [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922-1983/README-Maria-Alexandrovna-Poutiatine-1922-1983.md) (1922–1983), married 21 March 1943, New York, USA |
 
 ## Genealogy
 
 * Birth: 30 September 1920, Sevastopol, Crimea, Russia
-* Marriage: [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922/README-Maria-Alexandrovna-Poutiatine-1922.md) (born 1922), married 21 March 1943, New York, USA
+* Marriage: [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922-1983/README-Maria-Alexandrovna-Poutiatine-1922-1983.md) (1922–1983), married 21 March 1943, New York, USA
 
 ## Names and Spellings
 

@@ -13,7 +13,7 @@
 | **Died** | 22 February 1954, Cambridge, Massachusetts, USA |
 | **Parents** | [Michel Serguéiévitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Michel-Sergueievitch-Poutiatine-unknown-unknown/README-Michel-Sergueievitch-Poutiatine-unknown-unknown.md) and [Sophia Serguéievna Paltov](https://theo-armour.github.io/genealogy/#Wiki/Sophia-Sergueievna-Paltov-unknown-unknown/README-Sophia-Sergueievna-Paltov-unknown-unknown.md) |
 | **Spouse** | [Maria Alexéievna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexeievna-Kudasheva-1901-1967/README-Maria-Alexeievna-Kudasheva-1901-1967.md) (1901–1967), married 29 January 1922, 7th arrondissement, Paris, France |
-| **Children** | [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922/README-Maria-Alexandrovna-Poutiatine-1922.md) (born 1922)<br>[Alexis Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Poutiatine-1924-1945/README-Alexis-Alexandrovitch-Poutiatine-1924-1945.md) (1924–1945)<br>[Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926/README-Dimitri-Alexandrovitch-Poutiatine-1926.md) (born 1926) |
+| **Children** | [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922-1983/README-Maria-Alexandrovna-Poutiatine-1922-1983.md) (1922–1983)<br>[Alexis Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Poutiatine-1924-1945/README-Alexis-Alexandrovitch-Poutiatine-1924-1945.md) (1924–1945)<br>[Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926-2000/README-Dimitri-Alexandrovitch-Poutiatine-1926-2000.md) (1926–2000) |
 
 ## Genealogy
 
@@ -21,7 +21,7 @@
 * Death: 22 February 1954, Cambridge, Massachusetts, USA
 * Parents: [Michel Serguéiévitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Michel-Sergueievitch-Poutiatine-unknown-unknown/README-Michel-Sergueievitch-Poutiatine-unknown-unknown.md) and [Sophia Serguéievna Paltov](https://theo-armour.github.io/genealogy/#Wiki/Sophia-Sergueievna-Paltov-unknown-unknown/README-Sophia-Sergueievna-Paltov-unknown-unknown.md)
 * Marriage: [Maria Alexéievna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexeievna-Kudasheva-1901-1967/README-Maria-Alexeievna-Kudasheva-1901-1967.md) (1901–1967), married 29 January 1922, 7th arrondissement, Paris, France
-* Children with Maria Alexéievna Kudasheva: [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922/README-Maria-Alexandrovna-Poutiatine-1922.md), [Alexis Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Poutiatine-1924-1945/README-Alexis-Alexandrovitch-Poutiatine-1924-1945.md) and [Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926/README-Dimitri-Alexandrovitch-Poutiatine-1926.md)
+* Children with Maria Alexéievna Kudasheva: [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922-1983/README-Maria-Alexandrovna-Poutiatine-1922-1983.md), [Alexis Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Poutiatine-1924-1945/README-Alexis-Alexandrovitch-Poutiatine-1924-1945.md) and [Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926-2000/README-Dimitri-Alexandrovitch-Poutiatine-1926-2000.md)
 
 ## Names and Spellings
 
@@ -33,6 +33,7 @@
 ## Open questions
 
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
+* **Geni.** Geni gives his birth as 17 May 1897, which is Ferrand's 29 May in the Old Style calendar.
 
 ## References
 
@@ -43,5 +44,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000019949173612
 
 ## My Comments

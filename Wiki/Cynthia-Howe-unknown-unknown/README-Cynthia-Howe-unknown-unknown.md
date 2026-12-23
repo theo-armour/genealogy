@@ -4,7 +4,7 @@
 
 > 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Nothing here has been checked against other sources yet.
 
-**Cynthia Howe** is the wife of [Norman Armour Jr](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Jr-1920-1978/README-Norman-Armour-Jr-1920-1978.md).
+**Cynthia Howe** was the wife of [Norman Armour Jr](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Jr-1920-1978/README-Norman-Armour-Jr-1920-1978.md).
 
 | **Cynthia Howe** | |
 | :--- | :--- |
@@ -17,6 +17,7 @@
 ## Names and Spellings
 
 * Used here: Cynthia Howe
+* Born Cynthia Brooks Howe, I believe. Geni has a second wife of my father entered as "Cynthia Brooks Armour / Paine", which fits.
 
 ## Life
 
@@ -34,5 +35,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/364405226420007654
 
 ## My Comments

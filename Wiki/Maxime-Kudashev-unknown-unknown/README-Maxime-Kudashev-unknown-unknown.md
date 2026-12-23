@@ -29,6 +29,7 @@ His branch died out in the 19th century (Branche éteinte au XIXème siècle).[1
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
 * **Birth.** No date is given.
 * **Death.** No date is given.
+* **Geni.** Geni gives him a wife, Elena (Alyona) Petrovna, and three sons: Larion, Abram and Denis.
 
 ## References
 
@@ -39,5 +40,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000083071865312
 
 ## My Comments

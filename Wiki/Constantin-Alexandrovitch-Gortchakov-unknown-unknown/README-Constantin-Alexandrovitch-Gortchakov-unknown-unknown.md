@@ -29,6 +29,7 @@
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
 * **Birth.** No date is given.
 * **Death.** No date is given.
+* **Geni.** Geni gives his dates as 1841–1916, died Petrograd, and makes him a son of Prince Alexander Mikhailovich Gorchakov.
 
 ## References
 
@@ -39,5 +40,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000002396397995
 
 ## My Comments

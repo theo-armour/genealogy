@@ -31,6 +31,7 @@
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
 * **Birth.** No date is given.
 * **Death.** No date is given.
+* **Geni.** Geni makes him a son of Semeney Kudashevich Akchurin and a grandson of Kudach, where Ferrand makes him Koudache's son. Geni also gives him two more sons, Nazar and Vassili.
 
 ## References
 
@@ -41,5 +42,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000002789427092
 
 ## My Comments

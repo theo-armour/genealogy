@@ -2824,6 +2824,8 @@
 1 DEAT Y
 1 FAMS @F33@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000002789294440
+2 TYPE Geni
 1 REFN Koudache-mourza-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -2839,6 +2841,8 @@
 1 FAMC @F33@
 1 FAMS @F34@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000002789427092
+2 TYPE Geni
 1 REFN Tchepai-mourza-Kudashev-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -2857,6 +2861,8 @@
 1 FAMC @F34@
 1 FAMS @F35@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000084163535576
+2 TYPE Geni
 1 REFN Kapkoun-Tchepaiev-syn-Kudashev-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -2873,6 +2879,8 @@
 1 FAMC @F34@
 1 FAMS @F40@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000084165458848
+2 TYPE Geni
 1 REFN Seit-Tchepaiev-syn-Kudashev-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -2891,6 +2899,8 @@
 1 FAMC @F34@
 1 FAMS @F43@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:364528888470011006
+2 TYPE Geni
 1 REFN Alei-Tchepaiev-syn-Kudashev-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -2904,6 +2914,8 @@
 1 FAMC @F35@
 1 FAMS @F36@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000159544405869
+2 TYPE Geni
 1 REFN Boris-Kudashev-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -2917,6 +2929,8 @@
 1 FAMC @F36@
 1 FAMS @F37@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000159543380821
+2 TYPE Geni
 1 REFN Feodor-Kudashev-son-of-Boris-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -2930,6 +2944,8 @@
 1 FAMC @F37@
 1 FAMS @F38@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000159543119834
+2 TYPE Geni
 1 REFN Egor-Kudashev-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -2942,6 +2958,8 @@
 1 DEAT Y
 1 FAMC @F38@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000179967732970
+2 TYPE Geni
 1 REFN Feodor-Kudashev-son-of-Egor-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -2954,6 +2972,8 @@
 1 DEAT Y
 1 FAMC @F38@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000179969937827
+2 TYPE Geni
 1 REFN Ivan-Kudashev-son-of-Egor-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -2967,6 +2987,8 @@
 1 FAMC @F38@
 1 FAMS @F39@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000159543063833
+2 TYPE Geni
 1 REFN Nil-Kudashev-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -2991,6 +3013,8 @@
 1 DEAT Y
 1 FAMC @F39@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000159541899911
+2 TYPE Geni
 1 REFN Alexandre-Kudashev-son-of-Nil-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3003,6 +3027,8 @@
 1 DEAT Y
 1 FAMC @F39@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000159545065887
+2 TYPE Geni
 1 REFN Alexis-Kudashev-son-of-Nil-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3066,6 +3092,8 @@
 1 FAMC @F43@
 1 FAMS @F44@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:364528238690002440
+2 TYPE Geni
 1 REFN Ivan-Kudashev-son-of-Alei-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3078,6 +3106,8 @@
 1 DEAT Y
 1 FAMC @F44@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000083071865312
+2 TYPE Geni
 1 REFN Maxime-Kudashev-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3091,6 +3121,8 @@
 1 FAMC @F44@
 1 FAMS @F45@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:364527991960002459
+2 TYPE Geni
 1 REFN Ivan-Kudashev-son-of-Ivan-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3103,6 +3135,8 @@
 1 DEAT Y
 1 FAMC @F44@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000002789456111
+2 TYPE Geni
 1 REFN Feodor-Kudashev-son-of-Ivan-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3128,6 +3162,8 @@
 1 FAMC @F44@
 1 FAMS @F52@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000083072818180
+2 TYPE Geni
 1 REFN Semen-Kudashev-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3156,6 +3192,8 @@
 2 DATE 31 DEC 1826
 1 FAMS @F46@
 1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN geni:6000000002659862527
+2 TYPE Geni
 1 REFN Catherine-Golenitscheff-Koutouzof-1787-1826
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3199,6 +3237,8 @@
 1 FAMC @F22@
 1 FAMS @F48@
 1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN geni:6000000024481092142
+2 TYPE Geni
 1 REFN Alexandra-Kudasheva-1789-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3211,6 +3251,8 @@
 1 DEAT Y
 1 FAMS @F48@
 1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN geni:6000000016802974844
+2 TYPE Geni
 1 REFN Nicolas-Manveloff-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3227,6 +3269,8 @@
 1 FAMC @F22@
 1 FAMS @F49@
 1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN geni:6000000024631502111
+2 TYPE Geni
 1 REFN Marie-Kudasheva-1790-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3239,6 +3283,8 @@
 1 DEAT Y
 1 FAMS @F49@
 1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN geni:6000000017875081466
+2 TYPE Geni
 1 REFN Egor-Akhte-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3255,6 +3301,8 @@
 1 FAMC @F22@
 1 FAMS @F50@
 1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN geni:6000000009744664289
+2 TYPE Geni
 1 REFN Marthe-Kudasheva-1794-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3267,6 +3315,8 @@
 1 DEAT Y
 1 FAMS @F50@
 1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN geni:6000000009744664284
+2 TYPE Geni
 1 REFN Karl-Gerbel-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3282,6 +3332,8 @@
 2 DATE 1918
 1 FAMC @F23@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:4156388852640031524
+2 TYPE Geni
 1 REFN Serge-Kudashev-1857-1918
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3297,6 +3349,8 @@
 2 DATE 1933
 1 FAMC @F23@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:4156387258340083102
+2 TYPE Geni
 1 REFN Ivan-Kudashev-1859-1933
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3312,6 +3366,8 @@
 1 FAMC @F23@
 1 FAMS @F51@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:4156386015460058537
+2 TYPE Geni
 1 REFN Alexandre-Kudashev-1860-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3324,6 +3380,8 @@
 1 DEAT Y
 1 FAMC @F23@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:4156384449810025791
+2 TYPE Geni
 1 REFN Victor-Kudashev-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3343,6 +3401,8 @@
 1 FAMC @F23@
 1 FAMS @F57@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:4070375808960047812
+2 TYPE Geni
 1 REFN Alexis-Alexandrovitch-Kudashev-1861-1901
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3368,6 +3428,8 @@
 1 FAMC @F52@
 1 FAMS @F53@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000083073505845
+2 TYPE Geni
 1 REFN Vassili-Kudashev-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3435,6 +3497,8 @@
 1 FAMS @F57@
 1 FAMS @F58@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000013442125908
+2 TYPE Geni
 1 REFN Maria-Constantinovna-Gortchakov-1871-1924
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3448,6 +3512,8 @@
 1 DEAT Y
 1 FAMS @F56@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000002396397995
+2 TYPE Geni
 1 REFN Constantin-Alexandrovitch-Gortchakov-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3460,6 +3526,8 @@
 1 DEAT Y
 1 FAMS @F56@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000002396482337
+2 TYPE Geni
 1 REFN Maria-Mikhailovna-Sturdza-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3475,6 +3543,8 @@
 2 DATE 26 DEC 1910
 1 FAMS @F58@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:4156499158930048606
+2 TYPE Geni
 1 REFN Alexandre-Nicolaievitch-Briantchaninov-1874-1910
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3497,6 +3567,8 @@
 1 FAMS @F60@
 1 FAMS @F64@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:4156489412690058547
+2 TYPE Geni
 1 REFN Sophia-Alexeievna-Kudasheva-1895-1968
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3518,6 +3590,8 @@
 1 FAMC @F57@
 1 FAMS @F66@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000117654036888
+2 TYPE Geni
 1 REFN Maria-Alexeievna-Kudasheva-1901-1967
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3537,6 +3611,8 @@
 1 FAMC @F59@
 1 FAMS @F60@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:4156559860280021025
+2 TYPE Geni
 1 REFN Gaspard-Patrick-Hunter-Blair-1895-1941
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3674,6 +3750,8 @@
 1 FAMC @F65@
 1 FAMS @F66@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000019949173612
+2 TYPE Geni
 1 REFN Alexandre-Mikhailovitch-Poutiatine-1897-1954
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3688,6 +3766,8 @@
 1 OCCU Major general (général-major)
 1 FAMS @F65@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000019949207215
+2 TYPE Geni
 1 REFN Michel-Sergueievitch-Poutiatine-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3700,6 +3780,8 @@
 1 DEAT Y
 1 FAMS @F65@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000019949247269
+2 TYPE Geni
 1 REFN Sophia-Sergueievna-Paltov-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3710,14 +3792,22 @@
 2 SURN Poutiatine
 2 NPFX Princess
 1 SEX F
-1 NOTE Living. Personal details are omitted.
+1 BIRT
+2 DATE 26 DEC 1922
+2 PLAC 16th arrondissement, Paris, France
+2 NOTE Ferrand gives 13/26.12.1922: 13 December Old Style, 26 December New Style.
+1 DEAT
+2 DATE 1983
+2 NOTE Geni only; Ferrand gives no death.
 1 FAMC @F66@
 1 FAMS @F67@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
-1 REFN Maria-Alexandrovna-Poutiatine-1922
+1 REFN geni:6000000009361730279
+2 TYPE Geni
+1 REFN Maria-Alexandrovna-Poutiatine-1922-1983
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922/README-Maria-Alexandrovna-Poutiatine-1922.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922-1983/README-Maria-Alexandrovna-Poutiatine-1922-1983.md
 0 @I175@ INDI
 1 NAME Alexandre /Ediss/
 2 GIVN Alexandre
@@ -3744,6 +3834,8 @@
 2 PLAC Italy
 1 FAMC @F66@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000117838041827
+2 TYPE Geni
 1 REFN Alexis-Alexandrovitch-Poutiatine-1924-1945
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3754,14 +3846,23 @@
 2 SURN Poutiatine
 2 NPFX Prince
 1 SEX M
-1 NOTE Living. Personal details are omitted.
+1 BIRT
+2 DATE 25 JUL 1926
+2 PLAC 17th arrondissement, Paris, France
+2 NOTE Ferrand gives 12/25.7.1926: 12 July Old Style, 25 July New Style.
+1 DEAT
+2 DATE 2000
+2 PLAC Montreal
+2 NOTE Geni only; Ferrand gives no death.
 1 FAMC @F66@
 1 FAMS @F68@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
-1 REFN Dimitri-Alexandrovitch-Poutiatine-1926
+1 REFN geni:6000000040926048987
+2 TYPE Geni
+1 REFN Dimitri-Alexandrovitch-Poutiatine-1926-2000
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926/README-Dimitri-Alexandrovitch-Poutiatine-1926.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926-2000/README-Dimitri-Alexandrovitch-Poutiatine-1926-2000.md
 0 @I178@ INDI
 1 NAME Irina /Sirotinine/
 2 GIVN Irina
@@ -3801,6 +3902,8 @@
 1 OCCU State Councillor; captain in the Grenadier Guards regiment
 1 FAMS @F69@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000038292005609
+2 TYPE Geni
 1 REFN Alexis-Alexeievitch-Guirey-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3810,9 +3913,11 @@
 2 GIVN Cynthia
 2 SURN Howe
 1 SEX F
-1 NOTE Living. Personal details are omitted.
+1 DEAT Y
 1 FAMS @F70@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:364405226420007654
+2 TYPE Geni
 1 REFN Cynthia-Howe-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3924,6 +4029,8 @@
 1 FAMS @F75@
 1 FAMS @F76@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000185443747002
+2 TYPE Geni
 1 REFN Nicolas-Vsevolodovitch-Kudashev-1903-1978
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3941,6 +4048,8 @@
 2 PLAC Subotica, Yugoslavia
 1 FAMS @F75@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000185446672830
+2 TYPE Geni
 1 REFN Tamara-Sergueievna-Politansky-1903-1928
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3956,6 +4065,8 @@
 1 DEAT Y
 1 FAMS @F76@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000185444348962
+2 TYPE Geni
 1 REFN Claudia-Gavrilovna-Nikolaiev-1907-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3968,14 +4079,22 @@
 1 NAME Alexis Nicolaiévitch /Koudachev/
 2 TYPE aka
 1 SEX M
-1 NOTE Living. Personal details are omitted.
+1 BIRT
+2 DATE 14 AUG 1927
+2 PLAC Subotica, Yugoslavia
+1 DEAT
+2 DATE 10 MAY 1985
+2 PLAC New York
+2 NOTE Geni only; Ferrand gives no death.
 1 FAMC @F75@
 1 FAMS @F77@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
-1 REFN Alexis-Nicolaievitch-Kudashev-1927
+1 REFN geni:6000000185431845195
+2 TYPE Geni
+1 REFN Alexis-Nicolaievitch-Kudashev-1927-1985
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927/README-Alexis-Nicolaievitch-Kudashev-1927.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md
 0 @I193@ INDI
 1 NAME Ludmila Seraphimovna /Bohensky/
 2 GIVN Ludmila Seraphimovna
@@ -4004,6 +4123,8 @@
 2 PLAC New York, USA
 1 FAMC @F77@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000185440392829
+2 TYPE Geni
 1 REFN Tamara-Alexeievna-Kudasheva-1953-1973
 2 TYPE Wiki
 1 SOUR @S1@

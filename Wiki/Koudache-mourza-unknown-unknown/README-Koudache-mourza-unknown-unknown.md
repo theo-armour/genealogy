@@ -27,6 +27,7 @@ Founder of the family, of Tatar origin. Mourza = prince indigène (native prince
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
 * **Birth.** No date is given.
 * **Death.** No date is given.
+* **Geni.** Geni calls him Kudach Efaevich Akchurin (Кудаш Ефаевич Акчурин), a son of the murza Efai Adashev, and puts a generation between him and Tchepaï: Semeney Kudashevich Akchurin. Ferrand makes Tchepaï his son.
 
 ## References
 
@@ -38,5 +39,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000002789294440
 
 ## My Comments

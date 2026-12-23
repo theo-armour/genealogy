@@ -14,7 +14,7 @@
 | **Also written** | Nicolas Vsevolodovitch Koudachev |
 | **Parent** | [Vsevolod Vladimirovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Vsevolod-Vladimirovich-Kudashev-1870-unknown/README-Vsevolod-Vladimirovich-Kudashev-1870-unknown.md) (1870–?) |
 | **Spouses** | [Tamara Sergueievna Politansky](https://theo-armour.github.io/genealogy/#Wiki/Tamara-Sergueievna-Politansky-1903-1928/README-Tamara-Sergueievna-Politansky-1903-1928.md) (1903–1928)<br>[Claudia Gavrilovna Nikolaiev](https://theo-armour.github.io/genealogy/#Wiki/Claudia-Gavrilovna-Nikolaiev-1907-unknown/README-Claudia-Gavrilovna-Nikolaiev-1907-unknown.md) (1907–?) |
-| **Children** | [Alexis Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927/README-Alexis-Nicolaievitch-Kudashev-1927.md) (born 1927) |
+| **Children** | [Alexis Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md) (1927–1985) |
 
 ## Genealogy
 
@@ -22,7 +22,7 @@
 * Death: 3 September 1978, New York, USA
 * Parents: [Vsevolod Vladimirovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Vsevolod-Vladimirovich-Kudashev-1870-unknown/README-Vsevolod-Vladimirovich-Kudashev-1870-unknown.md)
 * Marriage: [Tamara Sergueievna Politansky](https://theo-armour.github.io/genealogy/#Wiki/Tamara-Sergueievna-Politansky-1903-1928/README-Tamara-Sergueievna-Politansky-1903-1928.md) (1903–1928)
-* Children with Tamara Sergueievna Politansky: [Alexis Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927/README-Alexis-Nicolaievitch-Kudashev-1927.md)
+* Children with Tamara Sergueievna Politansky: [Alexis Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md)
 * Marriage: [Claudia Gavrilovna Nikolaiev](https://theo-armour.github.io/genealogy/#Wiki/Claudia-Gavrilovna-Nikolaiev-1907-unknown/README-Claudia-Gavrilovna-Nikolaiev-1907-unknown.md) (1907–?)
 * Note on the family: His second marriage. Ferrand: children of the first marriage only.
 * Note on his parents' family: Ferrand names the wife only as N... (not known).
@@ -39,6 +39,7 @@
 ## Open questions
 
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
+* **Geni.** Geni gives his death as 2 September 1978, New York; Ferrand gives 3 September. Geni names his mother, Sofia Timofeevna, and a sister, Vera Vsevolodovna, born 17 August 1896.
 
 ## References
 
@@ -49,5 +50,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000185443747002
 
 ## My Comments

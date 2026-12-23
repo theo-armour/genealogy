@@ -35,6 +35,7 @@
 * **Everything here.** It all comes from one Geni profile. Which records confirm it?
 * **Marriage.** Geni gives the married name Berdyaeva but not the husband.
 * Geni gives her married name as Berdyaev. Was she the mother of the philosopher Nikolai Berdyaev (1874–1948)? That needs a source before it goes in.
+* **Geni, checked 22 December 2026.** Her Geni profile now names a husband, Alexander Berdyaev (entered as Aleksander Bierdiajew), and three sons: Sergei, Mikhail and Nicolas Berdyaev (1874–1948, died 23 March 1948 at Clamart), https://www.geni.com/profile/index/6000000015778420025. Those are the philosopher's dates and place of death. It is still Geni alone; a biography of Berdyaev that names his mother would settle it.
 
 ## References
 

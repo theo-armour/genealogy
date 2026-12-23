@@ -39,6 +39,7 @@
 ## Open questions
 
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
+* **Geni.** Geni gives her no dates, and only her first husband, Gaspard Hunter Blair.
 
 ## References
 
@@ -49,5 +50,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/4156489412690058547
 
 ## My Comments

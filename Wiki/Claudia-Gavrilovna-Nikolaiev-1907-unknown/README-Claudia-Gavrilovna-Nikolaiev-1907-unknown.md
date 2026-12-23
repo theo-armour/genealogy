@@ -27,6 +27,7 @@
 
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
 * **Death.** No date is given.
+* **Geni.** Geni gives her death as 6 May 1984.
 
 ## References
 
@@ -37,5 +38,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000185444348962
 
 ## My Comments

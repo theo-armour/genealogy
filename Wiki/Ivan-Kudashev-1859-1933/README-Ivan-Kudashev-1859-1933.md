@@ -31,6 +31,7 @@ s.p. (sans postérité: no issue).[1]
 ## Open questions
 
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
+* **Geni.** Geni gives his dates as 6 June 1859 – 5 July 1933, died Meudon, and his wife as Olga Karlovna, born Countess Toll (1863–1916).
 
 ## References
 
@@ -41,5 +42,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/4156387258340083102
 
 ## My Comments

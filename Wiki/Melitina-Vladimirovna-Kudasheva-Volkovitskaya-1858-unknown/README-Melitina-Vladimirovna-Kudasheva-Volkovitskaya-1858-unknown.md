@@ -35,6 +35,7 @@ Geni's About section links her birth record, from the Transfiguration Church in 
 * **Everything here.** It all comes from one Geni profile. Which records confirm it?
 * **Death.** Geni gives no date.
 * **Marriage.** Geni gives the married name Volkovitskaya but not the husband.
+* **Geni, checked 22 December 2026.** Her Geni profile now names a husband, Vladimir Ildefonsovich Volkovitsky (Владимир Ильдефонсович Волковицкий), and eight children. Geni lists five children for her parents, and Ferrand lists the same five with a Mathilda (b. 1857) in her place: see [Mathilda Wladimirovna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Mathilda-Wladimirovna-Kudasheva-1857-unknown/README-Mathilda-Wladimirovna-Kudasheva-1857-unknown.md).
 
 ## References
 

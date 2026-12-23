@@ -32,6 +32,7 @@
 
 * **Everything here.** It all comes from a descendant chart of Daniel Kudashev. Which records confirm it?
 * **Death.** No date is given.
+* **Geni.** Geni calls her Marfa Danilovna and gives her dates as 1792 – 16 October 1869, with nine Gerbel children.
 
 ## References
 
@@ -42,5 +43,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000009744664289
 
 ## My Comments

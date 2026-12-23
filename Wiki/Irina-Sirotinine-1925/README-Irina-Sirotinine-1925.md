@@ -4,17 +4,17 @@
 
 > 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Nothing here has been checked against other sources yet.
 
-**Irina Sirotinine** (born 1925) is the wife of [Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926/README-Dimitri-Alexandrovitch-Poutiatine-1926.md).
+**Irina Sirotinine** (born 1925) is the wife of [Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926-2000/README-Dimitri-Alexandrovitch-Poutiatine-1926-2000.md).
 
 | **Irina Sirotinine** | |
 | :--- | :--- |
 | **Born** | 6 April 1925, Neuilly-sur-Seine, Hauts-de-Seine, France |
-| **Spouse** | [Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926/README-Dimitri-Alexandrovitch-Poutiatine-1926.md) (born 1926), married 10 August 1947, New York, USA |
+| **Spouse** | [Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926-2000/README-Dimitri-Alexandrovitch-Poutiatine-1926-2000.md) (1926–2000), married 10 August 1947, New York, USA |
 
 ## Genealogy
 
 * Birth: 6 April 1925, Neuilly-sur-Seine, Hauts-de-Seine, France
-* Marriage: [Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926/README-Dimitri-Alexandrovitch-Poutiatine-1926.md) (born 1926), married 10 August 1947, New York, USA
+* Marriage: [Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926-2000/README-Dimitri-Alexandrovitch-Poutiatine-1926-2000.md) (1926–2000), married 10 August 1947, New York, USA
 
 ## Names and Spellings
 

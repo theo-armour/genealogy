@@ -1,6 +1,6 @@
 # GEDCOM Files ~ Read Me
 
-Family tree exports from the online services, named by export date, in [2025/](2025/). These are source files and stay exactly as exported.
+Family tree exports from the online services, named by export date, in [2025/](2025/) and [2026/](2026/). These are source files and stay exactly as exported.
 
 The master tree, which I maintain by hand, is [armour-genealogy.ged](armour-genealogy.ged).
 
@@ -30,6 +30,8 @@ When a biography is added, add the person to the tree with this line, and give t
 
 ## Exports
 
+* [2026-12-22-export-geni/export-Ancestors.ged](2026/2026-12-22-export-geni/export-Ancestors.ged) ~ Geni, ancestors ~ 2,532 people, the most the export form offered, so probably cut off there ~ against 2,376 in August 2025
+* [2026-12-22-export-geni/export-BloodTree.ged](2026/2026-12-22-export-geni/export-BloodTree.ged) ~ Geni, blood tree ~ 2,532 people, against 2,160 in August 2025
 * [2025-08-30-export-geni/export-Ancestors.ged](2025/2025-08-30-export-geni/export-Ancestors.ged) ~ Geni, ancestors
 * [2025-08-18-export-geni/export-BloodTree.ged](2025/2025-08-18-export-geni/export-BloodTree.ged) ~ Geni, blood tree
 * [2025-08-18-myheritage-armour.ged](2025/2025-08-18-myheritage-armour.ged) ~ MyHeritage

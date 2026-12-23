@@ -4,7 +4,7 @@
 
 > 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Nothing here has been checked against other sources yet.
 
-**Tamara Alexéievna Kudasheva** (1953–1973) was a daughter of [Alexis Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927/README-Alexis-Nicolaievitch-Kudashev-1927.md) and [Ludmila Seraphimovna Bohensky](https://theo-armour.github.io/genealogy/#Wiki/Ludmila-Seraphimovna-Bohensky-1928/README-Ludmila-Seraphimovna-Bohensky-1928.md).
+**Tamara Alexéievna Kudasheva** (1953–1973) was a daughter of [Alexis Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md) and [Ludmila Seraphimovna Bohensky](https://theo-armour.github.io/genealogy/#Wiki/Ludmila-Seraphimovna-Bohensky-1928/README-Ludmila-Seraphimovna-Bohensky-1928.md).
 
 | **Tamara Alexéievna Kudasheva** | |
 | :--- | :--- |
@@ -12,14 +12,14 @@
 | **Born** | 6 March 1953, São Paulo, Brazil |
 | **Died** | 13 December 1973, New York, USA |
 | **Also written** | Tamara Alexéievna Koudachev |
-| **Parents** | [Alexis Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927/README-Alexis-Nicolaievitch-Kudashev-1927.md) (born 1927) and [Ludmila Seraphimovna Bohensky](https://theo-armour.github.io/genealogy/#Wiki/Ludmila-Seraphimovna-Bohensky-1928/README-Ludmila-Seraphimovna-Bohensky-1928.md) (born 1928) |
+| **Parents** | [Alexis Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md) (1927–1985) and [Ludmila Seraphimovna Bohensky](https://theo-armour.github.io/genealogy/#Wiki/Ludmila-Seraphimovna-Bohensky-1928/README-Ludmila-Seraphimovna-Bohensky-1928.md) (born 1928) |
 | **Siblings** | [Nicolas Alexéiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Nicolas-Alexeievitch-Kudashev-1956/README-Nicolas-Alexeievitch-Kudashev-1956.md) (born 1956) |
 
 ## Genealogy
 
 * Birth: 6 March 1953, São Paulo, Brazil
 * Death: 13 December 1973, New York, USA
-* Parents: [Alexis Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927/README-Alexis-Nicolaievitch-Kudashev-1927.md) and [Ludmila Seraphimovna Bohensky](https://theo-armour.github.io/genealogy/#Wiki/Ludmila-Seraphimovna-Bohensky-1928/README-Ludmila-Seraphimovna-Bohensky-1928.md)
+* Parents: [Alexis Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md) and [Ludmila Seraphimovna Bohensky](https://theo-armour.github.io/genealogy/#Wiki/Ludmila-Seraphimovna-Bohensky-1928/README-Ludmila-Seraphimovna-Bohensky-1928.md)
 
 ## Names and Spellings
 
@@ -43,5 +43,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000185440392829
 
 ## My Comments

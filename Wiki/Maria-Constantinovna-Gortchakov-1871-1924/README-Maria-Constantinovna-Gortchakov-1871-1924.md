@@ -37,6 +37,7 @@ Styled Altesse Sérénissime (Serene Highness).[1]
 ## Open questions
 
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
+* **Geni.** Geni gives her death as 25 May 1924, Paris; Ferrand gives 15 May. Geni also gives her a daughter by her second marriage, Tatiana Alexandrovna Briantchaninova.
 
 ## References
 
@@ -47,5 +48,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000013442125908
 
 ## My Comments

@@ -34,6 +34,7 @@
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
 * **Death.** No date is given.
 * **Mathilda or Melitina?** My master tree has a sister [Melitina Vladimirovna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Melitina-Vladimirovna-Kudasheva-Volkovitskaya-1858-unknown/README-Melitina-Vladimirovna-Kudasheva-Volkovitskaya-1858-unknown.md), born 1 May 1858, from Geni. Ferrand has Mathilda, born 1857, and no Melitina. Are they one person?
+* **Geni, checked 22 December 2026.** Geni has no Mathilda. It gives Vladimir Sergeyevich and Olga Horvat five children: Melitina, Sergei, Vladimir, Vsevolod and Maria. Ferrand gives the same five, with Mathilda where Geni has Melitina. That points to one woman under two names, but neither source says so.
 
 ## References
 

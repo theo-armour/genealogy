@@ -29,6 +29,7 @@
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
 * **Birth.** No date is given.
 * **Death.** No date is given.
+* **Geni.** Geni calls him Alexei Alexeevich Shan-Girey (Шан-Гирей), born 1861, and gives the couple a son of the same name.
 
 ## References
 
@@ -39,5 +40,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000038292005609
 
 ## My Comments

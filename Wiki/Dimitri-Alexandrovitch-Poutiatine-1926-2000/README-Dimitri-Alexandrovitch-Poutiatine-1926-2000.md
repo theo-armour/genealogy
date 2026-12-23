@@ -1,22 +1,24 @@
-# Dimitri Alexandrovitch Poutiatine
+# Dimitri Alexandrovitch Poutiatine (1926–2000)
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Dimitri-Alexandrovitch-Poutiatine-1926)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Dimitri-Alexandrovitch-Poutiatine-1926-2000)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. The death is Geni's. Nothing here has been checked against other sources yet.
 
-**Dimitri Alexandrovitch Poutiatine** (born 1926) is a son of [Alexandre Mikhailovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Mikhailovitch-Poutiatine-1897-1954/README-Alexandre-Mikhailovitch-Poutiatine-1897-1954.md) and [Maria Alexéievna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexeievna-Kudasheva-1901-1967/README-Maria-Alexeievna-Kudasheva-1901-1967.md) and the husband of [Irina Sirotinine](https://theo-armour.github.io/genealogy/#Wiki/Irina-Sirotinine-1925/README-Irina-Sirotinine-1925.md).
+**Dimitri Alexandrovitch Poutiatine** (1926–2000) was a son of [Alexandre Mikhailovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Mikhailovitch-Poutiatine-1897-1954/README-Alexandre-Mikhailovitch-Poutiatine-1897-1954.md) and [Maria Alexéievna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexeievna-Kudasheva-1901-1967/README-Maria-Alexeievna-Kudasheva-1901-1967.md) and the husband of [Irina Sirotinine](https://theo-armour.github.io/genealogy/#Wiki/Irina-Sirotinine-1925/README-Irina-Sirotinine-1925.md).
 
 | **Dimitri Alexandrovitch Poutiatine** | |
 | :--- | :--- |
 | **Title** | Prince |
 | **Born** | 25 July 1926, 17th arrondissement, Paris, France |
+| **Died** | 2000, Montreal ~ Geni |
 | **Parents** | [Alexandre Mikhailovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Mikhailovitch-Poutiatine-1897-1954/README-Alexandre-Mikhailovitch-Poutiatine-1897-1954.md) (1897–1954) and [Maria Alexéievna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexeievna-Kudasheva-1901-1967/README-Maria-Alexeievna-Kudasheva-1901-1967.md) (1901–1967) |
 | **Spouse** | [Irina Sirotinine](https://theo-armour.github.io/genealogy/#Wiki/Irina-Sirotinine-1925/README-Irina-Sirotinine-1925.md) (born 1925), married 10 August 1947, New York, USA |
-| **Siblings** | [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922/README-Maria-Alexandrovna-Poutiatine-1922.md) (born 1922)<br>[Alexis Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Poutiatine-1924-1945/README-Alexis-Alexandrovitch-Poutiatine-1924-1945.md) (1924–1945) |
+| **Siblings** | [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922-1983/README-Maria-Alexandrovna-Poutiatine-1922-1983.md) (1922–1983)<br>[Alexis Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Poutiatine-1924-1945/README-Alexis-Alexandrovitch-Poutiatine-1924-1945.md) (1924–1945) |
 
 ## Genealogy
 
 * Birth: 25 July 1926, 17th arrondissement, Paris, France. Ferrand gives 12/25.7.1926: 12 July Old Style, 25 July New Style.
+* Death: 2000, Montreal ~ Geni
 * Parents: [Alexandre Mikhailovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Mikhailovitch-Poutiatine-1897-1954/README-Alexandre-Mikhailovitch-Poutiatine-1897-1954.md) and [Maria Alexéievna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexeievna-Kudasheva-1901-1967/README-Maria-Alexeievna-Kudasheva-1901-1967.md)
 * Marriage: [Irina Sirotinine](https://theo-armour.github.io/genealogy/#Wiki/Irina-Sirotinine-1925/README-Irina-Sirotinine-1925.md) (born 1925), married 10 August 1947, New York, USA
 
@@ -30,6 +32,7 @@
 ## Open questions
 
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
+* **Death.** Ferrand gives no death for him. The one here, 2000, Montreal, is from the Geni profile of Дмитрий Александрович Путятин alone.
 
 ## References
 
@@ -40,5 +43,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000040926048987
 
 ## My Comments

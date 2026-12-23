@@ -30,6 +30,7 @@
 
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
 * **Death.** No date is given.
+* **Geni.** Geni gives his birth as 28 April 1860 and no children; Ferrand gives him a son, Alexandre.
 
 ## References
 
@@ -40,5 +41,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/4156386015460058537
 
 ## My Comments

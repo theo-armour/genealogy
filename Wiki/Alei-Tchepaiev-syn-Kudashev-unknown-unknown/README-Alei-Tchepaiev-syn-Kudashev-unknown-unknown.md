@@ -36,6 +36,7 @@ Converted to the Orthodox faith and was baptised Vassili. From the conversion th
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
 * **Birth.** No date is given.
 * **Death.** No date is given.
+* **Geni.** Geni calls him Vassili (Aleï) Chepaevich and gives his birth as 1668. It also lists a separate Vassili Chepaevich among his brothers, who may be the same man entered twice.
 
 ## References
 
@@ -47,5 +48,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/364528888470011006
 
 ## My Comments

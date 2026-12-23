@@ -12,7 +12,7 @@
 | **Born** | 7 July 1924, 17th arrondissement, Paris, France |
 | **Died** | 17 March 1945, Italy |
 | **Parents** | [Alexandre Mikhailovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Mikhailovitch-Poutiatine-1897-1954/README-Alexandre-Mikhailovitch-Poutiatine-1897-1954.md) (1897–1954) and [Maria Alexéievna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexeievna-Kudasheva-1901-1967/README-Maria-Alexeievna-Kudasheva-1901-1967.md) (1901–1967) |
-| **Siblings** | [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922/README-Maria-Alexandrovna-Poutiatine-1922.md) (born 1922)<br>[Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926/README-Dimitri-Alexandrovitch-Poutiatine-1926.md) (born 1926) |
+| **Siblings** | [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922-1983/README-Maria-Alexandrovna-Poutiatine-1922-1983.md) (1922–1983)<br>[Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926-2000/README-Dimitri-Alexandrovitch-Poutiatine-1926-2000.md) (1926–2000) |
 
 ## Genealogy
 
@@ -42,5 +42,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000117838041827
 
 ## My Comments

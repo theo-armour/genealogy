@@ -25,6 +25,7 @@
 * **Everything here.** It all comes from a descendant chart of Daniel Kudashev. Which records confirm it?
 * **Birth.** No date is given.
 * **Death.** No date is given.
+* **Geni.** Geni calls him Nikolai Spiridonovich Manvelov, born 1780.
 
 ## References
 
@@ -35,5 +36,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000016802974844
 
 ## My Comments

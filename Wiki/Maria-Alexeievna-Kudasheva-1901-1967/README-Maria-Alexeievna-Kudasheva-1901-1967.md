@@ -14,7 +14,7 @@
 | **Also written** | Maria Alexéievna Koudachev |
 | **Parents** | [Alexis Alexandrovitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Kudashev-1861-1901/README-Alexis-Alexandrovitch-Kudashev-1861-1901.md) (1861–1901) and [Maria Constantinovna Gortchakov](https://theo-armour.github.io/genealogy/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md) (1871–1924) |
 | **Spouse** | [Alexandre Mikhailovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Mikhailovitch-Poutiatine-1897-1954/README-Alexandre-Mikhailovitch-Poutiatine-1897-1954.md) (1897–1954), married 29 January 1922, 7th arrondissement, Paris, France |
-| **Children** | [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922/README-Maria-Alexandrovna-Poutiatine-1922.md) (born 1922)<br>[Alexis Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Poutiatine-1924-1945/README-Alexis-Alexandrovitch-Poutiatine-1924-1945.md) (1924–1945)<br>[Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926/README-Dimitri-Alexandrovitch-Poutiatine-1926.md) (born 1926) |
+| **Children** | [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922-1983/README-Maria-Alexandrovna-Poutiatine-1922-1983.md) (1922–1983)<br>[Alexis Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Poutiatine-1924-1945/README-Alexis-Alexandrovitch-Poutiatine-1924-1945.md) (1924–1945)<br>[Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926-2000/README-Dimitri-Alexandrovitch-Poutiatine-1926-2000.md) (1926–2000) |
 | **Siblings** | [Sophia Alexéievna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Sophia-Alexeievna-Kudasheva-1895-1968/README-Sophia-Alexeievna-Kudasheva-1895-1968.md) (1895–1968) |
 
 ## Genealogy
@@ -23,7 +23,7 @@
 * Death: 22 May 1967, Beirut, Lebanon
 * Parents: [Alexis Alexandrovitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Kudashev-1861-1901/README-Alexis-Alexandrovitch-Kudashev-1861-1901.md) and [Maria Constantinovna Gortchakov](https://theo-armour.github.io/genealogy/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md)
 * Marriage: [Alexandre Mikhailovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Mikhailovitch-Poutiatine-1897-1954/README-Alexandre-Mikhailovitch-Poutiatine-1897-1954.md) (1897–1954), married 29 January 1922, 7th arrondissement, Paris, France
-* Children with Alexandre Mikhailovitch Poutiatine: [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922/README-Maria-Alexandrovna-Poutiatine-1922.md), [Alexis Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Poutiatine-1924-1945/README-Alexis-Alexandrovitch-Poutiatine-1924-1945.md) and [Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926/README-Dimitri-Alexandrovitch-Poutiatine-1926.md)
+* Children with Alexandre Mikhailovitch Poutiatine: [Maria Alexandrovna Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexandrovna-Poutiatine-1922-1983/README-Maria-Alexandrovna-Poutiatine-1922-1983.md), [Alexis Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Poutiatine-1924-1945/README-Alexis-Alexandrovitch-Poutiatine-1924-1945.md) and [Dimitri Alexandrovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926-2000/README-Dimitri-Alexandrovitch-Poutiatine-1926-2000.md)
 
 ## Names and Spellings
 
@@ -37,6 +37,7 @@
 ## Open questions
 
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
+* **Geni.** Geni gives her death as 22 May 1969, Beirut; Ferrand gives 22 May 1967.
 
 ## References
 
@@ -47,5 +48,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000117654036888
 
 ## My Comments

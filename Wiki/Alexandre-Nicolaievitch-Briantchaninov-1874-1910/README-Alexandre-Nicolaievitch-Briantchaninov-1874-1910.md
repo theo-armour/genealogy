@@ -28,6 +28,7 @@
 ## Open questions
 
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
+* **Geni.** Geni gives his dates as 1871–1960; Ferrand gives 1874–1910. They cannot both be right.
 
 ## References
 
@@ -38,5 +39,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/4156499158930048606
 
 ## My Comments
