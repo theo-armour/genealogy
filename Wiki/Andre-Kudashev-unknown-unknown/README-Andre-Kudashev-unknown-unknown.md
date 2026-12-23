@@ -39,5 +39,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000229032533672 (profile I added on 22 December 2026, from Ferrand alone)
 
 ## My Comments

@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912)
 
-> 🚧 **Placeholder.** This page holds only what Geni records about her, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** This page holds only what Geni records about her, from the Geni export of August 2025. The Life section adds what her son Nikolai Berdyaev wrote about her. The dates are still Geni's alone.
 
 **Alexandra Sergeyevna Kudasheva Berdyaeva** (1838–1912) was a daughter of [Sergei Danilovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) and [Mathilde de Choiseul-Gouffier](https://theo-armour.github.io/genealogy/#Wiki/Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867/README-Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867.md), and a sister of [Vladimir Sergeyevich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Vladimir-Sergeyevich-Kudashev-1833-1871/README-Vladimir-Sergeyevich-Kudashev-1833-1871.md), Theo Armour's great-great-grandfather. That makes her Theo's great-great-great-aunt.[1]
 
@@ -27,22 +27,35 @@
 * Russian: Александра Сергеевна Кудашева
 * Modern transliteration: Alexandra Sergeyevna Kudasheva
 * Married name: Berdyaeva (Бердяева) ~ Geni
+* Alina Sergeyevna (Алина Сергеевна) ~ in most biographies of her son
 
 ## Life
 
+She was the mother of the philosopher Nikolai Alexandrovich Berdyaev (1874–1948). He does not give her first name in his autobiography, *Самопознание*, but he places her exactly: «Мать моя была рожденная княжна Кудашева» ("My mother was born Princess Kudasheva"). He says she was half French, that her mother, his grandmother, was a Countess Choiseul, and that his mother's own grandmother was a Princess Kudasheva born Princess Baratova, who became a nun after her husband's death.[2] Those are [Mathilde de Choiseul-Gouffier](https://theo-armour.github.io/genealogy/#Wiki/Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867/README-Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867.md) and [Yekaterina Sergeyevna Baratova](https://theo-armour.github.io/genealogy/#Wiki/Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847/README-Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847.md), so his mother was a daughter of Sergei Danilovich.
+
+Berdyaev remembers her as a beauty, more French than Russian. She had a French upbringing, lived in Paris when she was young, wrote her letters only in French and never learned to write Russian correctly. Though Orthodox by birth, she prayed all her life from her mother's French Catholic prayer book.[2]
+
+Which of Sergei Danilovich's daughters she was comes from elsewhere. Geni, as I read it on 22 December 2026, makes it Alexandra, with a husband Alexander Berdyaev and three sons, Sergei, Mikhail and Nicolas.[1] A 2021 Ukrinform article on Berdyaev names his mother as Alexandra Sergeyevna, born Princess Kudasheva, 1838–1912, daughter of Sergei Danilovich Kudashev (1795–1862) and Mathilde de Choiseul-Gouffier (1806–1867).[3] Biographies of Berdyaev usually call her Alina Sergeyevna.
+
+That makes Nikolai Berdyaev a first cousin of my great-grandfather [Sergei Vladimirovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md).
+
 ## Open questions
 
-* **Everything here.** It all comes from one Geni profile. Which records confirm it?
-* **Marriage.** Geni gives the married name Berdyaeva but not the husband.
-* Geni gives her married name as Berdyaev. Was she the mother of the philosopher Nikolai Berdyaev (1874–1948)? That needs a source before it goes in.
-* **Geni, checked 22 December 2026.** Her Geni profile now names a husband, Alexander Berdyaev (entered as Aleksander Bierdiajew), and three sons: Sergei, Mikhail and Nicolas Berdyaev (1874–1948, died 23 March 1948 at Clamart), https://www.geni.com/profile/index/6000000015778420025. Those are the philosopher's dates and place of death. It is still Geni alone; a biography of Berdyaev that names his mother would settle it.
+* **Records.** Apart from her son's memoir, the facts here come from one Geni profile. Which records confirm them?
+* **Her first name.** Alexandra on Geni and in Ukrinform, Alina in most biographies of her son. Berdyaev himself never names her.
+* **Her dates.** 1838–1912 rests on Geni; Ukrinform gives the same years but may have taken them from Geni.
+* **Her husband and sons.** Alexander Mikhailovich Berdyaev and the sons Sergei, Mikhail and Nikolai are from Geni, https://www.geni.com/profile/index/6000000015778420025, and from biographies of Nikolai, not yet from records.
 
 ## References
 
 1. Geni, profile of Alexandra Сергеевна Koudachev, https://www.geni.com/profile/index/6000000015778152134, as exported from Geni in August 2025. `GEDCOM-files/2025/2025-08-18-export-geni/export-BloodTree.ged`
+2. Николай Бердяев, *Самопознание (Опыт философской автобиографии)*, глава I, «Истоки и происхождение». First published in Paris in 1949. Read at https://www.vehi.net/berdyaev/samopoznanie/001.html on 22 December 2026. In Russian; the translations here are mine.
+3. Олександр Рудяченко, "Микола Бердяєв. Філософ, засуджений чотири рази", Укрінформ, 6 March 2021, https://www.ukrinform.ua/rubric-culture/3201921-mikola-berdaev-filosof-zasudzenij-cotiri-razi.html. It gives no sources for the family details.
 
 ## Links
 
 * Geni: https://www.geni.com/profile/index/6000000015778152134
+* Berdyaev's autobiography, chapter 1 (Russian): https://www.vehi.net/berdyaev/samopoznanie/001.html
+* Nikolai Berdyaev on Wikipedia: https://en.wikipedia.org/wiki/Nikolai_Berdyaev
 
 ## My Comments

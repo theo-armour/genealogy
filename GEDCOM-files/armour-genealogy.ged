@@ -492,7 +492,7 @@
 1 DEAT
 2 DATE FEB 1898
 2 PLAC Charleston, South Carolina, USA
-2 NOTE Two trees give 1 February 1898 at Charleston; Harvey says she died on her son's yacht in Cuban waters. Geni and MyHeritage give February 1893 in Illinois.
+2 NOTE Two trees give 1 February 1898 at Charleston; Harvey says she died on her son's yacht in Cuban waters. Geni and MyHeritage gave February 1893 in Illinois in 2025; by December 2026 Geni gave 1 February 1898.
 1 FAMS @F08@
 1 REFN geni:364408151370007582
 2 TYPE Geni
@@ -1511,7 +1511,7 @@
 1 DEAT
 2 DATE 1816
 2 PLAC Mala Vyska, Kherson Governorate, Russian Empire
-2 NOTE Reznik; place from Geni. VGD gives about 1840; Russian Wikipedia and two Ancestry trees give 1845.
+2 NOTE Reznik; place from Geni, which by December 2026 gave 15 December 1816. VGD gives about 1840; Russian Wikipedia and two Ancestry trees give 1845.
 1 OCCU Colonel
 1 FAMS @F22@
 1 FAMC @F45@
@@ -2015,32 +2015,34 @@
 2 SURN Armour
 1 SEX M
 1 BIRT
-2 DATE ABT 1885
+2 DATE 16 DEC 1884
+1 DEAT
+2 DATE 30 MAY 1893
 1 FAMC @F04@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:3967174753070039507
 2 TYPE Geni
-1 REFN George-Armour-1885-unknown
+1 REFN George-Armour-1884-1893
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/George-Armour-1885-unknown/README-George-Armour-1885-unknown.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/George-Armour-1884-1893/README-George-Armour-1884-1893.md
 0 @I65@ INDI
 1 NAME Paul /Armour/
 2 GIVN Paul
 2 SURN Armour
 1 SEX M
 1 BIRT
-2 DATE 1886
+2 DATE 4 JUL 1886
 1 DEAT
-2 DATE 1886
+2 DATE 23 JAN 1887
 1 FAMC @F04@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:3967179781160024413
 2 TYPE Geni
-1 REFN Paul-Armour-1886-1886
+1 REFN Paul-Armour-1886-1887
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Paul-Armour-1886-1886/README-Paul-Armour-1886-1886.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Paul-Armour-1886-1887/README-Paul-Armour-1886-1887.md
 0 @I66@ INDI
 1 NAME William /Armour/
 2 GIVN William
@@ -2066,26 +2068,26 @@
 2 SURN Armour
 1 SEX M
 1 BIRT
-2 DATE 1897
+2 DATE 27 AUG 1896
 1 DEAT
-2 DATE 1945
+2 DATE 9 DEC 1955
 1 FAMC @F04@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:364470185990002499
 2 TYPE Geni
-1 REFN Allison-Armour-1897-1945
+1 REFN Allison-Armour-1896-1955
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Allison-Armour-1897-1945/README-Allison-Armour-1897-1945.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Allison-Armour-1896-1955/README-Allison-Armour-1896-1955.md
 0 @I68@ INDI
 1 NAME Edmund /Armour/
 2 GIVN Edmund
 2 SURN Armour
 1 SEX M
 1 BIRT
-2 DATE 1899
+2 DATE 26 JUN 1899
 1 DEAT
-2 DATE 1912
+2 DATE 4 JUN 1912
 2 PLAC Concord, New Hampshire, USA
 1 FAMC @F04@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
@@ -2166,7 +2168,7 @@
 2 SURN Kudashev
 1 SEX M
 1 BIRT
-2 DATE 1826
+2 DATE 1 JUL 1826
 1 DEAT
 2 DATE 1862
 1 FAMC @F17@
@@ -2185,7 +2187,7 @@
 2 TYPE married
 1 SEX F
 1 BIRT
-2 DATE 1827
+2 DATE 2 OCT 1827
 1 DEAT
 2 DATE 2 APR 1901
 2 PLAC Paris, France
@@ -2546,40 +2548,50 @@
 2 GIVN Russell
 2 SURN Burrage
 1 SEX M
+1 BIRT
+2 DATE 18 DEC 1889
 1 FAMC @F06@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:364483408210003364
 2 TYPE Geni
-1 REFN Russell-Burrage-unknown-unknown
+1 REFN Russell-Burrage-1889-unknown
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Russell-Burrage-unknown-unknown/README-Russell-Burrage-unknown-unknown.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Russell-Burrage-1889-unknown/README-Russell-Burrage-1889-unknown.md
 0 @I96@ INDI
 1 NAME Bessie /Burrage/
 2 GIVN Bessie
 2 SURN Burrage
 1 SEX F
+1 BIRT
+2 DATE 12 JUL 1895
+1 DEAT
+2 DATE 25 DEC 1987
 1 FAMC @F06@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:364483533010003345
 2 TYPE Geni
-1 REFN Bessie-Burrage-unknown-unknown
+1 REFN Bessie-Burrage-1895-1987
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Bessie-Burrage-unknown-unknown/README-Bessie-Burrage-unknown-unknown.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Bessie-Burrage-1895-1987/README-Bessie-Burrage-1895-1987.md
 0 @I97@ INDI
 1 NAME Francis /Burrage/
 2 GIVN Francis
 2 SURN Burrage
 1 SEX M
+1 BIRT
+2 DATE 14 MAR 1888
+1 DEAT
+2 DATE 13 DEC 1911
 1 FAMC @F06@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:364483773790006992
 2 TYPE Geni
-1 REFN Francis-Burrage-unknown-unknown
+1 REFN Francis-Burrage-1888-1911
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Francis-Burrage-unknown-unknown/README-Francis-Burrage-unknown-unknown.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Francis-Burrage-1888-1911/README-Francis-Burrage-1888-1911.md
 0 @I98@ INDI
 1 NAME Cora Chamberlain /Burrage/
 2 GIVN Cora Chamberlain
@@ -3001,6 +3013,8 @@
 1 DEAT Y
 1 FAMC @F38@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000229032592692
+2 TYPE Geni
 1 REFN Alexandre-Kudashev-son-of-Egor-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3042,6 +3056,8 @@
 1 FAMC @F40@
 1 FAMS @F41@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000229032533672
+2 TYPE Geni
 1 REFN Andre-Kudashev-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3055,6 +3071,8 @@
 1 FAMC @F41@
 1 FAMS @F42@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000229033018913
+2 TYPE Geni
 1 REFN Feodor-Kudashev-son-of-Andre-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3067,6 +3085,8 @@
 1 DEAT Y
 1 FAMC @F42@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000229032786138
+2 TYPE Geni
 1 REFN Alexis-Kudashev-son-of-Feodor-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3079,6 +3099,8 @@
 1 DEAT Y
 1 FAMC @F42@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000229031970315
+2 TYPE Geni
 1 REFN Ossip-Kudashev-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3149,6 +3171,8 @@
 1 DEAT Y
 1 FAMC @F44@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000229031920782
+2 TYPE Geni
 1 REFN Alexandre-Kudashev-son-of-Ivan-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3176,6 +3200,8 @@
 1 DEAT Y
 1 FAMC @F44@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000229032439798
+2 TYPE Geni
 1 REFN Michel-Kudashev-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3210,6 +3236,8 @@
 1 FAMC @F22@
 1 FAMS @F47@
 1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN geni:6000000229031719832
+2 TYPE Geni
 1 REFN Elisabeth-Kudasheva-1787-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3221,6 +3249,8 @@
 1 DEAT Y
 1 FAMS @F47@
 1 NOTE Placeholder: facts from the descendant chart of Daniel Kudashev only, not yet checked.
+1 REFN geni:6000000229032786222
+2 TYPE Geni
 1 REFN Belsky-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3415,6 +3445,8 @@
 1 DEAT Y
 1 FAMC @F51@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000229033059888
+2 TYPE Geni
 1 REFN Alexandre-Kudashev-son-of-Alexandre-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3626,6 +3658,8 @@
 1 DEAT Y
 1 FAMS @F59@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 REFN geni:6000000226195787851
+2 TYPE Geni
 1 REFN Edward-Hunter-Blair-unknown-unknown
 2 TYPE Wiki
 1 SOUR @S1@
@@ -3913,15 +3947,20 @@
 2 GIVN Cynthia
 2 SURN Howe
 1 SEX F
-1 DEAT Y
+1 BIRT
+2 DATE 27 JUL 1923
+2 NOTE Geni only.
+1 DEAT
+2 DATE 1 JUL 2004
+2 NOTE Geni only.
 1 FAMS @F70@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
 1 REFN geni:364405226420007654
 2 TYPE Geni
-1 REFN Cynthia-Howe-unknown-unknown
+1 REFN Cynthia-Howe-1923-2004
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Cynthia-Howe-unknown-unknown/README-Cynthia-Howe-unknown-unknown.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Cynthia-Howe-1923-2004/README-Cynthia-Howe-1923-2004.md
 0 @I182@ INDI
 1 NAME Maria del Pilar /Robert/
 2 GIVN Maria del Pilar

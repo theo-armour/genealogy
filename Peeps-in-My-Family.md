@@ -204,6 +204,28 @@ How this upstart officer became involved with a Southern Belle remains a mystery
 * [Dictionary of American Naval Fighting Ships](https://www.history.navy.mil/content/history/nhhc/research/histories/ship-histories/danfs/s/shirk.html)
 
 
+## Nikolai Berdyaev ~ Paternal first cousin three times removed
+
+📖 [More about his mother, Alexandra Sergeyevna Kudasheva, in the family wiki →](https://theo-armour.github.io/genealogy/#Wiki/Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912/README-Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912.md)
+
+**1874 – 1948** | Russian religious philosopher
+
+Nikolai Alexandrovich Berdyaev was born near Kiev into a military and noble family and grew up in Kiev. A Marxist as a student, he was arrested and exiled to Vologda, then turned to religious philosophy and became one of the leading voices of the Russian religious renaissance before the Revolution. In 1922 the Soviet government expelled him with other intellectuals on the "philosophers' ship". He lived in Berlin and then at Clamart, outside Paris, where he edited the journal *Put'* (The Way) and wrote the books that made him known in the West as a philosopher of freedom, creativity and the person: *The Meaning of the Creative Act*, *The Destiny of Man*, *Slavery and Freedom* and *The Russian Idea*. He died at his desk in Clamart in 1948.
+
+He comes into the family through his mother, born Princess Kudasheva, a daughter of my great-great-great-grandparents Sergei Danilovich Kudashev and Mathilde de Choiseul-Gouffier. That makes him a first cousin of my great-grandfather Sergei Vladimirovich Kudashev. In his autobiography he writes that his mother was half French, more French than Russian, and that her grandmother, Princess Kudasheva born Princess Baratova, ended her life as a nun.
+
+### Personal Recollections
+
+I did not know he was a relative until December 2026, when a Geni profile and then his own autobiography showed that his mother was a Kudasheva.
+
+### Links & References
+
+* 📁 [Family wiki: Alexandra Sergeyevna Kudasheva Berdyaeva](https://theo-armour.github.io/genealogy/#Wiki/Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912/README-Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912.md) — his mother
+* <https://en.wikipedia.org/wiki/Nikolai_Berdyaev>
+* [Самопознание, chapter 1](https://www.vehi.net/berdyaev/samopoznanie/001.html) — his autobiography, in Russian, where he describes his mother's family
+* <https://www.geni.com/profile/index/6000000015778420025> — Geni
+
+
 ## Nikolay Danilovich Kudashev
 
 <img src="https://theo-armour.github.io/genealogy/Wiki/Nikolay-Danilovich-Kudashev-1784-1813/images/nikolay-kudashev.jpg" alt="Nikolay Danilovich Kudashev" width="300">

@@ -18,7 +18,7 @@ No portrait of her is held in this folder.
 
 * Geni: <https://www.geni.com/family-tree/index/364408151370007582>
 * Birth: 14 or 15 May 1826 ~ Scotland
-* Death: February 1898 (Geni and MyHeritage say February 1893; see Open questions)
+* Death: February 1898 (Geni and MyHeritage said February 1893 in 2025; by December 2026 Geni gave 1 February 1898; see Open questions)
 * Parents: William Allison and Barbara Wark
 * Partner: George Armour
 * Children: five, listed above
@@ -43,7 +43,7 @@ She died in February 1898. Daniel Harvey's history of the Argyle Settlement says
 ## Open questions
 
 * **Birthplace.** One tree gives "Milton, East Lothian, Lanarkshire", which is not a consistent place name. The Wikipedia article says Aberdeen. The Yale record connects her father with Millbank.[1]
-* **Date and place of death.** Geni and MyHeritage give February 1893 in Illinois.[5] The *Tribune* of 3 February 1898, the Charleston death records cited by two trees, and her husband's and sons' pages in this repository all give 1898.[1][2][3] Did she die at Charleston, on Allison's yacht in Cuban waters, or both, with the yacht at Charleston?[1]
+* **Date and place of death.** Geni and MyHeritage gave February 1893 in Illinois in 2025.[5] By December 2026 Geni had changed to 1 February 1898. The *Tribune* of 3 February 1898, the Charleston death records cited by two trees, and her husband's and sons' pages in this repository all give 1898.[1][2][3] Did she die at Charleston, on Allison's yacht in Cuban waters, or both, with the yacht at Charleston?[1]
 * **The Alma-Tadema portrait.** Where is it now?
 
 ## References

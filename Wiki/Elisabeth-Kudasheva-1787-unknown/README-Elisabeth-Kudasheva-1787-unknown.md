@@ -32,6 +32,7 @@
 
 * **Everything here.** It all comes from a descendant chart of Daniel Kudashev. Which records confirm it?
 * **Death.** No date is given.
+* **Geni.** Geni had no Elisabeth among Daniil's children until I added her. It has instead an Ekaterina Danilovna (1782–1842), wife of Vasily Ivanovich Korbe, whom the descendant chart does not show. Different name, year and husband, so I take them for two women, but neither source shows both.
 
 ## References
 
@@ -42,5 +43,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000229031719832 (profile I added on 22 December 2026, from this page's source alone)
 
 ## My Comments

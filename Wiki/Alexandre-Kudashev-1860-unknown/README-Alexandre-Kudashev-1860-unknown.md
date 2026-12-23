@@ -30,7 +30,7 @@
 
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
 * **Death.** No date is given.
-* **Geni.** Geni gives his birth as 28 April 1860 and no children; Ferrand gives him a son, Alexandre.
+* **Geni.** Geni gives his birth as 28 April 1860 and no children; Ferrand gives him a son, Alexandre. On 22 December 2026 I added that son to Geni, from Ferrand alone.
 
 ## References
 

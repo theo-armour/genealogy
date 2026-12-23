@@ -31,6 +31,7 @@
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
 * **Birth.** No date is given.
 * **Death.** No date is given.
+* **Geni.** Geni has an Edward Hunter-Blair, 6th Baronet (1858–1945), whose wife is a Farrer with a private profile. Ferrand names Gaspard's parents as Sir Edward Hunter Blair and Cecilia Dora Farrer, so this is very probably him. Geni does not yet show Gaspard as his son.
 
 ## References
 
@@ -41,5 +42,6 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 ## Links
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* Geni: https://www.geni.com/profile/index/6000000226195787851
 
 ## My Comments

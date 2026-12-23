@@ -10,7 +10,7 @@ No portrait of him is held in this folder.
 | :--- | :--- |
 | **Native name** | Князь Данило Иванович Кудашев |
 | **Born** | 1737 (Reznik; VGD)<br>1730, St. Petersburg (Geni, 2025)<br>1760, St. Petersburg (Russian Wikipedia; two Ancestry trees) |
-| **Died** | 1816 (Reznik), Mala Vyska, Kherson Governorate (Geni, 2025)<br>about 1840 (VGD)<br>1845 (Russian Wikipedia; two Ancestry trees) |
+| **Died** | 1816 (Reznik), Mala Vyska, Kherson Governorate (Geni, 2025); 15 December 1816 (Geni, 2026)<br>about 1840 (VGD)<br>1845 (Russian Wikipedia; two Ancestry trees) |
 | **Rank** | Colonel |
 | **Estates** | Beletskovka, Kremenchuk Uyezd, Poltava Governorate<br>Veselyi Kut, Chigirin Uyezd, Kiev Governorate (bought 1804) |
 | **Spouse** | Princess [Yekaterina Sergeyevna Baratova](https://theo-armour.github.io/genealogy/#Wiki/Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847/README-Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847.md) (1764–1847) |
@@ -21,7 +21,7 @@ No portrait of him is held in this folder.
 
 * Geni: <https://www.geni.com/family-tree/index/6000000002659953365>
 * Birth: 1737 (Reznik; VGD) ~ or 1730, St. Petersburg (Geni) ~ or 1760, St. Petersburg (Russian Wikipedia; Ancestry trees)
-* Death: 1816 (Reznik) ~ Mala Vyska, Yelisavetgrad Uyezd, Kherson Governorate (Geni) ~ or about 1840 (VGD) ~ or 1845 (Russian Wikipedia; Ancestry trees)
+* Death: 1816 (Reznik) ~ 15 December 1816 (Geni, 2026) ~ Mala Vyska, Yelisavetgrad Uyezd, Kherson Governorate (Geni) ~ or about 1840 (VGD) ~ or 1845 (Russian Wikipedia; Ancestry trees)
 * Father: Prince Ivan Vasilyevich Kudashev, born 1690 (Geni); or Prince Ivan Ivanovich Kudashev, born 1710 (one Ancestry tree)
 * Partner: Princess Yekaterina Sergeyevna Baratova
 * Children: six on Geni, seven according to VGD

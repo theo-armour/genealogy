@@ -58,7 +58,7 @@ The Ancestry trees give the same date of death, 17 April 1847, and the place as 
 
 * **Baratova or Baranova.** Every source found in this repository gives Baratova. Baranova appears only in earlier versions of wiki pages.[1][2]
 * **Her birth.** 17 June 1764 or 17 July 1762. Both give the 17th, so they may come from one original date.[4][5] 1764 is used for the folder name, since it has the most support.
-* **Her religious life.** Which convent she headed, and when she took vows. Geni gives no source.[5]
+* **Her religious life.** Which convent she headed, and when she took vows. Geni gives no source.[5] Her great-grandson, the philosopher Nikolai Berdyaev, confirms the heart of it: he writes that his mother's grandmother, Princess Kudasheva born Princess Baratova, became a true nun after her husband's death, and that he kept a large oil portrait of her in a nun's habit, with a very stern face, into the Soviet years.[6] Where is that portrait now?
 * **Her burial.** The Geni note says that Sergei gave the church to the monastery. This has not been checked.[5]
 * **Her father's place in the Baratov family.** Geni's note places Sergei Fyodorovich as a grandson of Grigory Alexandrovich Baratov, whose sons were lieutenants when the family's title was confirmed in 1839. A daughter of his could not have been born in 1762 or 1764, so the note has probably joined two men of the same name.[5]
 
@@ -73,6 +73,7 @@ The Ancestry trees give the same date of death, 17 April 1847, and the place as 
 3. "Prince Daniil Ivanovich Kudashev". Biography in this repository. [README-Daniil-Ivanovich-Kudashev-1737-1816.md](https://theo-armour.github.io/genealogy/#Wiki/Daniil-Ivanovich-Kudashev-1737-1816/README-Daniil-Ivanovich-Kudashev-1737-1816.md)
 4. Ancestry-based family trees, records for Princess Ekaterina Sergeevna Baratova (Baratoff): born 17 June 1764, Eastern Georgia; died 17 April 1847, "Lavra in Kiev in Krestosdvijenskii church". `GEDCOM-files/2025/2025-08-23-carley-armour-family-tree.ged`; `GEDCOM-files/2025/2025-08-28-matthew-family-tree.ged`
 5. Geni GEDCOM export, records for Ekaterina Sergeevna Baratoff / Baratova (geni:6000000002660071241); her father Сергей Фёдорович Бараташвилли (geni:6000000028727235840); and her siblings Мария Сергеевна (geni:6000000024481067054), Анна Сергеевна (geni:6000000024481475948), quoting Модзалевский, В. Л., *Малороссийский родословник*, vol. 2; Елизавета Сергеевна (geni:6000000024479178673) and Николай Сергеевич (geni:6000000066146365930) Баратовы. `GEDCOM-files/2025/2025-08-18-export-geni/export-BloodTree.ged`; also `GEDCOM-files/2025/2025-08-30-export-geni/export-Ancestors.ged`
+6. Николай Бердяев, *Самопознание (Опыт философской автобиографии)*, глава I, «Истоки и происхождение». First published in Paris in 1949. Read at https://www.vehi.net/berdyaev/samopoznanie/001.html on 22 December 2026. His mother, born Princess Kudasheva, was a daughter of Sergei Danilovich: see [Alexandra Sergeyevna Kudasheva Berdyaeva](https://theo-armour.github.io/genealogy/#Wiki/Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912/README-Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912.md).
 
 ## Further research
 

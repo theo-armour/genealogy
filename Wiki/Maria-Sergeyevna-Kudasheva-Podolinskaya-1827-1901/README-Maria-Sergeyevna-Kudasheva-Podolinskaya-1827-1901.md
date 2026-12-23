@@ -2,13 +2,13 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Maria-Sergeyevna-Kudasheva-Podolinskaya-1827-1901)
 
-> 🚧 **Placeholder.** This page holds only what Geni records about her, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** This page holds only what Geni records about her, from the Geni exports of August 2025 and December 2026. Nothing here has been checked against other sources yet.
 
 **Maria Sergeyevna Kudasheva Podolinskaya** (1827–1901) was a daughter of [Sergei Danilovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) and [Mathilde de Choiseul-Gouffier](https://theo-armour.github.io/genealogy/#Wiki/Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867/README-Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867.md), and a sister of [Vladimir Sergeyevich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Vladimir-Sergeyevich-Kudashev-1833-1871/README-Vladimir-Sergeyevich-Kudashev-1833-1871.md), Theo Armour's great-great-grandfather. That makes her Theo's great-great-great-aunt.[1]
 
 | **Maria Sergeyevna Kudasheva Podolinskaya** | |
 | :--- | :--- |
-| **Born** | 1827 |
+| **Born** | 2 October 1827 |
 | **Died** | 2 April 1901<br>Paris, France |
 | **Buried** | Kiev, Russian Empire |
 | **Parents** | [Sergei Danilovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) and [Mathilde de Choiseul-Gouffier](https://theo-armour.github.io/genealogy/#Wiki/Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867/README-Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867.md) |
@@ -17,7 +17,7 @@
 ## Genealogy
 
 * Geni: https://www.geni.com/profile/index/6000000015780965055
-* Birth: 1827
+* Birth: 2 OCT 1827
 * Death: 2 APR 1901 ~ Paris, Île-de-France, France
 * Burial: Kiev, Kyiv city, Ukraine
 * Parents: [Sergei Danilovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) and [Mathilde de Choiseul-Gouffier](https://theo-armour.github.io/genealogy/#Wiki/Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867/README-Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867.md)
@@ -38,10 +38,11 @@ Geni's About section links a record of her birth on 2 October 1827 on FamilySear
 
 * **Everything here.** It all comes from one Geni profile. Which records confirm it?
 * **Marriage.** Geni gives the married name Podolinskaya but not the husband.
+* **Dates.** These are Geni's as of December 2026. In August 2025 Geni gave only the year of birth, 1827.
 
 ## References
 
-1. Geni, profile of Maria Kudasheva, https://www.geni.com/profile/index/6000000015780965055, as exported from Geni in August 2025. `GEDCOM-files/2025/2025-08-18-export-geni/export-BloodTree.ged`
+1. Geni, profile of Maria Kudasheva, https://www.geni.com/profile/index/6000000015780965055, as exported from Geni in August 2025. `GEDCOM-files/2025/2025-08-18-export-geni/export-BloodTree.ged` Dates as in the Geni export of 22 December 2026, `GEDCOM-files/2026/2026-12-22-export-geni/export-BloodTree.ged`.
 
 ## Links
 

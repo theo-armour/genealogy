@@ -29,6 +29,7 @@ Of Sandhurst Lodge.[1]
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
 * **Birth.** No date is given.
 * **Death.** No date is given.
+* **Geni.** Geni has a wife of Edward Hunter-Blair, 6th Baronet, born Farrer, a daughter of William James Farrer and Anna-Maria. Her profile is private, so I could not confirm the name or link it.
 
 ## References
 
