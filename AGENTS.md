@@ -9,6 +9,7 @@ My family history: lineage, profiles of family members, source documents and exp
 ## Organization
 
 - [Wiki/](Wiki/) — one folder per person, named `Given-Names-Surname-BIRTH-DEATH` (e.g. `Albert-Cameron-Burrage-Sr-1859-1931`; living people have the birth year only, `1951`, with no trailing hyphen; a year that isn't known is written `unknown`, e.g. `1797-unknown`).
+- **The Kudashev side lives in the Koudacheff repo.** Since 2026-12-23 the pages of the Kudashevs and their relations (162 people) are in [koudacheff/koudacheff.github.io](https://koudacheff.github.io/#Wiki/README.md), local folder `koudacheff-github-io`. Each one keeps a placeholder here: its title, the viewer link and a link to the full page. Edit the full page there, not the placeholder. The placeholders keep the master tree's `REFN` and the viewer links working, so leave their folders in place. `Kudashev/documents` moved the same way.
 - [Armour/](Armour/), [Kudashev/](Kudashev/), [Burrage/](Burrage/), [Shirk/](Shirk/) — one folder per grandparent's birth surname.
 - [Peeps-in-My-Family.md](Peeps-in-My-Family.md) — notable people in the four families. The dated copies beside it are my backups; leave them alone.
 - [Online-Genealogy/](Online-Genealogy/) — Geni, Ancestry, MyHeritage and WikiTree notes.

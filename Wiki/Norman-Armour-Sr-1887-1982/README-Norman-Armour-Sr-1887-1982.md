@@ -6,14 +6,14 @@
 
 | `norman-armour.jpg` | Norman Armour (1887–1982). Head-and-shoulders studio photograph in a dark suit and patterned tie. The print is not dated. | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Norman_Armour.jpg), as recorded on the profile page[1] |
 
-**Norman Armour** (14 October 1887 – 27 September 1982) was an American career diplomat. He entered the diplomatic service in 1916, served at the American Embassy in Russia through the revolutions of 1917 and 1918, and was later Minister to Haiti and Canada, Ambassador to Chile, Argentina, Spain, Venezuela and Guatemala, and Assistant Secretary of State for Political Affairs.[2][3][4] In 1919 he married Princess Myra Koudacheff ([Maria Sergeyevna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md)).[4][7] He was Theo Armour's paternal grandfather.[1][13]
+**Norman Armour** (14 October 1887 – 27 September 1982) was an American career diplomat. He entered the diplomatic service in 1916, served at the American Embassy in Russia through the revolutions of 1917 and 1918, and was later Minister to Haiti and Canada, Ambassador to Chile, Argentina, Spain, Venezuela and Guatemala, and Assistant Secretary of State for Political Affairs.[2][3][4] In 1919 he married Princess Myra Koudacheff ([Maria Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md)).[4][7] He was Theo Armour's paternal grandfather.[1][13]
 
 | **Norman Armour Sr** | |
 | :--- | :--- |
 | **Born** | 14 October 1887<br>Brighton, England (see Open questions for the day) |
 | **Died** | 27 September 1982 (aged 94)<br>New York, New York |
 | **Occupation** | Diplomat (United States Foreign Service) |
-| **Spouse** | [Maria (Myra) Sergeyevna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md) (married 2 February 1919) |
+| **Spouse** | [Maria (Myra) Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md) (married 2 February 1919) |
 | **Children** | [Norman Armour Jr](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Jr-1920-1978/README-Norman-Armour-Jr-1920-1978.md) (1920–1978) |
 | **Parents** | [George Allison Armour](https://theo-armour.github.io/genealogy/#Wiki/George-Allison-Armour-1856-1936/README-George-Allison-Armour-1856-1936.md) (1856–1936)<br>[Harriette Cobb Foote](https://theo-armour.github.io/genealogy/#Wiki/Harriette-Cobb-Foote-Armour-1859-1924/README-Harriette-Cobb-Foote-Armour-1859-1924.md) (1859–1924) |
 
@@ -149,7 +149,7 @@ Points that family knowledge or family papers may settle. Each links to a confli
 9. Find a Grave, memorial 6443765, "Norman Armour", Princeton Cemetery, Princeton, Mercer County, New Jersey. <https://www.findagrave.com/memorial/6443765/norman-armour>
 10. Family-tree exports in this repository, records for Norman Armour: Geni (`GEDCOM-files/2025/2025-08-18-export-geni/export-BloodTree.ged`); MyHeritage (`2025-08-18-myheritage-armour.ged`); Ancestry (`2025-08-18-ancestry-armour-ferté/2025-08-18-armour-ferte.ged`); and two Ancestry- and FamilySearch-derived trees (`2025-08-23-carley-armour-family-tree.ged`, `2025-08-28-matthew-family-tree.ged`). The census and passenger records these trees cite have not been seen.
 11. Leitch, Alexander. "Lowrie, Walter, House". *A Princeton Companion*. Princeton University Press, 1978, p. 292 ff. Online text: <https://pr.princeton.edu/history/companion/lowrie_house.html>; also reproduced at <https://www.princetonianamuseum.org/artifact/77c68fae-369d-46c4-9d63-96b21361ffaf>
-12. "Princess Maria (Myra) Sergeyevna Kudasheva Armour". Biography in this repository. [README-Maria-Sergeyevna-Kudasheva-1896-1990.md](https://theo-armour.github.io/genealogy/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md)
+12. "Princess Maria (Myra) Sergeyevna Kudasheva Armour". Biography in this repository. [README-Maria-Sergeyevna-Kudasheva-1896-1990.md](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md)
 13. "Armour Read Me". `Armour/README-Armour.md` in this repository.
 14. "Milestones". *Time*, 5 May 1941. <https://time.com/archive/6786108/milestones-may-5-1941/>
 

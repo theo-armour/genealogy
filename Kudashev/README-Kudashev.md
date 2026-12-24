@@ -20,7 +20,7 @@ The Kudashevs were a princely family of Tatar origin.
 * [Nikolay Danilovich Kudashev](../Wiki/Nikolay-Danilovich-Kudashev-1784-1813/README-Nikolay-Danilovich-Kudashev-1784-1813.md) (1784–1813) ~ my 4x-great-uncle. A major general in the Napoleonic Wars, married to a daughter of Field Marshal Kutuzov. He died of wounds received at the Battle of Leipzig
 * [Sergei Danilovich Kudashev](../Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) (1795–1862) ~ my 3x-great-grandfather. Married Mathilde de Choiseul-Gouffier
 * [Vladimir Sergeyevich Kudashev](../Wiki/Vladimir-Sergeyevich-Kudashev-1833-1871/README-Vladimir-Sergeyevich-Kudashev-1833-1871.md) (1833–1871) ~ my 2x-great-grandfather. Married Olga Nikolaevna Horvath
-* [Sergei Vladimirovich Kudashev](../Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933) ~ my great-grandfather. Born in Kiev, died in Florence. His [painting collection](../Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/Koudacheff-Collection/koudacheff-collection.md) has its own folder
+* [Sergei Vladimirovich Kudashev](../Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933) ~ my great-grandfather. Born in Kiev, died in Florence. His [painting collection](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/Koudacheff-Collection/koudacheff-collection.md) has its own folder
 
 Two first cousins of my great-grandfather Sergei, both grandsons of Sergei Danilovich, also have pages:
 
@@ -37,7 +37,7 @@ A Baltic German family. In Russian the name is Нирод ~ Nirod.
 * [Fyodor Maximilianovich von Nieroth](../Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md) (1871–1952) ~ Vera's brother, my great-great-uncle. A major general in the Imperial Russian Army. He died in Amblainville, France
 * [Vera Maximilianovna](../Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md) (1874–1920) ~ my great-grandmother. Born in Saint Petersburg, died in Paris
 
-![Princess Vera Kudasheva](../Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/images/vera-kudasheva.jpg)
+![Princess Vera Kudasheva](https://koudacheff.github.io/Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/images/vera-kudasheva.jpg)
 
 More on the family's origins is in [Neroths.md](Neroths.md).
 
@@ -66,8 +66,10 @@ Anastasia's brothers:
 ## In this folder
 
 * [kudashev-lineage-chart.html](kudashev-lineage-chart.html) ~ chart of Granny's ancestors, with portraits and dates
-* [souvenirs-de-russie/](../Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/README.md) ~ [Princess Paley](../Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md)'s memoir, French and English
+* [souvenirs-de-russie/](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/README.md) ~ [Princess Paley](../Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md)'s memoir, French and English
 * [The Kudashev-von Nieroth Family.jpg](<The Kudashev-von Nieroth Family.jpg>) ~ family chart
 * [Neroths.md](Neroths.md) and [Trepov.md](Trepov.md) ~ notes on the related families
 * [kudashev-research-notes.md](kudashev-research-notes.md) ~ working links and loose ends
-* [documents/2023-03-27-calabuchov-emails/](documents/2023-03-27-calabuchov-emails/README-2023-calabuchov-emails.md) ~ 2023 emails from Juri Calabuchov about Granny's friend Olga von Reutern, with newspaper clippings and translations
+* [documents/tomazov-grafy-nirody-nieroth.pdf](https://koudacheff.github.io/documents/tomazov-grafy-nirody-nieroth.pdf) ~ V. V. Tomazov's genealogy of the Counts Nirod (von Nieroth), *Графы Нироды*, in Russian. A copy of the [archived original](https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf), saved 23 December 2026. The source for the Trepov and Nieroth research notes of that day
+* [documents/tomazov-grafy-nirody-nieroth-guide.md](https://koudacheff.github.io/#documents/tomazov-grafy-nirody-nieroth-guide.md) ~ an English guide to it: how to read the entries, what it says about Maximilian, Mikhail and the two Trepov sisters, with page numbers, and where it differs from the Wiki. A guide, not a translation
+* [documents/2023-03-27-calabuchov-emails/](https://koudacheff.github.io/#documents/2023-03-27-calabuchov-emails/README-2023-calabuchov-emails.md) ~ 2023 emails from Juri Calabuchov about Granny's friend Olga von Reutern, with newspaper clippings and translations

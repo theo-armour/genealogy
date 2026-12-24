@@ -32,7 +32,7 @@
 
 ## References
 
-1. Jacques Ferrand, *Les familles princières de l'ancien Empire de Russie*, 2ème édition: Koudachev (Paris, 1997, first edition), Filiation 2, p. 7. Read in "The Koudachev Family", Revision 1.0, 11 September 2000, a scan of the chapter, left in French: [koudachev-geneology.pdf](https://theo-armour.github.io/genealogy/Kudashev/documents/koudachev-geneology.pdf). Page numbers are those of the PDF.
+1. Jacques Ferrand, *Les familles princières de l'ancien Empire de Russie*, 2ème édition: Koudachev (Paris, 1997, first edition), Filiation 2, p. 7. Read in "The Koudachev Family", Revision 1.0, 11 September 2000, a scan of the chapter, left in French: [koudachev-geneology.pdf](https://koudacheff.github.io/documents/koudachev-geneology.pdf). Page numbers are those of the PDF.
 
 All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 

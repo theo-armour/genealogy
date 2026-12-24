@@ -21,7 +21,7 @@ When a biography is added, add the person to the tree with this line, and give t
 
 ## Kudashev tree from Ferrand
 
-* [kudashev-ferrand.ged](kudashev-ferrand.ged) ~ GEDCOM 5.5.1, UTF-8 ~ 134 people and 67 families, from two documents only: Jacques Ferrand's chapter on the family ([koudachev-geneology.pdf](../Kudashev/documents/koudachev-geneology.pdf)) and the [descendant chart of Daniel Kudashev](../Kudashev/images/Arbre%20de%20descendance%20D.%20Kudashev%2012.08.10-cropped.png) ~ made for importing to Geni, Ancestry or MyHeritage ~ every person and family cites its page ~ the 32 people who are also in my master tree have its names, dates and places, each marked with a note; where it disagrees with the documents (five people), its record comes first and the document's follows ~ living people included, with the dates Ferrand gives ~ made 22 December 2026
+* [kudashev-ferrand.ged](kudashev-ferrand.ged) ~ GEDCOM 5.5.1, UTF-8 ~ 134 people and 67 families, from two documents only: Jacques Ferrand's chapter on the family ([koudachev-geneology.pdf](https://koudacheff.github.io/documents/koudachev-geneology.pdf)) and the [descendant chart of Daniel Kudashev](../Kudashev/images/Arbre%20de%20descendance%20D.%20Kudashev%2012.08.10-cropped.png) ~ made for importing to Geni, Ancestry or MyHeritage ~ every person and family cites its page ~ the 32 people who are also in my master tree have its names, dates and places, each marked with a note; where it disagrees with the documents (five people), its record comes first and the document's follows ~ living people included, with the dates Ferrand gives ~ made 22 December 2026
 
 ## Start here
 
