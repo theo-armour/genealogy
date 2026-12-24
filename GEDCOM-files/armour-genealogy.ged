@@ -633,6 +633,7 @@
 1 BURI
 2 PLAC Vydubychi Monastery, Kiev
 1 FAMS @F11@
+1 FAMC @F99@
 1 REFN geni:6000000018118609628
 2 TYPE Geni
 1 REFN Maximilian-Carl-Benedict-von-Nieroth-1846-1914
@@ -2281,6 +2282,49 @@
 1 NOTE Birth date Old Style (15 November New Style). Married Richard W. Byrd (1899-1975), United States consul, in Calcutta in 1940. From Tomazov's genealogy of the Counts Nirod (https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf). Web research of 23 December 2026, not checked against records.
 1 SOUR @S1@
 2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md
+0 @I254@ INDI
+1 NAME Gustav Reinhold Johann /von Nieroth/
+2 GIVN Gustav Reinhold Johann
+2 SURN von Nieroth
+2 NPFX Count
+1 NAME Евстафий Евстафьевич /Нирод/
+2 TYPE aka
+1 SEX M
+1 BIRT
+2 DATE 13 JUL 1799
+2 PLAC Echmes, Estland, Russian Empire
+1 DEAT
+2 DATE JAN 1881
+2 PLAC St. Petersburg, Russian Empire
+2 NOTE Tomazov and Russian Wikipedia: January 1881. Baltic biographical lexicon and Amburger database: 3 January 1871.
+1 BURI
+2 PLAC Kazan cemetery, Tsarskoye Selo
+1 FAMS @F99@
+1 REFN Gustav-Reinhold-Johann-von-Nieroth-1799-1881
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE /Gustav-Reinhold-Johann-von-Nieroth-1799-1881/README-Gustav-Reinhold-Johann-von-Nieroth-1799-1881.md
+0 @I255@ INDI
+1 NAME Pauline Dorothea Elisabeth /von Stenger/
+2 GIVN Pauline Dorothea Elisabeth
+2 SURN von Stenger
+1 NAME Паулина Фёдоровна /Штенгер/
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 1816
+2 PLAC Reval, Estland, Russian Empire
+2 NOTE Other sources: 1817 or 1818; Amburger database: 15 November 1818.
+1 DEAT
+2 DATE 29 SEP 1880
+2 PLAC St. Petersburg, Russian Empire
+1 BURI
+2 PLAC Kazan cemetery, Tsarskoye Selo
+1 FAMS @F99@
+1 REFN Pauline-Dorothea-Elisabeth-von-Stenger-1816-1880
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE /Pauline-Dorothea-Elisabeth-von-Stenger-1816-1880/README-Pauline-Dorothea-Elisabeth-von-Stenger-1816-1880.md
 0 @F01@ FAM
 1 HUSB @I02@
 1 WIFE @I03@
@@ -5283,4 +5327,11 @@
 2 DATE 1897
 2 PLAC St. Petersburg, Russian Empire
 2 NOTE Tomazov gives 1897; Russian Wikipedia 1898.
+0 @F99@ FAM
+1 HUSB @I254@
+1 WIFE @I255@
+1 CHIL @I27@
+1 MARR
+2 DATE 7 AUG 1835
+2 PLAC Gatchina, Russian Empire
 0 TRLR
