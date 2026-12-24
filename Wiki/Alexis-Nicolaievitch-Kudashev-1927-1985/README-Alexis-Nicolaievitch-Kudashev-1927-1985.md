@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Alexis-Nicolaievitch-Kudashev-1927-1985)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. The death is Geni's. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. The death is Geni's. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Alexis Nicolaiévitch Kudashev** (1927–1985) was a son of [Nicolas Vsevolodovitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Nicolas-Vsevolodovitch-Kudashev-1903-1978/README-Nicolas-Vsevolodovitch-Kudashev-1903-1978.md) and [Tamara Sergueievna Politansky](https://theo-armour.github.io/genealogy/#Wiki/Tamara-Sergueievna-Politansky-1903-1928/README-Tamara-Sergueievna-Politansky-1903-1928.md) and the husband of [Ludmila Seraphimovna Bohensky](https://theo-armour.github.io/genealogy/#Wiki/Ludmila-Seraphimovna-Bohensky-1928/README-Ludmila-Seraphimovna-Bohensky-1928.md).
 

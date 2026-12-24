@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Maria-Alexeievna-Kudasheva-1901-1967)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Maria Alexéievna Kudasheva** (1901–1967) was a daughter of [Alexis Alexandrovitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Kudashev-1861-1901/README-Alexis-Alexandrovitch-Kudashev-1861-1901.md) and [Maria Constantinovna Gortchakov](https://theo-armour.github.io/genealogy/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md) and the wife of [Alexandre Mikhailovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Mikhailovitch-Poutiatine-1897-1954/README-Alexandre-Mikhailovitch-Poutiatine-1897-1954.md).
 

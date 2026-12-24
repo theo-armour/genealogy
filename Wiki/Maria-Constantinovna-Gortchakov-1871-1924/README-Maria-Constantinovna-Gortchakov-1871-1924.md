@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Maria-Constantinovna-Gortchakov-1871-1924)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Maria Constantinovna Gortchakov** (1871–1924) was a daughter of [Constantin Alexandrovitch Gortchakov](https://theo-armour.github.io/genealogy/#Wiki/Constantin-Alexandrovitch-Gortchakov-unknown-unknown/README-Constantin-Alexandrovitch-Gortchakov-unknown-unknown.md) and [Maria Mikhailovna Sturdza](https://theo-armour.github.io/genealogy/#Wiki/Maria-Mikhailovna-Sturdza-unknown-unknown/README-Maria-Mikhailovna-Sturdza-unknown-unknown.md) and the wife of [Alexis Alexandrovitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Kudashev-1861-1901/README-Alexis-Alexandrovitch-Kudashev-1861-1901.md) and [Alexandre Nicolaiévitch Briantchaninov](https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Nicolaievitch-Briantchaninov-1874-1910/README-Alexandre-Nicolaievitch-Briantchaninov-1874-1910.md).
 

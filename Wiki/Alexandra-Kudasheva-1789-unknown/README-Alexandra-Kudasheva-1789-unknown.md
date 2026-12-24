@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Alexandra-Kudasheva-1789-unknown)
 
-> 🚧 **Placeholder.** This page holds only what a descendant chart of Daniel Kudashev records about her. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what a descendant chart of Daniel Kudashev records about her. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Alexandra Kudasheva** (1789–?) was a daughter of [Daniil Ivanovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Daniil-Ivanovich-Kudashev-1737-1816/README-Daniil-Ivanovich-Kudashev-1737-1816.md) and [Yekaterina Sergeyevna Baratova](https://theo-armour.github.io/genealogy/#Wiki/Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847/README-Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847.md) and the wife of [Nicolas Manveloff](https://theo-armour.github.io/genealogy/#Wiki/Nicolas-Manveloff-unknown-unknown/README-Nicolas-Manveloff-unknown-unknown.md).
 

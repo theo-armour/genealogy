@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Robert-Cathcart-Kemble-Lambert-1874-1950)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Robert Cathcart Kemble Lambert** (1874–1950) was a son of [Robert Carr Lambert](https://theo-armour.github.io/genealogy/#Wiki/Robert-Carr-Lambert-unknown-unknown/README-Robert-Carr-Lambert-unknown-unknown.md) and [Mary Mabel Hamilton](https://theo-armour.github.io/genealogy/#Wiki/Mary-Mabel-Hamilton-unknown-unknown/README-Mary-Mabel-Hamilton-unknown-unknown.md) and the husband of [Sophia Alexéievna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Sophia-Alexeievna-Kudasheva-1895-1968/README-Sophia-Alexeievna-Kudasheva-1895-1968.md).
 

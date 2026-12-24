@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Dimitri-Alexandrovitch-Poutiatine-1926-2000)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. The death is Geni's. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. The death is Geni's. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Dimitri Alexandrovitch Poutiatine** (1926–2000) was a son of [Alexandre Mikhailovitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Alexandre-Mikhailovitch-Poutiatine-1897-1954/README-Alexandre-Mikhailovitch-Poutiatine-1897-1954.md) and [Maria Alexéievna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexeievna-Kudasheva-1901-1967/README-Maria-Alexeievna-Kudasheva-1901-1967.md) and the husband of [Irina Sirotinine](https://theo-armour.github.io/genealogy/#Wiki/Irina-Sirotinine-1925/README-Irina-Sirotinine-1925.md).
 

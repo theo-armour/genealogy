@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920)
 
-> 🚧 **Placeholder.** This page holds only what Geni records about her, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Geni records about her, from the Geni export of August 2025. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Yelizaveta Fyodorovna Trepova Mosolova** (1858–1920) was a daughter of [Fyodor Fyodorovich Trepov](https://theo-armour.github.io/genealogy/#Wiki/Fyodor-Fyodorovich-Trepov-1809-1889/README-Fyodor-Fyodorovich-Trepov-1809-1889.md) and [Vera Vasilyevna Lukashevich](https://theo-armour.github.io/genealogy/#Wiki/Vera-Vasilyevna-Lukashevich-Trepova-1821-1866/README-Vera-Vasilyevna-Lukashevich-Trepova-1821-1866.md), and a sister of [Anastasia Fyodorovna Trepova](https://theo-armour.github.io/genealogy/#Wiki/Anastasia-Fyodorovna-Trepova-1849-1940/README-Anastasia-Fyodorovna-Trepova-1849-1940.md), Theo Armour's great-great-grandmother. That makes her Theo's great-great-great-aunt.[1]
 

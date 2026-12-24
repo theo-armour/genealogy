@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Anna-Elisseievna-Kotchanovsky-1877-unknown)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Anna Elisséievna Kotchanovsky** (1877–?) was a daughter of [Elisseï Vassiliévitch Kotchanovsky](https://theo-armour.github.io/genealogy/#Wiki/Elissei-Vassilievitch-Kotchanovsky-unknown-unknown/README-Elissei-Vassilievitch-Kotchanovsky-unknown-unknown.md) and [Anna Pétrovna Chetkov](https://theo-armour.github.io/genealogy/#Wiki/Anna-Petrovna-Chetkov-unknown-unknown/README-Anna-Petrovna-Chetkov-unknown-unknown.md) and the wife of [Wladimir Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Wladimir-Nicolaievitch-Kudashev-1865-1945/README-Wladimir-Nicolaievitch-Kudashev-1865-1945.md).
 

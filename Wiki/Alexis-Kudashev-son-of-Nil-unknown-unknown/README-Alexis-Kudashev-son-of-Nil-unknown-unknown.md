@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Alexis-Kudashev-son-of-Nil-unknown-unknown)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Alexis Kudashev** was a son of [Nil Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Nil-Kudashev-unknown-unknown/README-Nil-Kudashev-unknown-unknown.md).
 

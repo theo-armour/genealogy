@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Catherine-Golenitscheff-Koutouzof-1787-1826)
 
-> 🚧 **Placeholder.** This page holds only what a descendant chart of Daniel Kudashev records about her. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what a descendant chart of Daniel Kudashev records about her. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Catherine Golenitscheff-Koutouzof** (1787–1826) was the wife of [Nikolay Danilovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Nikolay-Danilovich-Kudashev-1784-1813/README-Nikolay-Danilovich-Kudashev-1784-1813.md).
 

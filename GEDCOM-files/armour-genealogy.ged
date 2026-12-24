@@ -1760,6 +1760,122 @@
 2 TYPE Wiki
 1 SOUR @S1@
 2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Meredyth-Whitehouse-1891-1916/README-Meredyth-Whitehouse-1891-1916.md
+0 @I213@ INDI
+1 NAME Vladimir Ildefonsovich /Volkovitsky/
+2 GIVN Vladimir Ildefonsovich
+2 SURN Volkovitsky
+1 SEX M
+1 BIRT
+2 DATE 1852
+1 DEAT
+2 DATE 1909
+1 OCCU Lieutenant general, Russian army
+1 NOTE Husband of Matilda Vladimirovna Kudasheva. Son of Ildefons Mikhailovich Volkovitsky and Alexandra Mikhailovna Studenova. From the memoir of Pyotr Volkovitsky (https://7iskusstv.com/2016/Nomer5/Volkovicky1.php), not checked against records.
+1 FAMS @F87@
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md
+0 @I214@ INDI
+1 NAME Vladimir Vladimirovich /Volkovitsky/
+2 GIVN Vladimir Vladimirovich
+2 SURN Volkovitsky
+1 SEX M
+1 BIRT
+2 DATE 1881
+1 DEAT
+2 DATE AFT 1939
+2 NOTE Missing in 1939 when the Red Army entered eastern Poland; his widow Sofia opened a court case in 1947 to have him declared dead.
+1 OCCU Lieutenant colonel by 1917; from 1923 commander of the 2nd Uhlan Regiment, Suwalki, Poland
+1 NOTE Wife Sofia, daughter Zoya. From the memoir of Pyotr Volkovitsky (https://7iskusstv.com/2016/Nomer5/Volkovicky1.php), not checked against records.
+1 FAMC @F87@
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md
+0 @I215@ INDI
+1 NAME Alexei Vladimirovich /Volkovitsky/
+2 GIVN Alexei Vladimirovich
+2 SURN Volkovitsky
+1 SEX M
+1 DEAT Y
+2 NOTE Died in the Civil War.
+1 NOTE From the memoir of Pyotr Volkovitsky (https://7iskusstv.com/2016/Nomer5/Volkovicky1.php), not checked against records.
+1 FAMC @F87@
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md
+0 @I216@ INDI
+1 NAME Mstislav Vladimirovich /Volkovitsky/
+2 GIVN Mstislav Vladimirovich
+2 SURN Volkovitsky
+1 SEX M
+1 DEAT Y
+2 NOTE Died in the Civil War.
+1 NOTE From the memoir of Pyotr Volkovitsky (https://7iskusstv.com/2016/Nomer5/Volkovicky1.php), not checked against records.
+1 FAMC @F87@
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md
+0 @I217@ INDI
+1 NAME Svyatoslav Vladimirovich /Volkovitsky/
+2 GIVN Svyatoslav Vladimirovich
+2 SURN Volkovitsky
+1 SEX M
+1 DEAT
+2 PLAC near Kiev
+2 NOTE Died in the Civil War, on his way to the Volunteer Army.
+1 OCCU Rittmeister (rotmistr)
+1 NOTE From the memoir of Pyotr Volkovitsky (https://7iskusstv.com/2016/Nomer5/Volkovicky1.php), not checked against records.
+1 FAMC @F87@
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md
+0 @I218@ INDI
+1 NAME Alexandra Vladimirovna /Volkovitskaya/
+2 GIVN Alexandra Vladimirovna
+2 SURN Volkovitskaya
+1 SEX F
+1 DEAT Y
+1 EDUC Smolny Institute, graduated
+1 NOTE Married Pyotr Avgustovich Gelvikh; one daughter, Kiriena. From the memoir of Pyotr Volkovitsky (https://7iskusstv.com/2016/Nomer5/Volkovicky1.php), not checked against records.
+1 FAMC @F87@
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md
+0 @I219@ INDI
+1 NAME Oleg Vladimirovich /Volkovitsky/
+2 GIVN Oleg Vladimirovich
+2 SURN Volkovitsky
+1 SEX M
+1 BIRT
+2 DATE 1895
+1 DEAT
+2 DATE BET 1920 AND 1929
+2 PLAC Turkestan
+2 NOTE In the 1920s in Turkestan, by his sister Olga's account.
+1 EDUC Page Corps
+1 NOTE From the memoir of Pyotr Volkovitsky (https://7iskusstv.com/2016/Nomer5/Volkovicky1.php), not checked against records.
+1 FAMC @F87@
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md
+0 @I220@ INDI
+1 NAME Olga Vladimirovna /Volkovitskaya/
+2 GIVN Olga Vladimirovna
+2 SURN Volkovitskaya
+1 SEX F
+1 BIRT
+2 DATE ABT 1897
+2 PLAC Warsaw, Russian Empire
+2 NOTE Her papers said 1899; her grandson thinks 1897 more likely.
+1 DEAT Y
+1 EDUC Smolny Institute, until it was closed in 1917
+1 NOTE Seventh of the eight children; grandmother of the memoir's author. From the memoir of Pyotr Volkovitsky (https://7iskusstv.com/2016/Nomer5/Volkovicky1.php), not checked against records.
+1 FAMC @F87@
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md
+0 @I221@ INDI
+1 NAME Militina Vladimirovna /Volkovitskaya/
+2 GIVN Militina Vladimirovna
+2 SURN Volkovitskaya
+1 SEX F
+1 DEAT Y
+1 NOTE The youngest child; lived in Warsaw with her mother. From the memoir of Pyotr Volkovitsky (https://7iskusstv.com/2016/Nomer5/Volkovicky1.php), not checked against records.
+1 FAMC @F87@
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md
 0 @F01@ FAM
 1 HUSB @I02@
 1 WIFE @I03@
@@ -2116,6 +2232,7 @@
 2 PLAC Warsaw, Poland
 2 NOTE From the memoir of her great-grandson Pyotr Volkovitsky (https://7iskusstv.com/2016/Nomer5/Volkovicky1.php).
 1 FAMC @F10@
+1 FAMS @F87@
 1 NOTE Placeholder: Ferrand's Mathilda and Geni's Melitina, merged as one woman on 23 December 2026. Married Vladimir Ildefonsovich Volkovitsky (1852-1909) in 1880; eight children. Not yet checked against records.
 1 REFN geni:6000000092447109241
 2 TYPE Geni
@@ -4666,4 +4783,18 @@
 1 HUSB @I208@
 1 WIFE @I209@
 1 CHIL @I212@
+0 @F87@ FAM
+1 HUSB @I213@
+1 WIFE @I69@
+1 CHIL @I214@
+1 CHIL @I215@
+1 CHIL @I216@
+1 CHIL @I217@
+1 CHIL @I218@
+1 CHIL @I219@
+1 CHIL @I220@
+1 CHIL @I221@
+1 MARR
+2 DATE 1880
+1 NOTE Children in the order the memoir gives. From the memoir of Pyotr Volkovitsky (https://7iskusstv.com/2016/Nomer5/Volkovicky1.php), not checked against records.
 0 TRLR

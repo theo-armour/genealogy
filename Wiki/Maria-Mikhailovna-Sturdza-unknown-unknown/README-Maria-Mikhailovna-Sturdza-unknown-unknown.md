@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Maria-Mikhailovna-Sturdza-unknown-unknown)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Maria Mikhailovna Sturdza** was the wife of [Constantin Alexandrovitch Gortchakov](https://theo-armour.github.io/genealogy/#Wiki/Constantin-Alexandrovitch-Gortchakov-unknown-unknown/README-Constantin-Alexandrovitch-Gortchakov-unknown-unknown.md).
 

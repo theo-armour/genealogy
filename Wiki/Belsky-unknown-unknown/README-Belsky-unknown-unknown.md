@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Belsky-unknown-unknown)
 
-> 🚧 **Placeholder.** This page holds only what a descendant chart of Daniel Kudashev records about him. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what a descendant chart of Daniel Kudashev records about him. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Belsky** was the husband of [Elisabeth Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Elisabeth-Kudasheva-1787-unknown/README-Elisabeth-Kudasheva-1787-unknown.md).
 

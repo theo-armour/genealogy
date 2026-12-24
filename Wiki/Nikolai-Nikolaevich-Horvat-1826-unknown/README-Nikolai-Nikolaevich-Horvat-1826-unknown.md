@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Nikolai-Nikolaevich-Horvat-1826-unknown)
 
-> 🚧 **Placeholder.** This page holds only what Geni records about him, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Geni records about him, from the Geni export of August 2025. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Nikolai Nikolaevich Horvat** (1826–?) was a son of [Nikolai Antonovich Horvat](https://theo-armour.github.io/genealogy/#Wiki/Nikolai-Antonovich-Horvat-1797-unknown/README-Nikolai-Antonovich-Horvat-1797-unknown.md) and [Lubov Alexandrovna Pishchevich](https://theo-armour.github.io/genealogy/#Wiki/Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849/README-Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849.md), and a brother of [Olga Nikolaevna Horvat](https://theo-armour.github.io/genealogy/#Wiki/Olga-Nikolaevna-Kudasheva-1840-1907/README-Olga-Nikolaevna-Kudasheva-1840-1907.md), Theo Armour's great-great-grandmother. That makes him Theo's great-great-great-uncle.[1]
 

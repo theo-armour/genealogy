@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Feodor-Kudashev-son-of-Andre-unknown-unknown)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Féodor Kudashev** was a son of [André Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Andre-Kudashev-unknown-unknown/README-Andre-Kudashev-unknown-unknown.md).
 

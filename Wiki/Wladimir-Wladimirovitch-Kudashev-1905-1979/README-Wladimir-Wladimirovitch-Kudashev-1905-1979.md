@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Wladimir-Wladimirovitch-Kudashev-1905-1979)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Wladimir Wladimirovitch Kudashev** (1905–1979) was a son of [Wladimir Nicolaiévitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Wladimir-Nicolaievitch-Kudashev-1865-1945/README-Wladimir-Nicolaievitch-Kudashev-1865-1945.md) and [Anna Elisséievna Kotchanovsky](https://theo-armour.github.io/genealogy/#Wiki/Anna-Elisseievna-Kotchanovsky-1877-unknown/README-Anna-Elisseievna-Kotchanovsky-1877-unknown.md) and the husband of [Ruth Julia von Elert](https://theo-armour.github.io/genealogy/#Wiki/Ruth-Julia-von-Elert-1896-1945/README-Ruth-Julia-von-Elert-1896-1945.md) and [Maria Gisela Rupp](https://theo-armour.github.io/genealogy/#Wiki/Maria-Gisela-Rupp-1925/README-Maria-Gisela-Rupp-1925.md).
 

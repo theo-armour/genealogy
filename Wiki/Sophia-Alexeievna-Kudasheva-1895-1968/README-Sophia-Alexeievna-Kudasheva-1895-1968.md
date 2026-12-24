@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Sophia-Alexeievna-Kudasheva-1895-1968)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Sophia Alexéievna Kudasheva** (1895–1968) was a daughter of [Alexis Alexandrovitch Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Alexis-Alexandrovitch-Kudashev-1861-1901/README-Alexis-Alexandrovitch-Kudashev-1861-1901.md) and [Maria Constantinovna Gortchakov](https://theo-armour.github.io/genealogy/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md) and the wife of [Gaspard Patrick Hunter Blair](https://theo-armour.github.io/genealogy/#Wiki/Gaspard-Patrick-Hunter-Blair-1895-1941/README-Gaspard-Patrick-Hunter-Blair-1895-1941.md) and [Robert Cathcart Kemble Lambert](https://theo-armour.github.io/genealogy/#Wiki/Robert-Cathcart-Kemble-Lambert-1874-1950/README-Robert-Cathcart-Kemble-Lambert-1874-1950.md).
 

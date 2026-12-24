@@ -47,7 +47,7 @@ Geni's About section links her birth record, from the Transfiguration Church in 
 
 * **Birth.** 1857 in Ferrand and Lobanov-Rostovsky; 1 May 1858 in Geni, which cites a Kiev church record. The record itself has not been read. Which is right?
 * **Death.** Warsaw, 1943, rests on the memoir alone.
-* **Her husband and children.** They are named here but have no pages and are not in the master tree.
+* **Her husband and children.** They are in the master tree since 23 December 2026, from the memoir alone[4], but have no pages. What became of Alexei, Mstislav, Alexandra, Olga and Militina, and when?
 * **Why this is one woman.** Geni gives Vladimir Sergeyevich and Olga Horvat five children: Melitina, Sergei, Vladimir, Vsevolod and Maria. Ferrand gives the same five with Mathilda where Geni has Melitina. Lobanov-Rostovsky has Matilda, married to Volkovitsky, and no Melitina; Geni's Melitina has the married name Volkovitskaya and the same husband.
 
 ## References

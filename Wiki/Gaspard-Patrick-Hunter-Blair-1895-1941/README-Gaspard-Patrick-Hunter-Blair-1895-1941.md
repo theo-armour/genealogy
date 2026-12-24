@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Gaspard-Patrick-Hunter-Blair-1895-1941)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Gaspard Patrick Hunter Blair** (1895–1941) was a son of [Edward Hunter Blair](https://theo-armour.github.io/genealogy/#Wiki/Edward-Hunter-Blair-unknown-unknown/README-Edward-Hunter-Blair-unknown-unknown.md) and [Cecilia Dora Farrer](https://theo-armour.github.io/genealogy/#Wiki/Cecilia-Dora-Farrer-unknown-unknown/README-Cecilia-Dora-Farrer-unknown-unknown.md) and the husband of [Sophia Alexéievna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Sophia-Alexeievna-Kudasheva-1895-1968/README-Sophia-Alexeievna-Kudasheva-1895-1968.md).
 

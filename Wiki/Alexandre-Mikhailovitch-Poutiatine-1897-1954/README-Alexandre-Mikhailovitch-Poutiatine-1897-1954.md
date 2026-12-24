@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Alexandre-Mikhailovitch-Poutiatine-1897-1954)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Alexandre Mikhailovitch Poutiatine** (1897–1954) was a son of [Michel Serguéiévitch Poutiatine](https://theo-armour.github.io/genealogy/#Wiki/Michel-Sergueievitch-Poutiatine-unknown-unknown/README-Michel-Sergueievitch-Poutiatine-unknown-unknown.md) and [Sophia Serguéievna Paltov](https://theo-armour.github.io/genealogy/#Wiki/Sophia-Sergueievna-Paltov-unknown-unknown/README-Sophia-Sergueievna-Paltov-unknown-unknown.md) and the husband of [Maria Alexéievna Kudasheva](https://theo-armour.github.io/genealogy/#Wiki/Maria-Alexeievna-Kudasheva-1901-1967/README-Maria-Alexeievna-Kudasheva-1901-1967.md).
 

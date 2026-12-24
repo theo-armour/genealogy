@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Nicolas-Vsevolodovitch-Kudashev-1903-1978)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Nicolas Vsevolodovitch Kudashev** (1903–1978) was a son of [Vsevolod Vladimirovich Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Vsevolod-Vladimirovich-Kudashev-1870-unknown/README-Vsevolod-Vladimirovich-Kudashev-1870-unknown.md) and the husband of [Tamara Sergueievna Politansky](https://theo-armour.github.io/genealogy/#Wiki/Tamara-Sergueievna-Politansky-1903-1928/README-Tamara-Sergueievna-Politansky-1903-1928.md) and [Claudia Gavrilovna Nikolaiev](https://theo-armour.github.io/genealogy/#Wiki/Claudia-Gavrilovna-Nikolaiev-1907-unknown/README-Claudia-Gavrilovna-Nikolaiev-1907-unknown.md).
 

@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Nicolas-Pavlovitch-Kudashev-1831-1919)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Leads from a web search on 23 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Nicolas Pavlovitch Kudashev** (1831–1919) was a son of [Paul Kudashev](https://theo-armour.github.io/genealogy/#Wiki/Paul-Kudashev-unknown-unknown/README-Paul-Kudashev-unknown-unknown.md) and the husband of [Jane Dautokov](https://theo-armour.github.io/genealogy/#Wiki/Jane-Dautokov-1848-1915/README-Jane-Dautokov-1848-1915.md).
 
