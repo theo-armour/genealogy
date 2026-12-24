@@ -83,6 +83,10 @@ Must be a member to access
 
 * <https://www.kudashev.com/>
 
+## 📜 Terms and removal requests
+
+My own work here is free for anyone to use, no credit needed, under [CC0](LICENSE). If you or your family are in these pages and would rather not be, tell me and I'll take it down: see [Terms and Removal Requests](Terms-and-Removal.md).
+
 
 ***
 
