@@ -1,6 +1,6 @@
 # Armour Read Me
 
-My father's family, the Armours of Chicago and Princeton. His mother, Granny, was a Kudashev; her side is in the [Kudashev](../Kudashev/README-Kudashev.md) folder.
+My father's family, the Armours of Chicago and Princeton. His mother, Granny, was a Kudashev; her side is in the [Kudashev](https://koudacheff.github.io/#documents/README-Kudashev.md) folder.
 
 ## The Armours
 

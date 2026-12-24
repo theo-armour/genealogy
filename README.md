@@ -8,13 +8,13 @@ The primary folder is [Wiki](Wiki/README.md). Following the principles of Wikipe
 
 The [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html) shows my master tree, [armour-genealogy.ged](GEDCOM-files/armour-genealogy.ged), a [GEDCOM file](https://github.com/theo-armour/gedcom-viewer#whats-a-gedcom-file) I keep by hand. It has one person for each Wiki page, biographies and placeholders alike, 226 people in all, and in the viewer each person links back to their page. More in the [GEDCOM Files read me](GEDCOM-files/README.md).
 
-There are also folders for four families. The folders are named after the birth surnames of my grandparents: [Armour](Armour/README-Armour.md), [Kudashev](Kudashev/README-Kudashev.md), [Burrage](Burrage/README-Burrage.md) and [Shirk](Shirk/README-Shirk.md).
+There are also folders for four families. The folders are named after the birth surnames of my grandparents: [Armour](Armour/README-Armour.md), [Kudashev](https://koudacheff.github.io/#documents/README-Kudashev.md), [Burrage](Burrage/README-Burrage.md) and [Shirk](Shirk/README-Shirk.md).
 
 Good places to start:
 
 * [The GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html) ~ everyone with a biography, connected
 * [Peeps in My Family](Peeps-in-My-Family.md) ~ the notable people in the four families, with my recollections
-* [Granny's lineage chart](Kudashev/kudashev-lineage-chart.html) ~ my grandmother's ancestors and relatives, with portraits and dates
+* [Granny's lineage chart](https://koudacheff.github.io/documents/kudashev-lineage-chart.html) ~ my grandmother's ancestors and relatives, with portraits and dates
 
 ## 🌳 My ancestors at a glance
 
