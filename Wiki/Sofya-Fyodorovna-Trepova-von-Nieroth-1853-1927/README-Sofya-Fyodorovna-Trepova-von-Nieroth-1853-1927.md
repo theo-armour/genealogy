@@ -33,7 +33,7 @@
 ## Open questions
 
 * **Everything here.** It all comes from one Geni profile. Which records confirm it?
-* **Marriage.** Geni gives the married name von Nieroth but not the husband.
+* **Marriage.** Geni gives the married name von Nieroth but not the husband. A husband is now named in the Research Notes below and in the master tree, from web research not yet checked.
 * Geni gives her married name as Nieroth. Whom did she marry, and how was he related to Maximilian von Nieroth, who married her sister Anastasia?
 
 ## References

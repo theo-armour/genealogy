@@ -35,7 +35,7 @@ Geni's About section quotes a register entry of 31 March 1885 for the marriage o
 ## Open questions
 
 * **Everything here.** It all comes from one Geni profile. Which records confirm it?
-* **Marriage.** Geni gives the married name Mosolova but not the husband.
+* **Marriage.** Geni gives the married name Mosolova but not the husband. A husband is now named in the Research Notes below and in the master tree, from web research not yet checked.
 
 ## References
 

@@ -32,7 +32,7 @@
 
 * **Everything here.** It all comes from one Geni profile. Which records confirm it?
 * **Death.** Geni gives no date.
-* **Marriage.** Geni gives the married name Albertova but not the husband.
+* **Marriage.** Geni gives the married name Albertova but not the husband. A husband is now named in the Research Notes below and in the master tree, from web research not yet checked.
 
 ## References
 

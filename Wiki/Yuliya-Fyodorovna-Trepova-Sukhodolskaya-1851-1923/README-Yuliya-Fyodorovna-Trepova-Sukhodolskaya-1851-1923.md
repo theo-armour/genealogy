@@ -33,7 +33,7 @@
 ## Open questions
 
 * **Everything here.** It all comes from one Geni profile. Which records confirm it?
-* **Marriage.** Geni gives the married name Sukhodolskaya but not the husband.
+* **Marriage.** Geni gives the married name Sukhodolskaya but not the husband. A husband is now named in the Research Notes below and in the master tree, from web research not yet checked.
 
 ## References
 

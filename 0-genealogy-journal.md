@@ -9,6 +9,7 @@ Newest first. Each one is a tagged snapshot of this repository on GitHub.
 
 ## 2026-12-23
 
+* **Alexei Sergeyevich has dates.** 1825–1879, from Lobanov-Rostovsky, on [his page](Wiki/Alexei-Sergeyevich-Kudashev-1825-1879/README-Alexei-Sergeyevich-Kudashev-1825-1879.md), in the master tree and in his folder name, now `Alexei-Sergeyevich-Kudashev-1825-1879`. His brothers' and sisters' pages follow
 * **The other new spouses and children in the master tree.** 32 people in 11 families, each record naming its source and marked as unchecked web research; none have Wiki pages. The tree is now 266 people and 98 families
   * Sofya Trepova's husband Count Mikhail (Moritz) von Nieroth and their sons Fyodor, Alexei, Georgy and Mikhail
   * Yelizaveta Trepova's husband Alexander Mosolov and their children Irina, Natalya, Alexander, Maria and Dmitry
