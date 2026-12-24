@@ -43,4 +43,14 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000002659862527
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Dates.** The [Russian Wikipedia page on her husband](https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B4%D0%B0%D1%88%D0%B5%D0%B2,_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%D0%BE%D0%B2%D0%B8%D1%87) gives Екатерина Михайловна, 26 July 1787 – 31 December 1826, died in Moscow and buried at the Donskoy Monastery
+* **Second marriage.** In 1815, Major-General I. S. Sorochinsky
+* **Daughter.** One child with Kudashev: Ekaterina (11 August 1811 – 14 September 1872), who married a Pilar von Pilchau and then a Hoiningen-Huene. That page has portraits of the father and the daughter
+
 ## My Comments

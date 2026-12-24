@@ -52,4 +52,14 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/4156489412690058547
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **In the British peerage books.** [thepeerage.com](https://www.thepeerage.com/p48247.htm) has her as Sophie Koudacheff, born about 1896, died 19 October 1968: married first, 12 May 1929 at Aubourn Church, Lincoln, Commander Gaspard Patrick Hunter Blair; second, 18 July 1945, Rear-Admiral Robert Cathcart Kemble Lambert. Her father is not named there
+* **Agrees with Ferrand** on the death date and on both marriages
+* **WikiTree** has a profile, [Koudacheff-1](https://www.wikitree.com/wiki/Koudacheff-1), which seems to give her death as about 1950 (search result only); that looks wrong
+
 ## My Comments

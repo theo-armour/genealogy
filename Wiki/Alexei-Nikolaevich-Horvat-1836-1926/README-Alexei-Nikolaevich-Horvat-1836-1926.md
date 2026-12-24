@@ -43,4 +43,19 @@ Geni's About section, in Russian, says he came from the hereditary nobility of K
 
 * Geni: https://www.geni.com/profile/index/6000000032951668184
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Алексей Николаевич Хорват
+* **Wikipedia article.** There is a [Russian Wikipedia article on him](https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87). Geni's biography, summarised under Life, matches it closely, so the two should not be counted as separate sources.
+* **Birth and death.** He was born and died in Alexandria, Kherson Governorate, and died of typhoid fever in 1926 ([Wikipedia](https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87)).
+* **Duma.** He was elected to the Second State Duma from Kherson Governorate in February 1907 and sat with the Octobrists ([Wikipedia](https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87)).
+* **Late life.** By some accounts he was arrested after the October Revolution and his estate was wrecked ([Wikipedia](https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87)).
+* **Works.** They include a thesis on the cooling of frog muscle (Kiev, 1876) and a study of hypertrophy of the heart (Kazan, 1895) ([Wikipedia](https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82,_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87), which lists the Brockhaus and Efron encyclopedia among its sources).
+* **Family pedigree, 1889.** V. N. Yastrebov's printed ["Pedigree of the Horvats"](https://archive.org/details/trudy_04_1889/page/n91/mode/1up), in volume 4 of the Proceedings of the Sixth Archaeological Congress in Odessa, lists him as a son of Nikolai Antonovich, then living in Kazan as a professor. Its bracketed notes were added by Yastrebov from what Nikolai Ivanovich Horvat, a son of Nikolai Antonovich's brother Ivan, told him.
+* **1896.** He appears as "professor" in a [list of Alexandria district landowners](https://rodovoyegnezdo.narod.ru/Kherson/Alexandria_Uezd_zeml_1896_L_YA.html).
+
 ## My Comments

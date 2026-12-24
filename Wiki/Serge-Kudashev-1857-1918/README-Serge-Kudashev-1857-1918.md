@@ -43,4 +43,15 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/4156388852640031524
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Князь Сергей Александрович Кудашев (Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, [p. 292, no. 64](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **Born 1857.** Lobanov-Rostovsky gives the year and lists him first among Alexander Sergeyevich's sons, with no wife, rank or post ([p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **A list of his father's children** on the VGD site has Sergei (b. 1857), Ivan, Alexander and Alexei, and gives no death year for Sergei ([baza.vgd.ru](https://baza.vgd.ru/1/17728))
+* **A sister not in my pages.** Lobanov-Rostovsky also lists a Princess Ekaterina Alexandrovna, born 1864, in the same group of Alexander Sergeyevich's children ([p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
+
 ## My Comments

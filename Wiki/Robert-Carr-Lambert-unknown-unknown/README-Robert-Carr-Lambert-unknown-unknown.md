@@ -41,4 +41,13 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000229031952600 (profile I added on 22 December 2026, from Ferrand alone)
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Dates.** [thepeerage.com](https://www.thepeerage.com/p54187.htm) gives Robert Carr Lambert as 1836–1909, married in 1865 to Mary Isabel Hamilton
+* **Folder name.** With these dates the folder would be `Robert-Carr-Lambert-1836-1909`. Not renamed yet
+
 ## My Comments

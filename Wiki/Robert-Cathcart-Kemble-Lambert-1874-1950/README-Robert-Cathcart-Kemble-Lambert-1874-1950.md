@@ -44,4 +44,16 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000229033089848 (profile I added on 22 December 2026, from Ferrand alone)
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Birth date.** [thepeerage.com](https://www.thepeerage.com/p54187.htm) gives 17 June 1874; Ferrand gives 7 June 1874
+* **Parents.** The same page has his father as Robert Carr Lambert (1836–1909), who married Mary Isabel Hamilton in 1865. Ferrand calls her Mary Mabel
+* **Navy.** Captain of HMS *Talbot*, January 1916 – June 1918: [naval-history.net](https://www.naval-history.net/WW1NavyBritishAdmiraltyCaptains.htm). A DSO is listed at [naval-history.net](https://www.naval-history.net/WW1NavyBritishLGDecorationszzDSO.htm) (search result only)
+* **Second marriage.** 18 July 1945, Sophie Koudacheff: [thepeerage.com](https://www.thepeerage.com/p48247.htm)
+* **Not found:** his full service record. The Dreadnought Project should have a page on him, but it refused the request; worth opening in a browser
+
 ## My Comments

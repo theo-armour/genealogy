@@ -50,4 +50,12 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000117654036888
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Death year.** [puzzle-vera.fr](https://puzzle-vera.fr/en/b-contributors-en), a French site on her husband's firm, gives her years as 1901–1967, with Ferrand. I found nothing to support Geni's 1969
+
 ## My Comments

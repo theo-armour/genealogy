@@ -44,4 +44,17 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000002789427092
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Чепай мурза; in documents also Чекай
+* **His father.** [Russian Wikipedia, Кудашевы](https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B4%D0%B0%D1%88%D0%B5%D0%B2%D1%8B) makes him a son of the murza Semenei, son of Kudash. Ferrand makes him Kudash's son
+* **The Moscow siege.** He was given a hereditary estate for sitting out the siege of Moscow. Lobanov-Rostovsky and Russian Wikipedia say 1618; [ufagen.ru](https://ufagen.ru/node/5584), which quotes the Tambov nobility assembly file of 1807 says 1613
+* **Prince.** Called prince in the books of 1649 (Lobanov-Rostovsky, *Русская родословная книга*, 2nd ed., vol. 1 (St Petersburg, 1895), pp. 289–293, corrections pp. 450–451: [scan at archive.org](https://archive.org/details/1-1895/page/n296/mode/1up))
+* **Rakovo.** A grant of 14 November 1626 for the village of Rakovo, Shatsk district, is cited in [ufagen.ru](https://ufagen.ru/node/5584), which quotes the Tambov nobility assembly file of 1807 (not in the part of the page I could check)
+* **More sons than Ferrand shows.** Lobanov-Rostovsky lists four: Kapkun, Seit, Alei, and Nazar, who died childless. The 1720 extract quoted at ufagen.ru names the brothers Vasily, Nazar and Seit beside Alei, and the Shatsk documents add a Rozmamet ([*Шацкий уезд XVII века. Государевы служилые люди*](https://rgada.info/publicat/%D0%A8%D0%B0%D1%86%D0%BA%D0%B8%D0%B9%20%D1%83%D0%B5%D0%B7%D0%B4%20XVII%20%D0%B2%D0%B5%D0%BA%D0%B0.%20%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D0%B5%D0%B2%D1%8B%20%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%BB%D1%8B%D0%B5%20%D0%BB%D1%8E%D0%B4%D0%B8.pdf) (transcribed documents, rgada.info))
+
 ## My Comments

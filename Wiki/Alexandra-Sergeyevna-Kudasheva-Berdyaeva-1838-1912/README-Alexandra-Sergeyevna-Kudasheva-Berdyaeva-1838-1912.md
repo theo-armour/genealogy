@@ -58,4 +58,14 @@ That makes Nikolai Berdyaev a first cousin of my great-grandfather [Sergei Vladi
 * Berdyaev's autobiography, chapter 1 (Russian): https://www.vehi.net/berdyaev/samopoznanie/001.html
 * Nikolai Berdyaev on Wikipedia: https://en.wikipedia.org/wiki/Nikolai_Berdyaev
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Александра Сергеевна Бердяева, рожд. княжна Кудашева (Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, [p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **A printed source for her name and marriage.** Lobanov-Rostovsky, published while she was alive, has Princess Alexandra Sergeyevna, born 1838, married to Alexander Mikhailovich Berdyaev ([p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **Alina.** Russian Wikipedia's article on her son calls her Алина Сергеевна (1838–1912) and cites a register of the Old Kiev church of St George on FamilySearch, which I have not read ([Бердяев, Николай Александрович](https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%B4%D1%8F%D0%B5%D0%B2,_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87))
+
 ## My Comments

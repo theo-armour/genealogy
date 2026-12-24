@@ -38,4 +38,12 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000016802974844
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Probably** Prince Manvelov, a colonel, born 1780. The article gives his initials as A. S.: [an article by A. Reznik on the Kudashevs at Beletskovka](https://kremenhistory.org.ua/knjaz-d-i-kudashev-i-ego-semja-v-istorii-beleckovki/) (2018), which gives no sources except a parish register for the births at Beletskovka. Ferrand calls him Nicolas, and other sources are said to have Nikolai Spiridonovich (search result only)
+
 ## My Comments

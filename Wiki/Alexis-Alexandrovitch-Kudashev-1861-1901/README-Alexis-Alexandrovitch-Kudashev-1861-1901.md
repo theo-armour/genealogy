@@ -50,4 +50,14 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/4070375808960047812
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Князь Алексей Александрович Кудашев (Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, [p. 292, no. 67](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **Born 1861, married a Gorchakov.** Lobanov-Rostovsky gives the year and his wife, Her Serene Highness Princess Maria Konstantinovna Gorchakova ([p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **Died 11 November 1901.** A list on the VGD site gives the same date as above, and says that after the revolution his widow emigrated with their daughters and died in France ([baza.vgd.ru](https://baza.vgd.ru/1/17728))
+
 ## My Comments

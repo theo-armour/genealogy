@@ -42,4 +42,16 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000002396397995
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Who he was.** Prince Konstantin Alexandrovich Gorchakov, a son of the chancellor Alexander Mikhailovich Gorchakov: [Russian Wikipedia](https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D1%87%D0%B0%D0%BA%D0%BE%D0%B2,_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87)
+* **Dates.** Born St Petersburg, 17 February (1 March) 1841; died Paris, 20 April 1926; buried at the Batignolles cemetery. [French Wikipedia](https://fr.wikipedia.org/wiki/Constantin_Gortchakov) gives his birth as 5 December 1841
+* **Career.** Vice-governor of Kiev, 1877–78; Stallmeister, 1905; privy councillor. He owned the Arkaderesse winery near Sudak in the Crimea
+* **Marriage.** 7 April 1868, Maria Mikhailovna Sturdza; divorced 1886
+* **Folder name.** With these dates the folder would be `Constantin-Alexandrovitch-Gortchakov-1841-1926`. Not renamed yet
+
 ## My Comments

@@ -103,3 +103,14 @@ Some 20th- and 21st-century bibliographic databases have erroneously attributed 
 ## External links
 
 * [Album of the 1903 Winter Palace Costume Ball](https://commons.wikimedia.org/wiki/Category:1903_Ball_in_the_Winter_Palace) at Wikimedia Commons
+
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** графиня Вера Максимилиановна Нирод, in marriage княгиня Кудашева ([list of maids of honour](<https://ru.wikipedia.org/wiki/Список_фрейлин_российского_императорского_двора>))
+* **Dates confirmed elsewhere.** A published genealogy of the Counts Nirod also gives her birth in St. Petersburg on 23 July 1874 and her death in Paris on 26 January 1920 ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **Maid of honour.** The list dates her appointment to 1 January 1895, which is after the 1894 marriage; this page says she was appointed before it ([list of maids of honour](<https://ru.wikipedia.org/wiki/Список_фрейлин_российского_императорского_двора>))
+* **Her husband.** Prince Sergei was born in Kiev on 14 September 1863 and died in Florence on 27 February 1933. He married second Olga Erikovna von Pistolkors (1888–1963) ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))

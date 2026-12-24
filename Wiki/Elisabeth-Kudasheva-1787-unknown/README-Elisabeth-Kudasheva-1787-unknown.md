@@ -45,4 +45,15 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000229031719832 (profile I added on 22 December 2026, from this page's source alone)
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Dates and husband.** Елизавета Даниловна, 1787–1848, wife of Major-General A. A. Belsky (d. 1832), buried on the Belsky estate at Vesely Kut, Chigirin district: [an article by A. Reznik on the Kudashevs at Beletskovka](https://kremenhistory.org.ua/knjaz-d-i-kudashev-i-ego-semja-v-istorii-beleckovki/) (2018), which gives no sources except a parish register for the births at Beletskovka
+* **A different sister.** The same article has Ekaterina Danilovna (1785–1842), wife of Lieutenant-Colonel V. I. Korbe (1769–1839), buried at Odessa, as a separate daughter. So Elisabeth and Ekaterina are two women, and the two Geni profiles should stay apart
+* **But:** [a page on Vesely Kut](http://otkudarodom.ua/ru/veselyy-kut) calls Belsky's wife Olga
+* **Folder name.** With these dates the folder would be `Elisabeth-Kudasheva-1787-1848`. Not renamed yet
+
 ## My Comments

@@ -40,4 +40,14 @@
 
 * Geni: https://www.geni.com/profile/index/364535199680002431
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Князь Всеволод Владимирович Кудашев (Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, [p. 292, no. 70](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **Born 1870.** Lobanov-Rostovsky agrees on the year ([p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **His son the poet.** A list on the VGD site gives him a son Nikolai (1903–1978), the poet, and no death year for Vsevolod ([baza.vgd.ru](https://baza.vgd.ru/1/17728))
+
 ## My Comments

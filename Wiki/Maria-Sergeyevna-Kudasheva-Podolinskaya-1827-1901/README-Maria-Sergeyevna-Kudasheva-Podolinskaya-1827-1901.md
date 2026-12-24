@@ -50,4 +50,16 @@ Geni's About section links a record of her birth on 2 October 1827 on FamilySear
 * https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS2Y-XWGB-5?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3A6N1Z-CKXS&action=view
 * https://forum.vgd.ru/post/3866/104590/56.htm?a=stdforum_view&o=
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Мария Сергеевна Подолинская, рожд. княжна Кудашева (Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, [p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **Her husband was the poet Andrei Ivanovich Podolinsky.** Lobanov-Rostovsky lists her as married to Андрей Иванович Подолинский, born 1806, died 4 January 1885 ([p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **Marriage and children.** Russian Wikipedia says Podolinsky, a chamberlain and Actual State Councillor, married in 1838 the eldest daughter of Prince Sergei Danilovich, Maria Sergeyevna; that their son Sergei was born in 1850; and that another son died in early childhood ([Подолинский, Андрей Иванович](https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9,_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87))
+* **These disagree with this page.** The same article gives her dates as "1817?–1901". With the birth date above, 2 October 1827, she would have been only ten or eleven in 1838, so either the birth year or the marriage year is wrong
+* **His death.** Wikipedia says Podolinsky died in his own house in Kiev on the night of 4 January 1886 and was buried in the Zverinets cemetery ([Wikipedia](https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9,_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87)); Lobanov-Rostovsky has 1885
+
 ## My Comments

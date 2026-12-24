@@ -42,4 +42,13 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000083071865312
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Максим Иванович Кудашев, no. 11 in Lobanov-Rostovsky, *Русская родословная книга*, 2nd ed., vol. 1 (St Petersburg, 1895), pp. 289–293, corrections pp. 450–451: [scan at archive.org](https://archive.org/details/1-1895/page/n296/mode/1up), with sons Abram, Denis and Larion
+* **Extinct?** Lobanov-Rostovsky carries Larion's line on into the 19th century (Dmitri, Semyon, Fyodor and Alexander Larionovich, and their descendants in Ekaterinoslav, Kharkov and Poltava). Ferrand's "extinct in the 19th century" may apply to part of the branch only
+
 ## My Comments

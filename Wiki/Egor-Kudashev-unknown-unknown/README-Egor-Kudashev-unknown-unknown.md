@@ -41,4 +41,14 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000159543119834
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Егор Фёдорович Кудашев (no. 16 in Lobanov-Rostovsky, *Русская родословная книга*, 2nd ed., vol. 1 (St Petersburg, 1895), pp. 289–293, corrections pp. 450–451: [scan at archive.org](https://archive.org/details/1-1895/page/n296/mode/1up)), with a daughter Maria who married a Bryukhatov
+* **Born about 1705:** he is 5 in the 1710 census at Ogarevo: [a forum.vgd.ru post](https://forum.vgd.ru/post/2604/80743/p3297594.htm) transcribing the 1710 census and later revisions
+* **1764.** A Prince Egor holds 85 souls at Ogarevo in the 1764 revision (same post). Probably him
+
 ## My Comments

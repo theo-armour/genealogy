@@ -46,4 +46,24 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Probably the wife of General Volkovitsky, which would make her the same woman as Melitina.** A family memoir by a Volkovitsky descendant ([part one](https://7iskusstv.com/2016/Nomer5/Volkovicky1.php), [a later piece](https://s.berkovich-zametki.com/y2019/nomer3/volkovickaja/)) is reported to say that Матильда Владимировна, born Princess Kudasheva, married Vladimir Ildefonsovich Volkovitsky (born 1852, later a general, died 1909) in 1880, had eight children, fled to Poland in 1918 and died in Warsaw in 1943. The pages came through garbled when I tried to check them, so this needs reading in a browser
+* **Geni's "Melitina"** has the married name Volkovitskaya. If the memoir says what is reported, Mathilda is the right name, and "Melitina" may come from a daughter called Militina. See [Melitina Vladimirovna](../Melitina-Vladimirovna-Kudasheva-Volkovitskaya-1858-unknown/README-Melitina-Vladimirovna-Kudasheva-Volkovitskaya-1858-unknown.md)
+* **A list of her parents' children** at [baza.vgd.ru](https://baza.vgd.ru/1/17728) has Matilda (1857), Maria (1869), Sergei (1863–1933), Vsevolod (1870) and Vladimir (d. 22 February 1957). Ferrand gives Maria's birth as 1860
+
+### 2026-12-23 ~ Second web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Матильда Владимировна Волковицкая, рожд. княжна Кудашева (Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, [p. 293](https://archive.org/details/1-1895/page/n300/mode/1up))
+* **Confirmed in print.** Lobanov-Rostovsky lists Princess Matilda Vladimirovna, born 1857, married to Vladimir Ildefonsovich Volkovitsky (misprinted Вагкавицкий), and no Melitina ([p. 293](https://archive.org/details/1-1895/page/n300/mode/1up))
+* **The memoir, now read.** Her great-grandson Pyotr Volkovitsky writes that Volkovitsky, born 1852, met her when he was sent to buy horses at the Kudashev estate, and that they married in 1880 ([Как ветерок по полю ржи](https://7iskusstv.com/2016/Nomer5/Volkovicky1.php))
+* **Children.** Vladimir, Alexei, Mstislav, Svyatoslav, Alexandra, Oleg, Olga and Militina ([memoir](https://7iskusstv.com/2016/Nomer5/Volkovicky1.php))
+* **Later life.** He rose to lieutenant general and died in 1909. She fled the Bolsheviks to Poland in 1918, lived in Warsaw with her youngest daughter, and died there in 1943 ([memoir](https://7iskusstv.com/2016/Nomer5/Volkovicky1.php))
+
 ## My Comments

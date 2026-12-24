@@ -49,4 +49,13 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000185431845195
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **A death notice** in the cadet journal [*Кадетская перекличка*](http://xxl3.ru/kadeti/kp38_39.htm) says he died suddenly at Sea Cliff, Long Island, New York, in 1985, and that he had been a cadet of the First Russian Grand Duke Konstantin Konstantinovich Cadet Corps. It gives no day, so Geni's 10 May 1985 is still Geni's alone
+* **His father** was the poet: see [Nicolas Vsevolodovitch Kudashev](../Nicolas-Vsevolodovitch-Kudashev-1903-1978/README-Nicolas-Vsevolodovitch-Kudashev-1903-1978.md)
+
 ## My Comments

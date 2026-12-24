@@ -74,4 +74,13 @@ She died in 1866.[1][3] That was the year her husband was called to St. Petersbu
 * Death and burial records for 1866 in Warsaw, St. Petersburg or Kiev.
 * The Trepov file in the Heraldry Department (1866), which should name the children's mother.
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Вера Васильевна Трепова, урождённая Лукашевич ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **Birth year.** A published genealogy of the Counts Nirod, in the entry on her daughter Anastasia's marriage, gives her years as 1817–1866. This is a source for the 1817 asked about above ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+
 ## My Comments

@@ -55,5 +55,25 @@ The Horvat name is shared with the Serbian family of General Ivan Horvat, founde
 * Odessa records for the births of his sons in 1834 and 1835.
 * Genealogies of the Horvat family of New Serbia.
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Николай Антонович Хорват
+* **The source.** V. N. Yastrebov's ["Pedigree of the Horvats"](https://archive.org/details/trudy_04_1889/page/n91/mode/1up) is an unnumbered folding table in volume 4 of the Proceedings of the Sixth Archaeological Congress in Odessa (1889), with his article on pp. 87–90. He found it among the family papers of Nikolai Ivanovich Horvat, the son of Nikolai Antonovich's brother Ivan.
+* **Father's line.** The [table](https://archive.org/details/trudy_04_1889/page/n91/mode/1up) makes Nikolai Antonovich the elder son of Anton Samoilovich Horvat, of the line of Lieutenant Colonel Samuil Markovich Horvat and Anna Yuryevna, born Akatsatova. It calls Samuil a "nephew", in an unknown degree, of Dmitry and Ivan Samoilovich Horvat. Ivan was the general who settled New Serbia.
+* **Mother's line.** The same [table](https://archive.org/details/trudy_04_1889/page/n91/mode/1up) shows his mother, Yekaterina, as the elder daughter of Major General Ivan Dmitrievich Horvat and Tatiana Mikhailovna, daughter of Major General Stoyanov. Ivan Dmitrievich was a son of Dmitry Samoilovich Horvat, a colonel who came from Hungary to Russia in 1751.
+* **The Serbian Horvats (see Open questions).** If the [table](https://archive.org/details/trudy_04_1889/page/n91/mode/1up) is right, he belonged to the same Serbian kin on both sides: through his mother he descended from Dmitry Samoilovich, and through his father from a more distant relative of General Ivan. It does not make him a descendant of the general himself.
+* **Dates.** The [table](https://archive.org/details/trudy_04_1889/page/n91/mode/1up) gives no dates for him. Yastrebov's [text](https://archive.org/details/trudy_04_1889/page/89/mode/1up) says Anton Samoilovich died in 1808 or 1809, leaving his sons Ivan and Nikolai under guardianship.
+* **Revovka.** According to the [text](https://archive.org/details/trudy_04_1889/page/89/mode/1up), Anton received the village of Revovka (spelled Reovka), with 165 serfs, 1,200 desyatins of land and 80 of forest, as the dowry of his wife Yekaterina Ivanovna, herself a Horvat.
+* **Division with his brother.** When they came of age, Ivan and Nikolai each took half of the three inherited estates (Revovka, Shamovka and Antonovka). In 1826 they exchanged: Ivan took all of Shamovka, Nikolai took Revovka, and Ivan sold Nikolai his half of Antonovka ([p. 89](https://archive.org/details/trudy_04_1889/page/89/mode/1up)).
+* **His sons' inheritance.** Revovka later went to his sons. When Yastrebov wrote, part belonged to Mikhail and the rest to Leonid's children, and the sons had sold Antonovka ([p. 89](https://archive.org/details/trudy_04_1889/page/89/mode/1up)).
+* **Career.** An [article on the Kutuzovs in Odessa](https://web.archive.org/web/20251011231013/https://sergekot.com/kutuzovy-v-odesse/) says he was a staff captain of cavalry (shtabs-rotmistr) in the Guards, served in the 1830s as an official for special assignments under M. S. Vorontsov, Governor General of New Russia and Bessarabia, and was a gentleman of the chamber (kammer-junker) at court.
+* **Odessa house.** He owned houses in Odessa. The Counts Tolstoy bought one from him, which is now the Odessa House of Scholars ([same article](https://web.archive.org/web/20251011231013/https://sergekot.com/kutuzovy-v-odesse/)).
+* **Children in the table.** The [table](https://archive.org/details/trudy_04_1889/page/n91/mode/1up) names Nikolai, Mikhail, Leonid, Alexei, Yegor, Sergei and Olga.
+* **Children not in the table.** It does not name Alexander, Lev, Fyodor, Viktor or Vladimir, who are on this Wiki as his sons. The [Odessa article](https://web.archive.org/web/20251011231013/https://sergekot.com/kutuzovy-v-odesse/) does name Fyodor and Vladimir.
+
 ## My Comments
 

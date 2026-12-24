@@ -43,4 +43,15 @@ Geni's About section cites V. N. Yastrebov, "Additions to the genealogy of the H
 
 * Geni: https://www.geni.com/profile/index/6000000032951966850
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Егор (Георгий) Николаевич Хорват
+* **The source Geni cites.** V. N. Yastrebov's ["Pedigree of the Horvats" (1889)](https://archive.org/details/trudy_04_1889/page/n91/mode/1up), in volume 4 of the Proceedings of the Sixth Archaeological Congress in Odessa, is readable online. It lists Yegor as a son of Nikolai Antonovich and Lubov Alexandrovna. Its bracketed notes were added by Yastrebov from what Nikolai Ivanovich Horvat, a son of Nikolai Antonovich's brother Ivan, told him.
+* **Wife.** A bracketed note under his name gives his wife as Sofia Danilovna, born Zavinovskaya ([table](https://archive.org/details/trudy_04_1889/page/n91/mode/1up)).
+* **Children.** The same note names Mikhail, Alexander, Olga, Lidia, Elena, Natalia, Lyubov, Alexandra and Anna ([table](https://archive.org/details/trudy_04_1889/page/n91/mode/1up)). A short note directly under Yegor's name could not be read with confidence.
+
 ## My Comments

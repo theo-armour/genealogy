@@ -55,5 +55,16 @@ Geni's export holds several other members of the Pishchevich family, but her own
 * The Revovka parish register for 1821.
 * Genealogies of the Pishchevich family.
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Любовь Александровна Хорват, урождённая Пищевич (Пишчевич)
+* **Marriage.** V. N. Yastrebov's ["Pedigree of the Horvats" (1889)](https://archive.org/details/trudy_04_1889/page/n91/mode/1up), a folding table in volume 4 of the Proceedings of the Sixth Archaeological Congress in Odessa, shows Lubov Alexandrovna, born Pishchevich, as the wife of Nikolai Antonovich Horvat. It gives no dates for her.
+* **Charity.** She was a member of the Odessa Women's Charitable Society, according to an [article on the Kutuzovs in Odessa](https://web.archive.org/web/20251011231013/https://sergekot.com/kutuzovy-v-odesse/).
+* **The Pishchevich family (connection to her doubtful).** The same [table](https://archive.org/details/trudy_04_1889/page/n91/mode/1up) shows that Yekaterina Dmitrievna, a daughter of Colonel Dmitry Samoilovich Horvat, married Major, later Major General, Semyon Stepanovich Pishchevich. It names their children as Alexander, Ivan, Anna, Nadezhda, Varvara and Maria (Maria from an earlier marriage). Lubov's patronymic would fit a daughter of that Alexander, but the table does not say so.
+
 ## My Comments
 

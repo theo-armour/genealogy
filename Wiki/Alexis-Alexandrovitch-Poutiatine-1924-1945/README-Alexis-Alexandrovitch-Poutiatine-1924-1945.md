@@ -44,4 +44,14 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000117838041827
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **He was killed in Italy as an American soldier.** The Florence American Cemetery list at [interment.net](https://www.interment.net/data/italy/toscana/florence-american-cemetery/records-n-r.htm) has Alexis Poutiatine, Private First Class, 87th Infantry Regiment, 10th Mountain Division, service number 31382694, entered service from Massachusetts, died 17 March 1945. Plot E, row 3, grave 15. Bronze Star and Purple Heart
+* **How.** The [regimental history of the 87th](http://www.sulleormedeinostripadri.it/images/Traduzioni%20download/87thhistory.pdf) says he carried a reel of telephone wire across open ground under machine-gun fire so that artillery could be called in, and was killed about two weeks later by a booby-trapped German bazooka at Pietra Colora
+* **To check:** that the soldier is the same Alexis. The name, the age and his father's death in Massachusetts all fit, but no source I found names his parents
+
 ## My Comments

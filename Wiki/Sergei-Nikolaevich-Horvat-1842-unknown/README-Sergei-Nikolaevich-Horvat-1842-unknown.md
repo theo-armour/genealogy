@@ -43,4 +43,14 @@ Geni's About section links his birth record, from the Pokrovskaya (Intercession)
 * Geni: https://www.geni.com/profile/index/6000000032951861935
 * https://www.familysearch.org/records/images/image-details?startDateAvailable=2023-01-01&creator=Churches&page=1&keyword=F*&endDate=1842&startDate=1842&rmsId=TH-7769-127719-10191-99&imageIndex=48&singleView=true
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Сергей Николаевич Хорват
+* **Family pedigree, 1889.** V. N. Yastrebov's printed ["Pedigree of the Horvats"](https://archive.org/details/trudy_04_1889/page/n91/mode/1up), in volume 4 of the Proceedings of the Sixth Archaeological Congress in Odessa, lists Sergei among the sons of Nikolai Antonovich and Lubov Alexandrovna. Its bracketed notes were added by Yastrebov from what Nikolai Ivanovich Horvat, a son of Nikolai Antonovich's brother Ivan, told him.
+* **Possibly dead by 1889.** The word under his name in the [table](https://archive.org/details/trudy_04_1889/page/n91/mode/1up) seems to read "died", but it is hard to make out on the scan.
+
 ## My Comments

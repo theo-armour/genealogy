@@ -46,4 +46,15 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/4156559860280021025
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Confirmed by** [thepeerage.com](https://www.thepeerage.com/p48247.htm): Commander, Royal Navy, born 21 September 1895, killed in action in HMS *Calcutta* on 1 June 1941, aged 45. Mentioned in despatches in the Second World War
+* **Parents.** Sir Edward Hunter Blair of Dunskey, 6th Baronet, and Cecilia Dora Farrer
+* **Marriage.** 12 May 1929 at Aubourn Church, Lincoln, to Sophie Koudacheff
+* **Also:** [Wikidata Q76033363](https://www.wikidata.org/wiki/Q76033363)
+
 ## My Comments

@@ -46,4 +46,13 @@ Geni's About section says she was buried in Kiev at Askold's Grave ("Похор�
 * http://www.rgfond.ru/rod/104324
 * https://www.rfbr.ru/rffi/ru/books/o_2123399#149
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Ольга Сергеевна Гудим-Левкович, рожд. княжна Кудашева (Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, [p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **She married.** Lobanov-Rostovsky gives Olga, born 1836, as the wife of Alexei Vasilyevich Gudim-Levkovich (Алексей Васильевич Гудим-Левкович), born 1839, died 1887 ([p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
+
 ## My Comments

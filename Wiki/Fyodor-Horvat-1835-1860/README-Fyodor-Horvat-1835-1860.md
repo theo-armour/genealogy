@@ -44,4 +44,14 @@ Geni's About section links an article on the Kutuzovs in Odessa.[1]
 * Geni: https://www.geni.com/profile/index/6000000019187010135
 * http://www.sergekot.com/kutuzovy-v-odesse/
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Фёдор Николаевич Хорват
+* **Family.** An [article on the Kutuzovs in Odessa](https://web.archive.org/web/20251011231013/https://sergekot.com/kutuzovy-v-odesse/), the one Geni links to, names Fyodor (about 1835–1860) among the sons of Nikolai Antonovich Horvat and Lubov Alexandrovna. It says nothing more about him.
+* **Note: not in the 1889 table.** Yastrebov's ["Pedigree of the Horvats"](https://archive.org/details/trudy_04_1889/page/n91/mode/1up) does not list him among their sons.
+
 ## My Comments

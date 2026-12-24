@@ -41,4 +41,12 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/4156384449810025791
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Not in the printed genealogy.** Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, lists Alexander Sergeyevich's sons Sergei, Ivan, Alexander, Alexei and Nikolai, and no Victor ([p. 292](https://archive.org/details/1-1895/page/n299/mode/1up)). This fits Ferrand's "died young" but does not confirm it
+
 ## My Comments

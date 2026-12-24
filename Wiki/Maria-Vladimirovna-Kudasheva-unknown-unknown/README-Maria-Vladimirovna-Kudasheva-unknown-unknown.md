@@ -39,4 +39,14 @@
 
 * Geni: https://www.geni.com/profile/index/364556440970013773
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Княжна Мария Владимировна Кудашева (Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, [p. 293](https://archive.org/details/1-1895/page/n300/mode/1up))
+* **Born 1860.** Lobanov-Rostovsky gives the year, and no husband as of 1895 ([p. 293](https://archive.org/details/1-1895/page/n300/mode/1up))
+* **Another birth year.** A list on the VGD site has 1869 ([baza.vgd.ru](https://baza.vgd.ru/1/17728))
+
 ## My Comments

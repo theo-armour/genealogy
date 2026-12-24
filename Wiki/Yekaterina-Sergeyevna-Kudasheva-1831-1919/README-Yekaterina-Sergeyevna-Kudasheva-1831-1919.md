@@ -41,4 +41,14 @@
 
 * Geni: https://www.geni.com/profile/index/6000000018976385005
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Княжна Екатерина Сергеевна Кудашева (Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, [p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **Birth year.** Lobanov-Rostovsky gives 1832, where this page has 1831 ([p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **No husband listed** in 1895, when she was in her sixties ([p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
+
 ## My Comments

@@ -43,4 +43,15 @@ Geni's About section calls him "Шталмейстер Императорско�
 
 * Geni: https://www.geni.com/profile/index/6000000174431487291
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Князь Николай Сергеевич Кудашев (Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, [p. 291, no. 46](https://archive.org/details/1-1895/page/n298/mode/1up))
+* **Born 1829, Equerry.** Lobanov-Rostovsky gives the year and the court title шталмейстер ([p. 291](https://archive.org/details/1-1895/page/n298/mode/1up))
+* **Wife: Ekaterina Petrovna Demidova.** Lobanov-Rostovsky names her and gives her birth as 1839 ([p. 291](https://archive.org/details/1-1895/page/n298/mode/1up)). A list of the Demidov family makes her a daughter of Pyotr Grigoryevich Demidov, born 27 April 1838 (or 1839), married to Prince Nikolai Sergeyevich ([historyntagil.ru](https://historyntagil.ru/1_38.htm))
+* **Marshal of the Nobility of Volhynia.** A table of the governorate's marshals has Prince Nikolai Sergeyevich Kudashev, acting Equerry, from 4 January 1880 to 1881 ([Russian Wikipedia, Волынская губерния](https://ru.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D1%8B%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D1%8F))
+
 ## My Comments

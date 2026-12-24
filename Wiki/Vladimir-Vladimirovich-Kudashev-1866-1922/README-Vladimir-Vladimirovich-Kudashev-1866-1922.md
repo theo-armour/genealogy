@@ -43,4 +43,14 @@ Geni's About section says: "He was President of the Nobility of Volyhnie (Volyns
 
 * Geni: https://www.geni.com/profile/index/364589561310013688
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Князь Владимир Владимирович Кудашев (Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, [p. 292, no. 71](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **In the printed genealogy** as a son of Vladimir Sergeyevich, with no birth year or post ([p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **Another death date.** A list of Vladimir Sergeyevich's children on the VGD site has Vladimir died 22 February 1957 ([baza.vgd.ru](https://baza.vgd.ru/1/17728)). This page has 1922, from Geni. Neither cites a record
+
 ## My Comments

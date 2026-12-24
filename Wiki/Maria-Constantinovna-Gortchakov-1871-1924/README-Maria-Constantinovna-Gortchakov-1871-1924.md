@@ -50,4 +50,16 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000013442125908
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Her father's page.** [Russian Wikipedia on Konstantin Gorchakov](https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D1%87%D0%B0%D0%BA%D0%BE%D0%B2,_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87) lists her as a lady-in-waiting, married first to Kudashev and second to Alexander Bryanchaninov
+* **Emigration.** [French Wikipedia](https://fr.wikipedia.org/wiki/Constantin_Gortchakov) says she emigrated to France with her daughters
+* **Death date.** Ferrand has 15 May 1924; the [Russian Wikipedia page on her father-in-law Nikolai Bryanchaninov](https://ru.wikipedia.org/wiki/%D0%91%D1%80%D1%8F%D0%BD%D1%87%D0%B0%D0%BD%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%A1%D0%B5%D0%BC%D1%91%D0%BD%D0%BE%D0%B2%D0%B8%D1%87) has 25 May 1924
+* **A portrait, perhaps.** A 1903 painting by Bogdanov-Belsky may show her, but a descendant's comment on [this blog post](https://godsandfoolishgrandeur.blogspot.com/2015/08/prince-alexander-konstantinovich.html) disputes who the sitter is: Maria, her sister Elena, or another Gorchakova
+* **Rodovid:** https://ru.rodovid.org/wk/Запись:289410 (the page would not load; seen in search results only)
+
 ## My Comments

@@ -40,4 +40,14 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000229031911388 (profile I added on 22 December 2026, from Ferrand alone)
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Григорий Васильевич Кудашев, sub-lieutenant (no. 35 in Lobanov-Rostovsky, *Русская родословная книга*, 2nd ed., vol. 1 (St Petersburg, 1895), pp. 289–293, corrections pp. 450–451: [scan at archive.org](https://archive.org/details/1-1895/page/n296/mode/1up))
+* **Accepted into the Tambov nobility** on 1 July 1807, on proof of descent from Ivan, Semyon Ivanovich and Vasily Semyonovich: [ufagen.ru](https://ufagen.ru/node/5584), which quotes the Tambov nobility assembly file of 1807
+* **His children in 1807,** with their ages: Ivan 15, Nikolai 13, Timofei 10, Tatyana 6, Mikhail 3, Pavel 1 (same file). Lobanov-Rostovsky adds an Alexander
+
 ## My Comments

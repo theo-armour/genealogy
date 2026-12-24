@@ -41,4 +41,18 @@ Geni's About section calls him "Отставной гвардии штаб-ро�
 
 * Geni: https://www.geni.com/profile/index/6000000187001298824
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Князь Алексей Сергеевич Кудашев (Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, [p. 291, no. 44](https://archive.org/details/1-1895/page/n298/mode/1up))
+* **Dates: 1825–1879.** Lobanov-Rostovsky gives both years ([p. 291](https://archive.org/details/1-1895/page/n298/mode/1up))
+* **Wife.** Lobanov-Rostovsky names Ekaterina Alexeyevna Khlopova, born 1824 ([p. 291](https://archive.org/details/1-1895/page/n298/mode/1up))
+* **Kharkov nobility.** An entry from the Kharkov genealogical book calls him a staff rittmeister, 28 years old in 1853, living in Zmiev district, married to Ekaterina. It cites the Kiev consistory on his descent from Prince Sergei Kudashev, born 1825 ([otkudarodom.ua](https://www.otkudarodom.ua/ru/kudashev-aleksey-sergeevich))
+* **His wife's land.** The same entry gives her 97 serfs in Zmiev district and 180 in Bakhmut district, with 1,800 and 4,700 desiatinas of land ([otkudarodom.ua](https://www.otkudarodom.ua/ru/kudashev-aleksey-sergeevich))
+* **Princely title.** Entered in the nobility book in 1859 on his own service, and moved to the part for ancient nobility with the title of prince in 1862 ([otkudarodom.ua](https://www.otkudarodom.ua/ru/kudashev-aleksey-sergeevich))
+* **Sources disagree on his wife's patronymic.** The Kharkov entry cites a St. Petersburg record of his marriage to Екатерина Ивановна; Lobanov-Rostovsky has Алексеевна. Two marriages or a mistake, not known
+
 ## My Comments

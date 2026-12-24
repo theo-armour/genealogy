@@ -43,4 +43,14 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/4156386015460058537
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Князь Александр Александрович Кудашев (Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, [p. 292, no. 66](https://archive.org/details/1-1895/page/n299/mode/1up))
+* **Born 1860.** Lobanov-Rostovsky agrees on the year. As of 1895 it gives him no wife, rank or post, and lists no children of his ([p. 292](https://archive.org/details/1-1895/page/n299/mode/1up), [p. 293](https://archive.org/details/1-1895/page/n300/mode/1up))
+* **A list of his father's children** on the VGD site also has Alexander, born 1860, with no death year ([baza.vgd.ru](https://baza.vgd.ru/1/17728))
+
 ## My Comments

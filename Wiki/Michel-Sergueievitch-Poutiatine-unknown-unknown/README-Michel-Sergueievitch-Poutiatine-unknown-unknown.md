@@ -44,4 +44,14 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000019949207215
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Dates and rank.** [puzzle-vera.fr](https://puzzle-vera.fr/en/b-contributors-en) calls him Major General Prince Mikhail Sergeyevich Poutiatine, 1861–1938
+* **Another son.** Sergei Mikhailovich Poutiatine, second husband of Grand Duchess Maria Pavlovna: [eurohistoryjournal](https://eurohistoryjournal.blogspot.com/2019/04/prince-sergei-poutiatine-fate-of-second.html)
+* **Folder name.** With these dates the folder would be `Michel-Sergueievitch-Poutiatine-1861-1938`. Not renamed yet
+
 ## My Comments

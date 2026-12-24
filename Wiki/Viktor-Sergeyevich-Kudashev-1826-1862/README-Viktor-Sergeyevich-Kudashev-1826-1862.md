@@ -45,4 +45,13 @@ Geni's About section links a record of his birth on 1 July 1826 on FamilySearch,
 * Geni: https://www.geni.com/profile/index/6000000018975902563
 * https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS2Y-XWPQ-N?view=index&personArk=%2Fark%3A%2F61903%2F1%3A1%3A6N1C-VTT5&action=view
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Князь Виктор Сергеевич Кудашев (Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, [p. 291, no. 45](https://archive.org/details/1-1895/page/n298/mode/1up))
+* **Unmarried.** Lobanov-Rostovsky gives 1826–1862, the same years as above, and calls him unmarried (холост) ([p. 291](https://archive.org/details/1-1895/page/n298/mode/1up))
+
 ## My Comments

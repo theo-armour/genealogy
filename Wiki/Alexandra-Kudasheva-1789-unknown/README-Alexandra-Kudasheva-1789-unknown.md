@@ -45,4 +45,13 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000024481092142
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Dates and husband.** Александра Даниловна, 1789–1869, wife of Prince A. S. Manvelov, a colonel, born 1780: [an article by A. Reznik on the Kudashevs at Beletskovka](https://kremenhistory.org.ua/knjaz-d-i-kudashev-i-ego-semja-v-istorii-beleckovki/) (2018), which gives no sources except a parish register for the births at Beletskovka. Ferrand calls him Nicolas
+* **Folder name.** With these dates the folder would be `Alexandra-Kudasheva-1789-1869`. Not renamed yet
+
 ## My Comments

@@ -88,3 +88,17 @@ In 1897 or 1898, in St. Petersburg, he married **Princess Darya Mikhailovna Cant
 * "Нирод Федор Максимилианович". *Русская армия в Великой войне*. <https://www.ria1914.info/index.php/Нирод_Федор_Максимилианович>
 * "Château de Sandricourt". *American Aristocracy*. <https://americanaristocracy.com/houses/chateau-de-sandricourt>
 * Волков, С. В. *Офицеры российской гвардии*. Moscow, 2002.
+
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** граф Фёдор Максимилианович Нирод ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **Dates.** A published genealogy gives his birth as 20 July (3 August) 1871 and his death at Amblainville on 26 March 1952 ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **Marriage.** Tomazov dates it to 20 April 1897 in St. Petersburg ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>)). Russian Wikipedia gives 20 April 1898 and cites the register of the court cathedral in the Winter Palace ([Russian Wikipedia, F. M. Nirod](<https://ru.wikipedia.org/wiki/Нирод,_Фёдор_Максимилианович>))
+* **His wife.** Born in St. Petersburg on 22 April 1878, died at Amblainville on 17 March 1944, buried at Père Lachaise. A maid of honour, and co-owner of the village of Velikaya Buromka in Poltava Governorate ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **Son Mikhail.** Born in St. Petersburg on 25 November 1899, died in Paris on 28 February 1944, buried at Père Lachaise. He received the St. George Cross, 4th class, and was an officer in Cossack units in the Civil War. He married Countess Ekaterina Petrovna Kleinmichel in Berlin on 3 July 1922. They had a son and a daughter, whose families I have left out because some may be living ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **Daughter Darya.** Born in St. Petersburg on 3 November (15 November, New Style) 1900, died in Washington on 13 March 1979. In 1940 in Calcutta she married Richard W. Byrd (1899–1975), the United States consul there ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **His memoirs.** Russian Wikipedia names *Ширвинт. 1/14 августа 1914 г.: Лейб-драгуны дома и на войне* (Paris, 1930–1931) and *Воспоминания камер-пажа* (1959) ([Russian Wikipedia, F. M. Nirod](<https://ru.wikipedia.org/wiki/Нирод,_Фёдор_Максимилианович>))

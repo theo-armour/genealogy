@@ -43,4 +43,16 @@ Geni's About section links his birth record, from the Transfiguration Cathedral 
 * Geni: https://www.geni.com/profile/index/6000000019186747652
 * https://www.familysearch.org/records/images/image-details?startDateAvailable=2023-01-01&creator=Churches&page=1&keyword=F*&endDate=1833&startDate=1833&place=10733127&rmsId=TH-7710-129110-1248-87&imageIndex=39&singleView=true
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Михаил Николаевич Хорват
+* **Family pedigree, 1889.** V. N. Yastrebov's printed ["Pedigree of the Horvats"](https://archive.org/details/trudy_04_1889/page/n91/mode/1up), in volume 4 of the Proceedings of the Sixth Archaeological Congress in Odessa, lists him as a son of Nikolai Antonovich, with a note that he was living in Kremenchug. Its bracketed notes were added by Yastrebov from what Nikolai Ivanovich Horvat, a son of Nikolai Antonovich's brother Ivan, told him.
+* **Revovka.** Yastrebov's [accompanying text](https://archive.org/details/trudy_04_1889/page/89/mode/1up) says part of the family village of Revovka then belonged to Mikhail Nikolaevich, and the rest to Leonid's children. It also says the sons of Nikolai Antonovich sold the other family estate, Antonovka.
+* **1866.** The [Kherson Governorate address calendar](https://rodovoyegnezdo.narod.ru/Kherson/Adres-kalendar_1866_uezdchin.htm) names Lieutenant Mikhail Nikolaevich Horvat as a reserve member (candidate) under the justice-of-the-peace institutions of Alexandria district.
+* **Mortgage.** An [article on the Kutuzovs in Odessa](https://web.archive.org/web/20251011231013/https://sergekot.com/kutuzovy-v-odesse/) cites a lost Kherson Land Bank file on the mortgage of the estate of Lieutenant Mikhail Nikolaevich Horvat at Revovka, 1865–1873. An [1862–1890 landowner list](https://rodovoyegnezdo.narod.ru/Kherson/Alexandriya_zemlevladeltsy_vykup.html) also has an M. N. Horvat at Revovka.
+
 ## My Comments

@@ -46,4 +46,16 @@ Geni's About section links her birth record, from the Transfiguration Church in 
 * Geni: https://www.geni.com/profile/index/6000000092447109241
 * https://www.familysearch.org/ark:/61903/3:1:9396-G255-D?wc=XTC8-DP8%3A1588783411%2C66438401%2C69918401%2C1589443755%26cc%3D1503045&lang=ru&i=6&cc=1503045
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **The printed genealogy has Matilda, not Melitina.** Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, lists Vladimir Sergeyevich's daughters as Matilda, born 1857, married to Vladimir Ildefonsovich Volkovitsky (printed there as Вагкавицкий), and Maria, born 1860 ([p. 293](https://archive.org/details/1-1895/page/n300/mode/1up))
+* **A great-grandson's memoir says the same.** Pyotr Volkovitsky writes that the parents of his grandmother Olga were Vladimir Ildefonsovich Volkovitsky and Matilda Vladimirovna, born Kudasheva, married in 1880 ([Как ветерок по полю ржи](https://7iskusstv.com/2016/Nomer5/Volkovicky1.php))
+* **Where "Melitina" may come from.** In the same memoir the youngest of Matilda's eight children was a daughter called Милитина ([memoir](https://7iskusstv.com/2016/Nomer5/Volkovicky1.php))
+* **Geni's profile name.** A search result showed the Geni profile linked above under the name Матильда Владимировна Волковицкая (Кудашева); I saw only the search summary, the page itself would not load ([Geni](https://www.geni.com/profile/index/6000000092447109241))
+* **What follows.** Melitina and [Mathilda](../Mathilda-Wladimirovna-Kudasheva-1857-unknown/README-Mathilda-Wladimirovna-Kudasheva-1857-unknown.md) look to be one woman, properly Matilda. Her death and children are in the note on that page
+
 ## My Comments

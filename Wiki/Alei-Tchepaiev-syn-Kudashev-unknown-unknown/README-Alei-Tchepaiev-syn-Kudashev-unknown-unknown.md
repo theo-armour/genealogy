@@ -50,4 +50,14 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/364528888470011006
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Алей Чепаев сын Кудашев
+* **Baptised Alexei, not Vassili?** An extract of 1720, quoted in the Tambov nobility file of 1807, says that Alei was Alexei after baptism, and names Vasily, Nazar and Seit as his brothers: [ufagen.ru](https://ufagen.ru/node/5584), which quotes the Tambov nobility assembly file of 1807. Lobanov-Rostovsky and Ferrand call him Vassili. If the extract is right, Vassili was a brother, and his son Ivan was Ivan Alexeyevich
+* **Service.** In a list of 1642 ([*Шацкий уезд XVII века. Государевы служилые люди*](https://rgada.info/publicat/%D0%A8%D0%B0%D1%86%D0%BA%D0%B8%D0%B9%20%D1%83%D0%B5%D0%B7%D0%B4%20XVII%20%D0%B2%D0%B5%D0%BA%D0%B0.%20%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D0%B5%D0%B2%D1%8B%20%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%BB%D1%8B%D0%B5%20%D0%BB%D1%8E%D0%B4%D0%B8.pdf) (transcribed documents, rgada.info)); stolnik under Tsar Alexei Mikhailovich, granted Rakovo (Lobanov-Rostovsky, *Русская родословная книга*, 2nd ed., vol. 1 (St Petersburg, 1895), pp. 289–293, corrections pp. 450–451: [scan at archive.org](https://archive.org/details/1-1895/page/n296/mode/1up), no. 4)
+
 ## My Comments

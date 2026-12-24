@@ -41,4 +41,17 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/4156499158930048606
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **He is the publicist Александр Николаевич Брянчанинов, and he did not die in 1910.** The [Russian Wikipedia page on his father, Senator Nikolai Semyonovich Bryanchaninov](https://ru.wikipedia.org/wiki/%D0%91%D1%80%D1%8F%D0%BD%D1%87%D0%B0%D0%BD%D0%B8%D0%BD%D0%BE%D0%B2,_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%A1%D0%B5%D0%BC%D1%91%D0%BD%D0%BE%D0%B2%D0%B8%D1%87) gives the son as born 6 June 1874, in the Guards 1895–97, then a journalist, an émigré from late 1917, died 1960
+* **So on the dates:** the birth year is Ferrand's, 1874, and the death year is Geni's, 1960. Ferrand's 26 December 1910 cannot stand against what he did in the 1910s and 1920s. One diary footnote gives 1874–1931 instead: http://doc20vek.ru/node/2876 (search result only)
+* **What he did.** Published the weekly *Славянское звено* in 1913–16, proposed a design for a new Russian flag in 1917, and rebuilt the estate of Gora as "Старые Липы": [a LiveJournal essay](https://bona-mente.livejournal.com/256653.html), which also says his wife and children went to Britain in 1916
+* **In emigration.** Poet, journalist and musician, in Paris in the 1920s, author of *Histoire de Russie* (1928): [zarubezhje.narod.ru](https://zarubezhje.narod.ru/av/b_017.htm)
+* **Not found:** where he died, where he is buried, a portrait
+* **Folder name.** If 1960 holds, the folder would be `Alexandre-Nicolaievitch-Briantchaninov-1874-1960`. Not renamed yet
+
 ## My Comments

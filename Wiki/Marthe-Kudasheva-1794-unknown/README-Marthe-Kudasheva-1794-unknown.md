@@ -45,4 +45,13 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000009744664289
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Dates and husband.** Марфа Даниловна, 1791–1870, born at Beletskovka, wife of Major-General K. G. Gerbel (1794–1869), buried in St Petersburg: [an article by A. Reznik on the Kudashevs at Beletskovka](https://kremenhistory.org.ua/knjaz-d-i-kudashev-i-ego-semja-v-istorii-beleckovki/) (2018), which gives no sources except a parish register for the births at Beletskovka
+* **Birth year.** The article says 1791; Ferrand says 1794, which is the year the article gives for her husband
+
 ## My Comments

@@ -40,4 +40,15 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000002396482337
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Who she was.** A daughter of Mikhail Sturdza, hospodar of Moldavia, born 1849, died 1905: [Russian Wikipedia on her husband](https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D1%87%D0%B0%D0%BA%D0%BE%D0%B2,_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87)
+* **Marriage.** 7 April 1868, Prince Konstantin Gorchakov; divorced 1886
+* **Death.** [French Wikipedia](https://fr.wikipedia.org/wiki/Constantin_Gortchakov) gives 21 February 1905 at Monte Carlo
+* **Folder name.** With these dates the folder would be `Maria-Mikhailovna-Sturdza-1849-1905`. Not renamed yet
+
 ## My Comments

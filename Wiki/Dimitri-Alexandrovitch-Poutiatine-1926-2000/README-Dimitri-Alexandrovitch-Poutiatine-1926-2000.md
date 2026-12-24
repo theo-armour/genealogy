@@ -45,4 +45,13 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000040926048987
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Where he died.** [puzzle-vera.fr](https://puzzle-vera.fr/en/b-contributors-en) says he died in 2000 in the USA. Geni says Montreal. Neither is confirmed
+* **Rodovid:** https://ru.rodovid.org/wk/Запись:310038 (seen in search results only)
+
 ## My Comments

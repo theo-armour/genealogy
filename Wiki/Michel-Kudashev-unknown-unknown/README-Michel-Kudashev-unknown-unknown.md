@@ -39,4 +39,12 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000229032439798 (profile I added on 22 December 2026, from Ferrand alone)
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Not in the printed genealogy.** Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, lists five sons of Ivan Vasilyevich (Maxim, Ivan, Fyodor, Alexander and Semyon) and no Mikhail ([p. 290, nos. 11–15](https://archive.org/details/1-1895/page/n297/mode/1up)). Ferrand gives six, with Michel. Which source Ferrand had for him is not known
+
 ## My Comments

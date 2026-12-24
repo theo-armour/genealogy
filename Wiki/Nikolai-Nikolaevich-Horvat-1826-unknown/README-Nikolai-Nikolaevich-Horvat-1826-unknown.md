@@ -40,4 +40,15 @@
 
 * Geni: https://www.geni.com/profile/index/6000000032951767087
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Николай Николаевич Хорват
+* **Family pedigree, 1889.** V. N. Yastrebov's printed ["Pedigree of the Horvats"](https://archive.org/details/trudy_04_1889/page/n91/mode/1up), in volume 4 of the Proceedings of the Sixth Archaeological Congress in Odessa, lists Nikolai first among the sons of Nikolai Antonovich and Lubov Alexandrovna. Its bracketed notes were added by Yastrebov from what Nikolai Ivanovich Horvat, a son of Nikolai Antonovich's brother Ivan, told him.
+* **Death.** The [same table](https://archive.org/details/trudy_04_1889/page/n91/mode/1up) has a note under his name saying he had died, apparently at Krylov (later Novogeorgievsk). The place name is hard to read on the scan. If that is right, he died before the table was printed in 1889.
+* **Possible estate (doubtful).** A [list of Alexandria district landowners whose former serfs bought out their plots, 1862–1890](https://rodovoyegnezdo.narod.ru/Kherson/Alexandriya_zemlevladeltsy_vykup.html), names an N. N. Horvat at the village of Babichevka. It may be him, but the list gives initials only.
+
 ## My Comments

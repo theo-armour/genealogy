@@ -82,3 +82,18 @@ He married **Anastasia Fyodorovna Trepova** (1849–1940). They had two children
 
 * *Baltisches Biographisches Lexikon digital*. Entry "Nieroth, Maximilian Gf. v.". <https://bbld.de/>
 * "Nieroth". *Wikipedia* (German and Estonian) on the family.
+
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** граф Максимилиан Евстафьевич Нирод ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **Marriage.** To Anastasia Trepova in St. Petersburg on 6 September 1870 ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **Birth.** 30 December 1846 in St. Petersburg. His godfather was Duke Maximilian of Leuchtenberg ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **The two Counts M. E. Nirod.** They were brothers. Mikhail (Mavriky), who married Sofia Trepova, is the Moritz Nikolai Pontus among Maximilian's siblings, so the note above is answered ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>); [Russian Wikipedia, M. E. Nirod](<https://ru.wikipedia.org/wiki/Нирод,_Михаил_Евстафьевич_(1852)>))
+* **Estates.** He owned the village of Gorodishche in Zhytomyr district (bought 1883) and Malaya Lyubashka in Rovno district (bought 1900), both in Volhynia ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **Title.** On 4 May 1887 the Senate entered him and his children among the Counts Nirod ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **Other posts.** Privy councillor (21 December 1905); member of the Alexeyevsky committee for the wounded (1906) ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **A difference.** Tomazov dates his Order of St. Alexander Nevsky to 23 April 1907; this page has 1908 ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))

@@ -42,4 +42,20 @@ Geni's About section gives a short biography. It names his parents as Nikolai An
 
 * Geni: https://www.geni.com/profile/index/6000000019186705034
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Леонид Николаевич Хорват
+* **Public office.** In 1866, as a lieutenant, he was a deputy to the Kherson Governorate zemstvo assembly, according to an [article on the Kutuzovs in Odessa](https://web.archive.org/web/20251011231013/https://sergekot.com/kutuzovy-v-odesse/). The [Russian Wikipedia article on his son Dmitry](https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82,_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%9B%D0%B5%D0%BE%D0%BD%D0%B8%D0%B4%D0%BE%D0%B2%D0%B8%D1%87) calls him a justice of the peace.
+* **Estates.** The [same article](https://web.archive.org/web/20251011231013/https://sergekot.com/kutuzovy-v-odesse/) cites Land Bank files on mortgages of his estate at Antonovka, Yelisavetgrad district (1864), and of another property of his (1865).
+* **Wife.** Baroness Maria Karlovna Pilar von Pilchau (about 1839 to about 1922), a descendant of Field Marshal Kutuzov ([Kutuzovs in Odessa](https://web.archive.org/web/20251011231013/https://sergekot.com/kutuzovy-v-odesse/)). [Wikipedia](https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82,_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%9B%D0%B5%D0%BE%D0%BD%D0%B8%D0%B4%D0%BE%D0%B2%D0%B8%D1%87) gives her dates as 1838–1922.
+* **Money and death.** The [article](https://web.archive.org/web/20251011231013/https://sergekot.com/kutuzovy-v-odesse/) quotes his great-grandson Alexander Leonidovich von Den: Leonid lived carelessly and ran through his fortune, and after he died in London his widow was left without money, with five children.
+* **Suicide.** Yastrebov's ["Pedigree of the Horvats" (1889)](https://archive.org/details/trudy_04_1889/page/n91/mode/1up) has a note under his name saying that he shot himself. Its bracketed notes were added by Yastrebov from what Nikolai Ivanovich Horvat, a son of Nikolai Antonovich's brother Ivan, told him.
+* **Children.** An [1896 list of Alexandria district landowners](https://rodovoyegnezdo.narod.ru/Kherson/Alexandria_Uezd_zeml_1896_L_YA.html) names the children of Lieutenant Leonid Horvat: Dmitry, Vladimir, Lyubov, Ekaterina and Olga. It also lists his widow, Maria Karlovna.
+* **Son.** Dmitry Leonidovich Horvat (1858–1937) became a lieutenant general and head of the Chinese Eastern Railway ([Wikipedia](https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82,_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%9B%D0%B5%D0%BE%D0%BD%D0%B8%D0%B4%D0%BE%D0%B2%D0%B8%D1%87)).
+* **Note: birth year disagrees.** The [Wikipedia article on Dmitry](https://ru.wikipedia.org/wiki/%D0%A5%D0%BE%D1%80%D0%B2%D0%B0%D1%82,_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%9B%D0%B5%D0%BE%D0%BD%D0%B8%D0%B4%D0%BE%D0%B2%D0%B8%D1%87) gives Leonid's dates as 1843–1881, not 1834–1881. A son born in 1858 makes 1843 unlikely. A Rodovid entry seen only as a search summary gives [born 1838](https://ru.rodovid.org/wk/%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C:289068).
+
 ## My Comments

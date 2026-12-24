@@ -2530,7 +2530,8 @@
 2 TYPE married
 1 SEX F
 1 BIRT
-2 DATE 1854
+2 DATE 19 MAR 1853
+2 NOTE From Tomazov's genealogy of the Counts Nirod (https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf). Geni gives 1854. Old or New Style not checked.
 2 PLAC Kiev, Russian Empire
 1 DEAT
 2 DATE 1927
@@ -2539,10 +2540,10 @@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:6000000018118695119
 2 TYPE Geni
-1 REFN Sofya-Fyodorovna-Trepova-von-Nieroth-1854-1927
+1 REFN Sofya-Fyodorovna-Trepova-von-Nieroth-1853-1927
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Sofya-Fyodorovna-Trepova-von-Nieroth-1854-1927/README-Sofya-Fyodorovna-Trepova-von-Nieroth-1854-1927.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Sofya-Fyodorovna-Trepova-von-Nieroth-1853-1927/README-Sofya-Fyodorovna-Trepova-von-Nieroth-1853-1927.md
 0 @I95@ INDI
 1 NAME Russell /Burrage/
 2 GIVN Russell

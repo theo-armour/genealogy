@@ -49,4 +49,14 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000229033294986 (profile I added on 22 December 2026, from Ferrand alone)
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Known in Kabarda as Ali Kudashev.** His father's [Russian Wikipedia](https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B4%D0%B0%D1%88%D0%B5%D0%B2,_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87) page lists a son Ali
+* **His papers are in Nalchik.** [a review of the 2010 biography by Dzagalov and Shaparova](https://web.archive.org/web/20150606034147/http://www.kbigi.ru/?page_id=750) describes a family archive given to the Kabardino-Balkarian Institute for Humanities Research: a certificate issued to Ali at Lepetikha on 20 July 1920, his graduation from the Naval Cadet Corps at Bizerta, a Paris prefecture extract of 1931 on his enrolment at a higher school, a German citizenship document of 1950, photographs, and a family tree with a genealogical note
+* **Left Russia with his father:** [an article from the Kabardino-Balkaria state archive](https://web.archive.org/web/20150606055734/http://www.kbrarchive.ru/kudashev.htm)
+
 ## My Comments

@@ -42,4 +42,13 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000038292005609
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Алексей Алексеевич Шан-Гирей ([Открытый текст, biography of censors](https://opentextnn.ru/censorship/russia-until-1917/personalia/sh-personalia/shan-girej/))
+* **Probably him, not certain: a censorship official in Vilna.** A man of this name, born 1861 and died 23 April 1916, was inspector of printing houses and the book trade in Vilna from 16 May 1910 to 1 October 1915 ([Открытый текст](https://opentextnn.ru/censorship/russia-until-1917/personalia/sh-personalia/shan-girej/)). The name, patronymic and Geni's birth year agree, but the entry says nothing about a wife or family
+
 ## My Comments

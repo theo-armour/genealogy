@@ -75,3 +75,16 @@ Nothing has been found about how she left Russia. Her daughter Vera died in Pari
 4. "Sergei Vladimirovich Kudashev (1863–1933)" (profile page). Theo Armour Genealogy. <https://theo-armour.github.io/genealogy/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md>
 5. "Нирод, Максимилиан Евстафьевич". *Wikipedia* (Russian). <https://ru.wikipedia.org/wiki/Нирод,_Максимилиан_Евстафьевич>
 6. "Fyodor Maximilianovich von Nieroth (1871–1952)" (profile page). Theo Armour Genealogy. <https://theo-armour.github.io/genealogy/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md>
+
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** графиня Анастасия Фёдоровна Нирод, урождённая Трепова ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **Marriage.** The date this page lacks: she married Count Maximilian in St. Petersburg on 6 September 1870 ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **Birth.** Born in Kiev on 26 (or 20) May 1849, which disagrees with 15 May on this page ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **Burial.** Père Lachaise cemetery in Paris. She died at Amblainville on 25 September 1940 ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **Her own estates.** The small town of Levkov and the village of Kalinovka in Zhytomyr district, Volhynia, inherited in 1882. After 1914 she also inherited her husband's estate ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+* **Maid of honour.** Appointed 9 June 1867. The list prints her maiden name as "Терехова", which looks like an error for Трепова ([list of maids of honour](<https://ru.wikipedia.org/wiki/Список_фрейлин_российского_императорского_двора>))

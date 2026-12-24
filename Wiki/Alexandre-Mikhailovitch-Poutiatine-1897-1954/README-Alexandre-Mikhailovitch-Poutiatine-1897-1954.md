@@ -46,4 +46,14 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000019949173612
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **A French history site** on the Paris firm Etablissements Vera, [puzzle-vera.fr](https://puzzle-vera.fr/en/b-contributors-en), has him born St Petersburg, 30 May 1897, died Cambridge, Massachusetts, 22 February 1954, son of Major General Prince Mikhail Sergeyevich Poutiatine (1861–1938), and co-manager of the firm until 1937. It gives his wife's years as 1901–1967, as Ferrand does
+* **His brother Sergei** was the second husband of Grand Duchess Maria Pavlovna. [An article on Sergei](https://eurohistoryjournal.blogspot.com/2019/04/prince-sergei-poutiatine-fate-of-second.html) gives Alexander's years as 1897–1953
+* **A letter of his** to Felix Yusupov, dated 12 February 1917, was sold at auction: [Coutau-Bégarie](https://www.coutaubegarie.com/lot/21555/4392049)
+
 ## My Comments

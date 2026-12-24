@@ -42,4 +42,14 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 * [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/364528238690002440
 
+## Research Notes
+
+### 2026-12-23 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Russian name:** Иван Кудашев, stolnik. Lobanov-Rostovsky calls him Иван Васильевич (no. 8); the extract of 1720 quoted at ufagen.ru calls him Ivan Alekseev, "Aleev" in Muslim usage: [ufagen.ru](https://ufagen.ru/node/5584), which quotes the Tambov nobility assembly file of 1807
+* **In the boyar books** of 1680–92 ([Russian Wikipedia, Кудашевы](https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B4%D0%B0%D1%88%D0%B5%D0%B2%D1%8B))
+* **Sisters.** Maria, who married a Svintsov, and Daria, who married a Vysheslavtsev: Lobanov-Rostovsky, *Русская родословная книга*, 2nd ed., vol. 1 (St Petersburg, 1895), pp. 289–293, corrections pp. 450–451: [scan at archive.org](https://archive.org/details/1-1895/page/n296/mode/1up)
+
 ## My Comments
