@@ -682,6 +682,7 @@
 1 BURI
 2 PLAC Père Lachaise Cemetery, Paris, France
 1 FAMC @F11@
+1 FAMS @F98@
 1 REFN Fyodor-Maximilianovich-von-Nieroth-1871-1952
 2 TYPE Wiki
 1 REFN geni:6000000019324085685
@@ -1876,6 +1877,410 @@
 1 FAMC @F87@
 1 SOUR @S1@
 2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md
+0 @I222@ INDI
+1 NAME Mikhail Evstafyevich /von Nieroth/
+2 GIVN Mikhail Evstafyevich
+2 SURN von Nieroth
+1 SEX M
+1 BIRT
+2 DATE 5 OCT 1852
+1 DEAT
+2 DATE 25 AUG 1930
+2 PLAC Paris, France
+2 NOTE Buried at Sainte-Genevieve-des-Bois.
+1 OCCU Equerry; assistant to the Minister of the Imperial Court from 1913; Chief Master of the Hunt from 1916; member of the State Council
+1 FAMS @F88@
+1 NOTE Count Moritz Nikolai Pontus von Nieroth, in Russian Mavriky or Mikhail Evstafyevich Nirod. Younger brother of Count Maximilian von Nieroth. From Tomazov's genealogy of the Counts Nirod (https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf) and Russian Wikipedia. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Sofya-Fyodorovna-Trepova-von-Nieroth-1853-1927/README-Sofya-Fyodorovna-Trepova-von-Nieroth-1853-1927.md
+0 @I223@ INDI
+1 NAME Fyodor Mikhailovich /von Nieroth/
+2 GIVN Fyodor Mikhailovich
+2 SURN von Nieroth
+1 SEX M
+1 BIRT
+2 DATE 1878
+1 DEAT
+2 DATE 1913
+1 OCCU Colonel of the Horse Guards, aide-de-camp to the Emperor
+1 FAMC @F88@
+1 NOTE Married Maria Dmitrievna Mukhanova in 1903. From Tomazov's genealogy of the Counts Nirod (https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf). Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Sofya-Fyodorovna-Trepova-von-Nieroth-1853-1927/README-Sofya-Fyodorovna-Trepova-von-Nieroth-1853-1927.md
+0 @I224@ INDI
+1 NAME Alexei Mikhailovich /von Nieroth/
+2 GIVN Alexei Mikhailovich
+2 SURN von Nieroth
+1 SEX M
+1 BIRT
+2 DATE 1882
+1 DEAT
+2 DATE 1904
+2 PLAC Chemulpo, Korea
+2 NOTE Killed in the cruiser Varyag.
+1 OCCU Midshipman, Imperial Russian Navy
+1 FAMC @F88@
+1 NOTE From Tomazov's genealogy of the Counts Nirod (https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf). Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Sofya-Fyodorovna-Trepova-von-Nieroth-1853-1927/README-Sofya-Fyodorovna-Trepova-von-Nieroth-1853-1927.md
+0 @I225@ INDI
+1 NAME Georgy Mikhailovich /von Nieroth/
+2 GIVN Georgy Mikhailovich
+2 SURN von Nieroth
+1 SEX M
+1 BIRT
+2 DATE 1884
+1 DEAT
+2 DATE 1905
+2 PLAC Tsushima
+2 NOTE Killed in the cruiser Svetlana.
+1 OCCU Midshipman, Imperial Russian Navy
+1 FAMC @F88@
+1 NOTE From Tomazov's genealogy of the Counts Nirod (https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf). Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Sofya-Fyodorovna-Trepova-von-Nieroth-1853-1927/README-Sofya-Fyodorovna-Trepova-von-Nieroth-1853-1927.md
+0 @I226@ INDI
+1 NAME Mikhail Mikhailovich /von Nieroth/
+2 GIVN Mikhail Mikhailovich
+2 SURN von Nieroth
+1 SEX M
+1 BIRT
+2 DATE 1895
+1 DEAT
+2 DATE AFT 1924
+1 FAMC @F88@
+1 NOTE Emigrated with his parents. From Tomazov's genealogy of the Counts Nirod (https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf). Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Sofya-Fyodorovna-Trepova-von-Nieroth-1853-1927/README-Sofya-Fyodorovna-Trepova-von-Nieroth-1853-1927.md
+0 @I227@ INDI
+1 NAME Alexander Alexandrovich /Mosolov/
+2 GIVN Alexander Alexandrovich
+2 SURN Mosolov
+1 SEX M
+1 BIRT
+2 DATE 3 MAR 1854
+2 PLAC Ryazan, Russian Empire
+1 DEAT
+2 DATE 1 OCT 1939
+2 PLAC Sofia, Bulgaria
+1 OCCU Lieutenant general; head of the chancellery of the Ministry of the Imperial Court, 1900-1916; then minister to Romania
+1 FAMS @F89@
+1 NOTE Author of the memoirs At the Court of the Last Tsar. From the research notes on his wife's page, which name the sources. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920/README-Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920.md
+0 @I228@ INDI
+1 NAME Irina Alexandrovna /Mosolova/
+2 GIVN Irina Alexandrovna
+2 SURN Mosolova
+1 SEX F
+1 BIRT
+2 DATE 2 APR 1886
+1 DEAT
+2 DATE 1980
+1 FAMC @F89@
+1 NOTE Married A. S. Gershelman. Maid of honour, 1906. From the research notes on her mother's page. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920/README-Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920.md
+0 @I229@ INDI
+1 NAME Natalya Alexandrovna /Mosolova/
+2 GIVN Natalya Alexandrovna
+2 SURN Mosolova
+1 SEX F
+1 BIRT
+2 DATE 7 SEP 1887
+1 DEAT
+2 DATE 1933
+2 PLAC Nice, France
+1 FAMC @F89@
+1 NOTE Married P. A. Galakhov. Maid of honour, 1913. From the research notes on her mother's page. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920/README-Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920.md
+0 @I230@ INDI
+1 NAME Alexander Alexandrovich /Mosolov/
+2 GIVN Alexander Alexandrovich
+2 SURN Mosolov
+1 SEX M
+1 BIRT
+2 DATE 10 OCT 1889
+1 DEAT
+2 DATE 1915
+2 NOTE Killed in the First World War.
+1 FAMC @F89@
+1 NOTE From the research notes on his mother's page, which name the sources. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920/README-Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920.md
+0 @I231@ INDI
+1 NAME Maria Alexandrovna /Mosolova/
+2 GIVN Maria Alexandrovna
+2 SURN Mosolova
+1 SEX F
+1 BIRT
+2 DATE 12 OCT 1891
+1 DEAT Y
+1 FAMC @F89@
+1 NOTE From the research notes on her mother's page. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920/README-Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920.md
+0 @I232@ INDI
+1 NAME Dmitry Alexandrovich /Mosolov/
+2 GIVN Dmitry Alexandrovich
+2 SURN Mosolov
+1 SEX M
+1 BIRT
+2 DATE 17 DEC 1892
+1 DEAT Y
+1 FAMC @F89@
+1 NOTE From the research notes on his mother's page, which name the sources. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920/README-Yelizaveta-Fyodorovna-Trepova-Mosolova-1858-1920.md
+0 @I233@ INDI
+1 NAME Dmitry Petrovich /Sukhodolsky/
+2 GIVN Dmitry Petrovich
+2 SURN Sukhodolsky
+1 SEX M
+1 BIRT
+2 DATE 1846
+1 DEAT
+2 DATE 1916
+1 OCCU Senator, Privy Councillor
+1 FAMS @F90@
+1 NOTE Brother of Sergei Petrovich Sukhodolsky, governor of Volhynia. From the research notes on his wife's page. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yuliya-Fyodorovna-Trepova-Sukhodolskaya-1851-1923/README-Yuliya-Fyodorovna-Trepova-Sukhodolskaya-1851-1923.md
+0 @I234@ INDI
+1 NAME K. M. /Albertov/
+2 GIVN K. M.
+2 SURN Albertov
+1 SEX M
+1 BIRT
+2 DATE 1844
+1 DEAT
+2 DATE 1903
+1 FAMS @F91@
+1 NOTE Only his initials are given. From the research notes on his wife's page. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yevgeniya-Fyodorovna-Trepova-Albertova-1850-unknown/README-Yevgeniya-Fyodorovna-Trepova-Albertova-1850-unknown.md
+0 @I235@ INDI
+1 NAME Sofia Danilovna /Zavinovskaya/
+2 GIVN Sofia Danilovna
+2 SURN Zavinovskaya
+1 SEX F
+1 DEAT Y
+1 FAMS @F92@
+1 NOTE From Yastrebov's Pedigree of the Horvats, 1889 (https://archive.org/details/trudy_04_1889/page/n91/mode/1up). Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yegor-Nikolaevich-Horvat-1838-unknown/README-Yegor-Nikolaevich-Horvat-1838-unknown.md
+0 @I236@ INDI
+1 NAME Mikhail Yegorovich /Horvat/
+2 GIVN Mikhail Yegorovich
+2 SURN Horvat
+1 SEX M
+1 DEAT Y
+1 FAMC @F92@
+1 NOTE Named, without dates, in Yastrebov's Pedigree of the Horvats, 1889 (https://archive.org/details/trudy_04_1889/page/n91/mode/1up). Order as listed there. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yegor-Nikolaevich-Horvat-1838-unknown/README-Yegor-Nikolaevich-Horvat-1838-unknown.md
+0 @I237@ INDI
+1 NAME Alexander Yegorovich /Horvat/
+2 GIVN Alexander Yegorovich
+2 SURN Horvat
+1 SEX M
+1 DEAT Y
+1 FAMC @F92@
+1 NOTE Named, without dates, in Yastrebov's Pedigree of the Horvats, 1889 (https://archive.org/details/trudy_04_1889/page/n91/mode/1up). Order as listed there. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yegor-Nikolaevich-Horvat-1838-unknown/README-Yegor-Nikolaevich-Horvat-1838-unknown.md
+0 @I238@ INDI
+1 NAME Olga Yegorovna /Horvat/
+2 GIVN Olga Yegorovna
+2 SURN Horvat
+1 SEX F
+1 DEAT Y
+1 FAMC @F92@
+1 NOTE Named, without dates, in Yastrebov's Pedigree of the Horvats, 1889 (https://archive.org/details/trudy_04_1889/page/n91/mode/1up). Order as listed there. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yegor-Nikolaevich-Horvat-1838-unknown/README-Yegor-Nikolaevich-Horvat-1838-unknown.md
+0 @I239@ INDI
+1 NAME Lidia Yegorovna /Horvat/
+2 GIVN Lidia Yegorovna
+2 SURN Horvat
+1 SEX F
+1 DEAT Y
+1 FAMC @F92@
+1 NOTE Named, without dates, in Yastrebov's Pedigree of the Horvats, 1889 (https://archive.org/details/trudy_04_1889/page/n91/mode/1up). Order as listed there. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yegor-Nikolaevich-Horvat-1838-unknown/README-Yegor-Nikolaevich-Horvat-1838-unknown.md
+0 @I240@ INDI
+1 NAME Elena Yegorovna /Horvat/
+2 GIVN Elena Yegorovna
+2 SURN Horvat
+1 SEX F
+1 DEAT Y
+1 FAMC @F92@
+1 NOTE Named, without dates, in Yastrebov's Pedigree of the Horvats, 1889 (https://archive.org/details/trudy_04_1889/page/n91/mode/1up). Order as listed there. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yegor-Nikolaevich-Horvat-1838-unknown/README-Yegor-Nikolaevich-Horvat-1838-unknown.md
+0 @I241@ INDI
+1 NAME Natalia Yegorovna /Horvat/
+2 GIVN Natalia Yegorovna
+2 SURN Horvat
+1 SEX F
+1 DEAT Y
+1 FAMC @F92@
+1 NOTE Named, without dates, in Yastrebov's Pedigree of the Horvats, 1889 (https://archive.org/details/trudy_04_1889/page/n91/mode/1up). Order as listed there. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yegor-Nikolaevich-Horvat-1838-unknown/README-Yegor-Nikolaevich-Horvat-1838-unknown.md
+0 @I242@ INDI
+1 NAME Lyubov Yegorovna /Horvat/
+2 GIVN Lyubov Yegorovna
+2 SURN Horvat
+1 SEX F
+1 DEAT Y
+1 FAMC @F92@
+1 NOTE Named, without dates, in Yastrebov's Pedigree of the Horvats, 1889 (https://archive.org/details/trudy_04_1889/page/n91/mode/1up). Order as listed there. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yegor-Nikolaevich-Horvat-1838-unknown/README-Yegor-Nikolaevich-Horvat-1838-unknown.md
+0 @I243@ INDI
+1 NAME Alexandra Yegorovna /Horvat/
+2 GIVN Alexandra Yegorovna
+2 SURN Horvat
+1 SEX F
+1 DEAT Y
+1 FAMC @F92@
+1 NOTE Named, without dates, in Yastrebov's Pedigree of the Horvats, 1889 (https://archive.org/details/trudy_04_1889/page/n91/mode/1up). Order as listed there. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yegor-Nikolaevich-Horvat-1838-unknown/README-Yegor-Nikolaevich-Horvat-1838-unknown.md
+0 @I244@ INDI
+1 NAME Anna Yegorovna /Horvat/
+2 GIVN Anna Yegorovna
+2 SURN Horvat
+1 SEX F
+1 DEAT Y
+1 FAMC @F92@
+1 NOTE Named, without dates, in Yastrebov's Pedigree of the Horvats, 1889 (https://archive.org/details/trudy_04_1889/page/n91/mode/1up). Order as listed there. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Yegor-Nikolaevich-Horvat-1838-unknown/README-Yegor-Nikolaevich-Horvat-1838-unknown.md
+0 @I245@ INDI
+1 NAME Andrei Ivanovich /Podolinsky/
+2 GIVN Andrei Ivanovich
+2 SURN Podolinsky
+1 SEX M
+1 BIRT
+2 DATE 1806
+1 DEAT
+2 DATE 4 JAN 1885
+2 NOTE Russian Wikipedia gives 1886.
+1 OCCU Poet; chamberlain, Actual State Councillor
+1 FAMS @F93@
+1 NOTE From Lobanov-Rostovsky, Russkaya rodoslovnaya kniga (1895), vol. 1, pp. 290-293 (https://archive.org/details/1-1895/page/n297/mode/1up). Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Maria-Sergeyevna-Kudasheva-Podolinskaya-1827-1901/README-Maria-Sergeyevna-Kudasheva-Podolinskaya-1827-1901.md
+0 @I246@ INDI
+1 NAME Sergei Andreyevich /Podolinsky/
+2 GIVN Sergei Andreyevich
+2 SURN Podolinsky
+1 SEX M
+1 BIRT
+2 DATE 1850
+1 DEAT Y
+1 FAMC @F93@
+1 NOTE From Russian Wikipedia's article on his father, which says another son died in early childhood. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Maria-Sergeyevna-Kudasheva-Podolinskaya-1827-1901/README-Maria-Sergeyevna-Kudasheva-Podolinskaya-1827-1901.md
+0 @I247@ INDI
+1 NAME Ekaterina Petrovna /Demidova/
+2 GIVN Ekaterina Petrovna
+2 SURN Demidova
+1 SEX F
+1 BIRT
+2 DATE ABT 1839
+1 DEAT Y
+1 FAMS @F94@
+1 NOTE Daughter of Pyotr Grigoryevich Demidov; a Demidov family list gives 27 April 1838 or 1839. From Lobanov-Rostovsky, Russkaya rodoslovnaya kniga (1895), vol. 1, pp. 290-293 (https://archive.org/details/1-1895/page/n297/mode/1up). Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Nikolai-Sergeyevich-Kudashev-1829-1899/README-Nikolai-Sergeyevich-Kudashev-1829-1899.md
+0 @I248@ INDI
+1 NAME Alexei Vasilyevich /Gudim-Levkovich/
+2 GIVN Alexei Vasilyevich
+2 SURN Gudim-Levkovich
+1 SEX M
+1 BIRT
+2 DATE 1839
+1 DEAT
+2 DATE 1887
+1 FAMS @F95@
+1 NOTE From Lobanov-Rostovsky, Russkaya rodoslovnaya kniga (1895), vol. 1, pp. 290-293 (https://archive.org/details/1-1895/page/n297/mode/1up). Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Olga-Sergeyevna-Kudasheva-1836-1893/README-Olga-Sergeyevna-Kudasheva-1836-1893.md
+0 @I249@ INDI
+1 NAME Alexander Mikhailovich /Berdyaev/
+2 GIVN Alexander Mikhailovich
+2 SURN Berdyaev
+1 SEX M
+1 DEAT Y
+1 FAMS @F96@
+1 NOTE Father of the philosopher Nikolai Berdyaev. From Lobanov-Rostovsky, Russkaya rodoslovnaya kniga (1895), vol. 1, pp. 290-293 (https://archive.org/details/1-1895/page/n297/mode/1up). Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912/README-Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912.md
+0 @I250@ INDI
+1 NAME Ekaterina Alexeyevna /Khlopova/
+2 GIVN Ekaterina Alexeyevna
+2 SURN Khlopova
+1 SEX F
+1 BIRT
+2 DATE 1824
+1 DEAT Y
+1 FAMS @F97@
+1 NOTE From Lobanov-Rostovsky, Russkaya rodoslovnaya kniga (1895), vol. 1, pp. 290-293 (https://archive.org/details/1-1895/page/n297/mode/1up). A Kharkov genealogical-book entry cites his marriage to an Ekaterina Ivanovna: two marriages or a mistake, not known. Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Alexei-Sergeyevich-Kudashev-unknown-unknown/README-Alexei-Sergeyevich-Kudashev-unknown-unknown.md
+0 @I251@ INDI
+1 NAME Daria Mikhailovna /Cantacuzene/
+2 GIVN Daria Mikhailovna
+2 SURN Cantacuzene
+1 SEX F
+1 BIRT
+2 DATE 22 APR 1878
+2 PLAC St. Petersburg, Russian Empire
+1 DEAT
+2 DATE 17 MAR 1944
+2 PLAC Amblainville, France
+2 NOTE Buried at Pere Lachaise.
+1 FAMS @F98@
+1 NOTE Princess Cantacuzene, Countess Speransky, daughter of Mikhail Rodionovich. Maid of honour. From Tomazov's genealogy of the Counts Nirod (https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf). Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md
+0 @I252@ INDI
+1 NAME Mikhail Fyodorovich /von Nieroth/
+2 GIVN Mikhail Fyodorovich
+2 SURN von Nieroth
+1 SEX M
+1 BIRT
+2 DATE 25 NOV 1899
+2 PLAC St. Petersburg, Russian Empire
+1 DEAT
+2 DATE 28 FEB 1944
+2 PLAC Paris, France
+2 NOTE Buried at Pere Lachaise.
+1 FAMC @F98@
+1 NOTE Married Countess Ekaterina Petrovna Kleinmichel in Berlin on 3 July 1922. From Tomazov's genealogy of the Counts Nirod (https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf). Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md
+0 @I253@ INDI
+1 NAME Darya Fyodorovna /von Nieroth/
+2 GIVN Darya Fyodorovna
+2 SURN von Nieroth
+1 SEX F
+1 BIRT
+2 DATE 3 NOV 1900
+2 PLAC St. Petersburg, Russian Empire
+1 DEAT
+2 DATE 13 MAR 1979
+2 PLAC Washington, D.C., USA
+1 FAMC @F98@
+1 NOTE Birth date Old Style (15 November New Style). Married Richard W. Byrd (1899-1975), United States consul, in Calcutta in 1940. From Tomazov's genealogy of the Counts Nirod (https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf). Web research of 23 December 2026, not checked against records.
+1 SOUR @S1@
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md
 0 @F01@ FAM
 1 HUSB @I02@
 1 WIFE @I03@
@@ -2319,6 +2724,7 @@
 1 BURI
 2 PLAC Kiev, Russian Empire
 1 FAMC @F17@
+1 FAMS @F93@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:6000000015780965055
 2 TYPE Geni
@@ -2337,6 +2743,7 @@
 1 DEAT
 2 DATE 16 MAR 1899
 1 FAMC @F17@
+1 FAMS @F94@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:6000000174431487291
 2 TYPE Geni
@@ -2371,6 +2778,7 @@
 1 DEAT
 2 DATE 8 DEC 1893
 1 FAMC @F17@
+1 FAMS @F95@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:6000000071470204877
 2 TYPE Geni
@@ -2390,6 +2798,7 @@
 1 DEAT
 2 DATE 1912
 1 FAMC @F17@
+1 FAMS @F96@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:6000000015778152134
 2 TYPE Geni
@@ -2403,6 +2812,7 @@
 2 SURN Kudashev
 1 SEX M
 1 FAMC @F17@
+1 FAMS @F97@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:6000000187001298824
 2 TYPE Geni
@@ -2553,6 +2963,7 @@
 1 BIRT
 2 DATE 9 APR 1838
 1 FAMC @F32@
+1 FAMS @F92@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:6000000032951966850
 2 TYPE Geni
@@ -2602,6 +3013,7 @@
 1 BIRT
 2 DATE 1850
 1 FAMC @F18@
+1 FAMS @F91@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:6000000023106766143
 2 TYPE Geni
@@ -2621,6 +3033,7 @@
 1 DEAT
 2 DATE 1923
 1 FAMC @F18@
+1 FAMS @F90@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:6000000023106518411
 2 TYPE Geni
@@ -2640,6 +3053,7 @@
 1 DEAT
 2 DATE 1920
 1 FAMC @F18@
+1 FAMS @F89@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:3966967543780044885
 2 TYPE Geni
@@ -2662,6 +3076,7 @@
 2 DATE 1927
 2 PLAC Nice, France
 1 FAMC @F18@
+1 FAMS @F88@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:6000000018118695119
 2 TYPE Geni
@@ -4797,4 +5212,67 @@
 1 MARR
 2 DATE 1880
 1 NOTE Children in the order the memoir gives. From the memoir of Pyotr Volkovitsky (https://7iskusstv.com/2016/Nomer5/Volkovicky1.php), not checked against records.
+0 @F88@ FAM
+1 HUSB @I222@
+1 WIFE @I94@
+1 CHIL @I223@
+1 CHIL @I224@
+1 CHIL @I225@
+1 CHIL @I226@
+1 MARR
+2 DATE 1876
+2 PLAC Prague
+0 @F89@ FAM
+1 HUSB @I227@
+1 WIFE @I93@
+1 CHIL @I228@
+1 CHIL @I229@
+1 CHIL @I230@
+1 CHIL @I231@
+1 CHIL @I232@
+0 @F90@ FAM
+1 HUSB @I233@
+1 WIFE @I92@
+0 @F91@ FAM
+1 HUSB @I234@
+1 WIFE @I91@
+0 @F92@ FAM
+1 HUSB @I88@
+1 WIFE @I235@
+1 CHIL @I236@
+1 CHIL @I237@
+1 CHIL @I238@
+1 CHIL @I239@
+1 CHIL @I240@
+1 CHIL @I241@
+1 CHIL @I242@
+1 CHIL @I243@
+1 CHIL @I244@
+0 @F93@ FAM
+1 HUSB @I245@
+1 WIFE @I74@
+1 CHIL @I246@
+1 MARR
+2 NOTE Russian Wikipedia gives 1838, which does not fit her birth in 1827; one of the two is wrong.
+0 @F94@ FAM
+1 HUSB @I75@
+1 WIFE @I247@
+0 @F95@ FAM
+1 HUSB @I248@
+1 WIFE @I77@
+0 @F96@ FAM
+1 HUSB @I249@
+1 WIFE @I78@
+0 @F97@ FAM
+1 HUSB @I79@
+1 WIFE @I250@
+0 @F98@ FAM
+1 HUSB @I29@
+1 WIFE @I251@
+1 CHIL @I252@
+1 CHIL @I253@
+1 MARR
+2 DATE 1897
+2 PLAC St. Petersburg, Russian Empire
+2 NOTE Tomazov gives 1897; Russian Wikipedia 1898.
 0 TRLR

@@ -9,6 +9,14 @@ Newest first. Each one is a tagged snapshot of this repository on GitHub.
 
 ## 2026-12-23
 
+* **The other new spouses and children in the master tree.** 32 people in 11 families, each record naming its source and marked as unchecked web research; none have Wiki pages. The tree is now 266 people and 98 families
+  * Sofya Trepova's husband Count Mikhail (Moritz) von Nieroth and their sons Fyodor, Alexei, Georgy and Mikhail
+  * Yelizaveta Trepova's husband Alexander Mosolov and their children Irina, Natalya, Alexander, Maria and Dmitry
+  * Yuliya's husband Dmitry Sukhodolsky and Yevgeniya's husband K. M. Albertov
+  * Yegor Horvat's wife Sofia Zavinovskaya and their nine children, named without dates
+  * Sergei Danilovich's sons- and daughters-in-law: Andrei Podolinsky, with a son Sergei (b. 1850); Ekaterina Demidova; Alexei Gudim-Levkovich; Alexander Berdyaev; and Ekaterina Khlopova, whose patronymic the sources disagree on
+  * Fyodor Maximilianovich von Nieroth's wife Daria Cantacuzène and their children Mikhail and Darya
+  * Left out: spouses of that next generation, and anyone who may be living
 * **Matilda's husband and children in the master tree.** Vladimir Ildefonsovich Volkovitsky (1852–1909), lieutenant general, and the eight children, as one family married in 1880: Vladimir (b. 1881, missing in Poland in 1939), Alexei, Mstislav and Svyatoslav, all lost in the Civil War, Alexandra, who married Pyotr Gelvikh, Oleg (b. 1895, died in Turkestan in the 1920s), Olga (b. about 1897 in Warsaw) and Militina. All from the Volkovitsky memoir, which I read with Claude; none have Wiki pages. The tree is now 234 people and 87 families
 * **Placeholder banners.** The 80-odd placeholder pages that gained research notes today no longer say they hold only what Geni or Ferrand records: the banner now points to the notes, and still says nothing is checked against original records
 * **Mathilda and Melitina merged.** They are one woman, so there is now one page and one person in the master tree (225 people): [Matilda Vladimirovna Kudasheva Volkovitskaya](Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md) (1857–1943). The Mathilda folder was renamed and the Melitina folder removed; her brothers' and sister's pages link to the new one, and the merged page keeps both old spellings, both sources and all the research notes. Birth stays 1857, from Ferrand and Lobanov-Rostovsky, with Geni's 1 May 1858 beside it until the Kiev record is read; death is Warsaw, 1943, from the memoir alone. Her husband and eight children were added to the tree later (above)
@@ -24,7 +32,7 @@ Newest first. Each one is a tagged snapshot of this repository on GitHub.
 * **Kudashev dates that disagree with the pages,** noted there: Vladimir Vladimirovich dying in 1957 in one list against 1922; Yekaterina born 1832 against 1831; Sergei Danilovich born 1796 against 1795; and Lobanov gives Ivan Vasilyevich five sons, without Michel
 * **Guirey** is probably Alexei Shan-Girey (1861–1916), press inspector in Vilna; not certain, since the source names no family
 * **Still nothing** on Alexandre son of Alexandre, Jane Dautokov, Ruth von Elert, Tamara Politansky, Tamara (1953–1973) or Claudia Nikolaiev. An article on three generations of the Kabardian Kudashevs (kbsu.elpub.ru) would not load and may cover the first two
-* **To decide:** whether to add the new husbands and children to the master tree; whether to keep a copy of Tomazov's PDF here
+* **To decide:** whether to keep a copy of Tomazov's PDF here
 * **Web search for the Ferrand placeholders.** With Claude I searched the web for the people on the placeholder pages made from Ferrand, leaving out the living. 58 pages now have a `## Research Notes` section dated today, each line with its source. Nothing Ferrand says was changed, no folder was renamed, and the master tree is untouched: these are leads, not yet checked against records
 * **Ivan is the diplomat.** [Ivan Kudashev](Wiki/Ivan-Kudashev-1859-1933/README-Ivan-Kudashev-1859-1933.md) (1859–1933) is Иван Александрович, envoy to Denmark and to Belgium and ambassador to Spain, brother of Nikolai the envoy to China, and by marriage brother-in-law of the foreign minister Izvolsky. Russian Wikipedia has his career
 * **Nicolas Vsevolodovitch is the poet.** [Nicolas Vsevolodovitch](Wiki/Nicolas-Vsevolodovitch-Kudashev-1903-1978/README-Nicolas-Vsevolodovitch-Kudashev-1903-1978.md) (1903–1978), my grandmother's first cousin, is the émigré poet Prince Николай Кудашев: White army volunteer at sixteen, cadet and hussar in Yugoslavia, in America from 1949, buried at Novo-Diveevo, author of *Тени* (1978)
