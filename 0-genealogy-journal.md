@@ -4,7 +4,7 @@
 
 Newest first. Each one is a tagged snapshot of this repository on GitHub.
 
-* [v1.1.0](https://github.com/theo-armour/genealogy/releases/tag/v1.1.0) — 2026-12-22 — The wider Kudashev family: the Kudashev tree from Ferrand, 102 placeholder pages made from it, and a master tree of 226 people
+* [v1.1.0](https://github.com/theo-armour/genealogy/releases/tag/v1.1.0) — 2026-12-23 — The Kudashev side moves out: its 162 biographies, documents and GEDCOM file now live in the Koudacheff family repo, with placeholders left here; the master tree has 254 people
 * [v1.0.0](https://github.com/theo-armour/genealogy/releases/tag/v1.0.0) — 2026-11-22 — First numbered snapshot: 66 biographies, the master GEDCOM tree and the ancestor fan chart
 
 ## 2026-12-23
