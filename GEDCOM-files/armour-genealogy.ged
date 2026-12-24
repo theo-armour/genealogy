@@ -1841,7 +1841,6 @@
 1 CHIL @I70@
 1 CHIL @I71@
 1 CHIL @I72@
-1 CHIL @I179@
 0 @F11@ FAM
 1 HUSB @I27@
 1 WIFE @I28@
@@ -2098,23 +2097,32 @@
 1 SOUR @S1@
 2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Edmund-Armour-1899-1912/README-Edmund-Armour-1899-1912.md
 0 @I69@ INDI
-1 NAME Melitina Vladimirovna /Kudasheva/
-2 GIVN Melitina Vladimirovna
+1 NAME Matilda Vladimirovna /Kudasheva/
+2 GIVN Matilda Vladimirovna
 2 SURN Kudasheva
-1 NAME Melitina Vladimirovna /Volkovitskaya/
+2 NPFX Princess
+1 NAME Matilda Vladimirovna /Volkovitskaya/
 2 TYPE married
+1 NAME Mathilda Wladimirovna /Koudachev/
+2 TYPE aka
+1 NAME Melitina Vladimirovna /Kudasheva/
+2 TYPE aka
 1 SEX F
 1 BIRT
-2 DATE 1 MAY 1858
-2 PLAC Russia
+2 DATE 1857
+2 NOTE Ferrand and Lobanov-Rostovsky give 1857. Geni gives 1 May 1858, Russia, citing a Kiev church record not yet read.
+1 DEAT
+2 DATE 1943
+2 PLAC Warsaw, Poland
+2 NOTE From the memoir of her great-grandson Pyotr Volkovitsky (https://7iskusstv.com/2016/Nomer5/Volkovicky1.php).
 1 FAMC @F10@
-1 NOTE Placeholder: facts from Geni only, not yet checked.
+1 NOTE Placeholder: Ferrand's Mathilda and Geni's Melitina, merged as one woman on 23 December 2026. Married Vladimir Ildefonsovich Volkovitsky (1852-1909) in 1880; eight children. Not yet checked against records.
 1 REFN geni:6000000092447109241
 2 TYPE Geni
-1 REFN Melitina-Vladimirovna-Kudasheva-Volkovitskaya-1858-unknown
+1 REFN Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Melitina-Vladimirovna-Kudasheva-Volkovitskaya-1858-unknown/README-Melitina-Vladimirovna-Kudasheva-Volkovitskaya-1858-unknown.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md
 0 @I70@ INDI
 1 NAME Vladimir Vladimirovich /Kudashev/
 2 GIVN Vladimir Vladimirovich
@@ -3922,23 +3930,6 @@
 2 TYPE Wiki
 1 SOUR @S1@
 2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Irina-Sirotinine-1925/README-Irina-Sirotinine-1925.md
-0 @I179@ INDI
-1 NAME Mathilda Wladimirovna /Kudasheva/
-2 GIVN Mathilda Wladimirovna
-2 SURN Kudasheva
-2 NPFX Princess
-1 NAME Mathilda Wladimirovna /Koudachev/
-2 TYPE aka
-1 SEX F
-1 BIRT
-2 DATE 1857
-1 DEAT Y
-1 FAMC @F10@
-1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
-1 REFN Mathilda-Wladimirovna-Kudasheva-1857-unknown
-2 TYPE Wiki
-1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Mathilda-Wladimirovna-Kudasheva-1857-unknown/README-Mathilda-Wladimirovna-Kudasheva-1857-unknown.md
 0 @I180@ INDI
 1 NAME Alexis Alexéiévitch /Guirey/
 2 GIVN Alexis Alexéiévitch
