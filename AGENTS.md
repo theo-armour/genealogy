@@ -13,7 +13,7 @@ My family history: lineage, profiles of family members, source documents and exp
 - [Armour/](Armour/), [Burrage/](Burrage/), [Shirk/](Shirk/) — one folder per grandparent's birth surname. The fourth, [Kudashev/](Kudashev/), moved to the Koudacheff repo's `documents` folder on 2026-12-23; what is left here is a pointer and the private notes.
 - [Peeps-in-My-Family.md](Peeps-in-My-Family.md) — notable people in the four families. The dated copies beside it are my backups; leave them alone.
 - [Online-Genealogy/](Online-Genealogy/) — Geni, Ancestry, MyHeritage and WikiTree notes.
-- [GEDCOM-files/](GEDCOM-files/) — the hand-maintained master tree, [armour-genealogy.ged](GEDCOM-files/armour-genealogy.ged) (one undated file, updated in place), and the dated online-service exports in `2025/`, kept as exported.
+- [GEDCOM-files/](GEDCOM-files/) — the hand-maintained master tree, [armour-genealogy.ged](GEDCOM-files/armour-genealogy.ged) (one undated file, updated in place). The dated online-service exports hold details of living people, so they are kept in the git-ignored `.private/GEDCOM-exports/` folder, as exported; never commit them.
 - [Documents/](Documents/) — working notes, kept as history.
 - [0-genealogy-agenda.md](0-genealogy-agenda.md), [0-genealogy-journal.md](0-genealogy-journal.md) — priorities and dated notes (newest first).
 - [index.html](index.html) — TooToo instance that browses this repo (generated; treat as read-only).

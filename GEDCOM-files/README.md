@@ -1,6 +1,6 @@
 # GEDCOM Files ~ Read Me
 
-Family tree exports from the online services, named by export date, in [2025/](2025/) and [2026/](2026/). These are source files and stay exactly as exported.
+My master family tree, and notes on the exports it draws on. The exports themselves are private: see [Exports](#exports).
 
 The master tree, which I maintain by hand, is [armour-genealogy.ged](armour-genealogy.ged).
 
@@ -25,18 +25,18 @@ When a biography is added, add the person to the tree with this line, and give t
 
 ## Start here
 
-* [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html) ~ my viewer: opens the master tree (the exports below are left out, since they hold details of living people), links people to their Wiki pages and shows the biographies ~ source in its own repo, [theo-armour/gedcom-viewer](https://github.com/theo-armour/gedcom-viewer)
+* [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html) ~ my viewer: opens the master tree (the exports are left out, since they hold details of living people), links people to their Wiki pages and shows the biographies ~ source in its own repo, [theo-armour/gedcom-viewer](https://github.com/theo-armour/gedcom-viewer)
 * [0-gedcom.md](0-gedcom.md) ~ notes and links on the GEDCOM format, and the viewer I like
 
 ## Exports
 
-* [2026-12-22-export-geni/export-Ancestors.ged](2026/2026-12-22-export-geni/export-Ancestors.ged) ~ Geni, ancestors ~ 2,532 people, the most the export form offered, so probably cut off there ~ against 2,376 in August 2025
-* [2026-12-22-export-geni/export-BloodTree.ged](2026/2026-12-22-export-geni/export-BloodTree.ged) ~ Geni, blood tree ~ 2,532 people, against 2,160 in August 2025
-* [2025-08-30-export-geni/export-Ancestors.ged](2025/2025-08-30-export-geni/export-Ancestors.ged) ~ Geni, ancestors
-* [2025-08-18-export-geni/export-BloodTree.ged](2025/2025-08-18-export-geni/export-BloodTree.ged) ~ Geni, blood tree
-* [2025-08-18-myheritage-armour.ged](2025/2025-08-18-myheritage-armour.ged) ~ MyHeritage
-* [2025-08-18-armour-ferte.ged](2025/2025-08-18-ancestry-armour-fert%C3%A9/2025-08-18-armour-ferte.ged) ~ Ancestry
-* [2025-08-28-matthew-family-tree.ged](2025/2025-08-28-matthew-family-tree.ged) ~ from Matthew ~ see [fiverr/](../Online-Genealogy/fiverr/)
-* [2025-08-23-carley-armour-family-tree.ged](2025/2025-08-23-carley-armour-family-tree.ged) ~ from Jeff Carley ~ see [fiverr/](../Online-Genealogy/fiverr/)
+The family tree exports from the online services hold details of living people, so since 2026-12-24 they are kept privately and are no longer in this repo. Biographies that cite a file in `GEDCOM-files/2025/` or `GEDCOM-files/2026/` mean these. They stay exactly as exported.
 
-The Ancestry export is also kept as downloaded, in [2025-08-18-ancestry-armour-ferté.zip](2025/2025-08-18-ancestry-armour-fert%C3%A9.zip). The unzipped file was renamed from `Armour - Ferté.ged` and differs from the zipped one only in its line endings.
+* `2026-12-22-export-geni/export-Ancestors.ged` ~ Geni, ancestors ~ 2,532 people, the most the export form offered, so probably cut off there ~ against 2,376 in August 2025
+* `2026-12-22-export-geni/export-BloodTree.ged` ~ Geni, blood tree ~ 2,532 people, against 2,160 in August 2025
+* `2025-08-30-export-geni/export-Ancestors.ged` ~ Geni, ancestors
+* `2025-08-18-export-geni/export-BloodTree.ged` ~ Geni, blood tree
+* `2025-08-18-myheritage-armour.ged` ~ MyHeritage
+* `2025-08-18-armour-ferte.ged` ~ Ancestry ~ also kept as downloaded, in a zip
+* `2025-08-28-matthew-family-tree.ged` ~ from Matthew
+* `2025-08-23-carley-armour-family-tree.ged` ~ from Jeff Carley

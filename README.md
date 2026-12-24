@@ -65,9 +65,8 @@ Much of the data that is here has been collected via online web genealogy servic
 
 * <https://www.geni.com/family-tree/index/6000000004118029730>
 
-View of the GEDCOM files exported from Geni 2025-08-18
+View of a GEDCOM file exported from Geni
 
-* <https://pewu.github.io/topola-viewer/#/view?url=https://theo-armour.github.io/genealogy/GEDCOM-files/2025/2025-08-18-export-geni/export-BloodTree.ged>
 * <https://pewu.github.io/topola-viewer/#/view?url=https://koudacheff.github.io/Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged>
 
 ### Ancestry.com

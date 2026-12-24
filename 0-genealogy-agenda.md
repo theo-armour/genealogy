@@ -17,7 +17,8 @@
 
 ## GEDCOM Viewer
 
-* The online-service exports in `GEDCOM-files/2025/` hold details of living people. The viewer no longer offers them, but they're still in the repo, and the home README links to them through Topola. Decide whether to keep, trim or remove them.
+* ~~The online-service exports hold details of living people. Decide whether to keep, trim or remove them.~~ ✅ 2026-12-24 ~ moved out of the repo to a private folder
+* The exports are still in the git history and in the v1.0.0 and v1.1.0 releases. Decide whether to purge them.
 
 ## Open Questions
 

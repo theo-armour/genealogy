@@ -155,7 +155,6 @@ According to the Geni chart, Theo descends from John Howland, a passenger on the
 * [Theo's Newsletter](https://theoarmour.substack.com/) ~ on Substack
 * [Medium](https://ta.medium.com/) ~ essays and posts
 * [WordPress](https://theoa.wordpress.com/about/) ~ blog, with an "About Theo" page
-* <https://pewu.github.io/topola-viewer/#/view?url=https://theo-armour.github.io/genealogy/GEDCOM-files/2025/2025-08-18-export-geni/export-BloodTree.ged> ~ interactive blood-line tree
 * <https://www.geni.com/family-tree/index/6000000004118029730>
 
 ## Open questions
