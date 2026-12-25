@@ -2699,6 +2699,7 @@
 1 DEAT
 2 DATE 1922
 1 FAMC @F10@
+1 FAMS @F100@
 1 NOTE Placeholder: facts from Geni only, not yet checked.
 1 REFN geni:364589561310013688
 2 TYPE Geni
@@ -5334,4 +5335,67 @@
 1 MARR
 2 DATE 7 AUG 1835
 2 PLAC Gatchina, Russian Empire
+0 @I256@ INDI
+1 NAME Vladimir Vladimirovich /Kudashev/
+2 GIVN Vladimir Vladimirovich
+2 SURN Kudashev
+2 NPFX Prince
+1 NAME Vladimir V. /Koudacheff/
+2 TYPE aka
+1 SEX M
+1 BIRT
+2 DATE 1891
+2 NOTE From a typed family list (https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0027.jpg). His obituary gives his age at death as sixty-five and his birthplace as "Giromir, near Kieff".
+1 DEAT
+2 DATE 1957
+2 PLAC New York, New York, USA
+1 FAMC @F100@
+1 FAMS @F101@
+1 NOTE Captain in the Empress's Guards Lancers. The typed list names his wife as Fanny Carlovna, Baroness Standertskyold. His obituary (https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0004.jpg) says his first two marriages ended in divorce, and that he was survived by his wife, the former Lucy Marsh Leggett, and two daughters by a previous marriage. Not checked against records.
+1 SOUR @S1@
+2 PAGE https://koudacheff.github.io/#Wiki/Marion-Scheinberger-Koudacheff-unknown-unknown/README-Marion-Scheinberger-Koudacheff-unknown-unknown.md
+0 @I257@ INDI
+1 NAME Irene Vladimirovna /Kudasheva/
+2 GIVN Irene Vladimirovna
+2 SURN Kudasheva
+2 NPFX Princess
+1 NAME Irene /Scheinberger/
+2 TYPE married
+1 SEX F
+1 BIRT
+2 DATE 1915
+2 NOTE From a typed family list (https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0027.jpg).
+1 FAMC @F101@
+1 FAMS @F102@
+1 NOTE Her father's obituary of 1957 calls her Mrs. Irene Scheinberger of Rome. No date of death found. Not checked against records.
+1 SOUR @S1@
+2 PAGE https://koudacheff.github.io/#Wiki/Marion-Scheinberger-Koudacheff-unknown-unknown/README-Marion-Scheinberger-Koudacheff-unknown-unknown.md
+0 @I258@ INDI
+1 NAME Marion /Scheinberger-Koudacheff/
+2 GIVN Marion
+2 SURN Scheinberger-Koudacheff
+1 SEX F
+1 BIRT
+2 DATE BET 1930 AND 1934
+2 NOTE Early 1930s, by Theo Armour's recollection of her age. No record found. Her mother, born in 1915, would have been 19 at most.
+1 DEAT
+2 DATE ABT 2021
+2 NOTE By Theo Armour's recollection, aged about 90. No record found.
+1 FAMC @F102@
+1 NOTE Keeper of her grandfather's family papers. With Theo Armour she started the family web site of 2007-2010.
+1 REFN Marion-Scheinberger-Koudacheff-unknown-unknown
+2 TYPE Wiki
+1 SOUR @S1@
+2 PAGE https://koudacheff.github.io/#Wiki/Marion-Scheinberger-Koudacheff-unknown-unknown/README-Marion-Scheinberger-Koudacheff-unknown-unknown.md
+0 @F100@ FAM
+1 HUSB @I70@
+1 CHIL @I256@
+1 NOTE From the typed family list, which also names a wife, Nina Nicolaevna Masanova, and two other sons, George (1895) and Eugeni (1897-1924).
+0 @F101@ FAM
+1 HUSB @I256@
+1 CHIL @I257@
+0 @F102@ FAM
+1 WIFE @I257@
+1 CHIL @I258@
+1 NOTE Marion's father is not named in any source found.
 0 TRLR

@@ -6,7 +6,7 @@ The master tree, which I maintain by hand, is [armour-genealogy.ged](armour-gene
 
 ## Master tree
 
-* [armour-genealogy.ged](armour-genealogy.ged) ~ GEDCOM 5.5.1, UTF-8 ~ one person for each Wiki biography (66), plus 10 people needed to connect them, plus 47 brothers and sisters of my ancestors with placeholder Wiki pages (facts from Geni only, each with a NOTE saying so), plus 102 people from the Kudashev tree below, also with placeholder Wiki pages (facts from Ferrand and the descendant chart only; the living by name only), plus 41 husbands, wives and children found by web research on 23 December 2026, without Wiki pages (each with a NOTE naming its source and saying it is not checked); two of the placeholders, Mathilda and Melitina, were merged that day as one woman, so 266 people and 98 families in all ~ facts taken from the biographies, each person cited to their Wiki page and given a `REFN` of `TYPE Wiki` naming their Wiki folder (the GEDCOM Viewer uses it for biography links), with notes where sources disagree ~ living people by name only ~ [open in Topola](https://pewu.github.io/topola-viewer/#/view?url=https://theo-armour.github.io/genealogy/GEDCOM-files/armour-genealogy.ged)
+* [armour-genealogy.ged](armour-genealogy.ged) ~ GEDCOM 5.5.1, UTF-8 ~ one person for each Wiki biography (66), plus 10 people needed to connect them, plus 47 brothers and sisters of my ancestors with placeholder Wiki pages (facts from Geni only, each with a NOTE saying so), plus 102 people from the Kudashev tree below, also with placeholder Wiki pages (facts from Ferrand and the descendant chart only; the living by name only), plus 41 husbands, wives and children found by web research on 23 December 2026, without Wiki pages (each with a NOTE naming its source and saying it is not checked), plus Marion Scheinberger-Koudacheff, and her mother and grandfather to connect her, added 24 December 2026; two of the placeholders, Mathilda and Melitina, were merged on 23 December as one woman, so 271 people and 102 families in all ~ facts taken from the biographies, each person cited to their Wiki page and given a `REFN` of `TYPE Wiki` naming their Wiki folder (the GEDCOM Viewer uses it for biography links), with notes where sources disagree ~ living people by name only ~ [open in Topola](https://pewu.github.io/topola-viewer/#/view?url=https://theo-armour.github.io/genealogy/GEDCOM-files/armour-genealogy.ged)
 
 It's one undated file, updated in place; git keeps the earlier versions. Started 22 November 2026.
 
@@ -21,7 +21,7 @@ When a biography is added, add the person to the tree with this line, and give t
 
 ## Kudashev tree from Ferrand
 
-* ➡️ **Moved.** `kudashev-ferrand.ged` is now [kudashev-genealogy.ged](https://koudacheff.github.io/#GEDCOM-files/README.md) in the Koudacheff family repo, since 2026-12-23. The dated copy [kudashev-ferrand-2026-12-22-19-58.ged](kudashev-ferrand-2026-12-22-19-58.ged) stays here
+* ➡️ **Moved.** `kudashev-ferrand.ged` is now [kudashev-genealogy.ged](https://koudacheff.github.io/#GEDCOM-files/README.md) in the Koudacheff family repo, since 2026-12-23. The dated copy of 22 December is kept privately, since it holds details of living people
 
 ## Start here
 
