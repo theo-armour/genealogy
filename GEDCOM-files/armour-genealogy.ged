@@ -2340,6 +2340,8 @@
 1 CHIL @I02@
 1 MARR
 2 DATE 2 FEB 1919
+2 PLAC Stockholm, Sweden
+2 NOTE Ferrand, p. 7.
 0 @F03@ FAM
 1 HUSB @I07@
 1 WIFE @I08@
@@ -2518,8 +2520,15 @@
 1 WIFE @I51@
 1 CHIL @C13@
 1 MARR
-2 DATE 1922
+2 TYPE Religious
+2 DATE 23 APR 1922
 2 PLAC Florence, Italy
+2 NOTE Church wedding. Ferrand (p. 7) and Ikonnikov give 10/23 April 1922: 10 April Old Style, 23 April New Style. https://koudacheff.github.io/#Life-Events/1922-04-23-wedding-in-florence/README-1922-04-23-wedding-in-florence.md
+1 MARR
+2 TYPE Civil
+2 DATE 22 MAY 1922
+2 PLAC City hall, Florence, Italy
+2 NOTE Florence marriage register of 1922, part 1, volume 3, no. 820. https://koudacheff.github.io/#Life-Events/1922-05-22-civil-marriage/README-1922-05-22-civil-marriage.md
 0 @F26@ FAM
 1 HUSB @C12@
 1 WIFE @I52@
@@ -3447,6 +3456,9 @@
 1 FAMC @F33@
 1 FAMS @F34@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
+1 NOTE Possible missing generation: he may be a grandson of Koudache mourza, through a son named Semenei, and not a son. The sources disagree, so the line of descent is left as Ferrand gives it.
+2 CONT For Semenei: Geni, Russian Wikipedia and Bulat Aznabaev (2016) make Semenei his father. A record of 1608 calls him "Chepai murza Semeneev", and Ikonnikov "syn Semeneev", son of Semenei.
+2 CONT For Koudache: Ferrand (p. 5) makes him Koudache's son, and Ikonnikov numbers him so despite the name. Isheev and Akchurin (2008), who cite the 1608 record, also call him a son of Kudash in another place.
 1 REFN geni:6000000002789427092
 2 TYPE Geni
 1 REFN Tchepai-mourza-Kudashev-unknown-unknown
@@ -4555,7 +4567,8 @@
 2 GIVN Maria del Pilar
 2 SURN Robert
 1 SEX F
-1 NOTE Living. Personal details are omitted.
+1 DEAT Y
+2 NOTE Assumed dead by Theo Armour, 25 December 2026. No date or record found yet.
 1 FAMC @F71@
 1 FAMS @F72@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
@@ -5193,6 +5206,10 @@
 0 @F72@ FAM
 1 HUSB @I15@
 1 WIFE @I182@
+1 MARR
+2 DATE 26 MAY 1962
+2 PLAC Palamós, Spain
+2 NOTE Ferrand, p. 7.
 0 @F73@ FAM
 1 HUSB @I185@
 1 WIFE @I186@
