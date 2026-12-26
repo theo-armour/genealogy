@@ -1,16 +1,16 @@
 # Anne Bell Shirk Burrage
 
-🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Anne-Bell-Burrage-1890-1983)
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Anne-Bell-Burrage-1893-1983)
 
 ![Anne Bell Burrage](images/anne-burrage.jpg)
 
 | `anne-burrage.jpg` | Anne Bell Burrage (born Shirk). The date and photographer are not recorded.[1] | Family / Herb Society of America collections |
 
-**Anne Bell Burrage**, born **Anne Bell Shirk** (6 October 1893 – August 1983; see Open questions for the year of birth and the day of death), also known as Mrs Albert C. Burrage Jr, was an American gardener and civic organizer. She was one of the seven founders of The Herb Society of America, which was formally organized at her home in Ipswich, Massachusetts, on 23 August 1933, and she was its first president, in 1933–34.[2][3] In 1951 she became the first president of the Castle Hill Foundation, set up to help manage the Castle Hill estate at Ipswich.[10] She was born in Philadelphia, the daughter of the architect J. C. Marshall Shirk, and married Albert Cameron Burrage Jr of Boston in 1915.[1][6][8] She was the maternal grandmother of Theo Armour.[1]
+**Anne Bell Burrage**, born **Anne Bell Shirk** (6 October 1893 – August 1983; see Open questions for the day of death), also known as Mrs Albert C. Burrage Jr, was an American gardener and civic organizer. She was one of the seven founders of The Herb Society of America, which was formally organized at her home in Ipswich, Massachusetts, on 23 August 1933, and she was its first president, in 1933–34.[2][3] In 1951 she became the first president of the Castle Hill Foundation, set up to help manage the Castle Hill estate at Ipswich.[10] She was born in Philadelphia, the daughter of the architect J. C. Marshall Shirk, and married Albert Cameron Burrage Jr of Boston in 1915.[1][6][8] She was the maternal grandmother of Theo Armour.[1]
 
 | **Anne Bell Shirk Burrage** | |
 | :--- | :--- |
-| **Born** | 6 October 1893 (most sources; the profile page gives 1890)<br>Philadelphia, Pennsylvania |
+| **Born** | 6 October 1893<br>Philadelphia, Pennsylvania |
 | **Baptized** | 24 June 1894, Philadelphia (according to two family trees) |
 | **Died** | August 1983 (22 or 28 August; see Open questions)<br>Ipswich, Massachusetts |
 | **Resting place** | Highland Cemetery, Ipswich |
@@ -21,7 +21,7 @@
 
 ## Family and early life
 
-Anne Bell Shirk was born in Philadelphia on 6 October 1893, according to the Geni, MyHeritage and three Ancestry-derived family trees and to a headstone transcription.[13][14][15][16][17][22] The profile page in this repository gives the same day and month but the year 1890.[1] Two of the trees record her baptism at Philadelphia on 24 June 1894, citing the Historical Society of Pennsylvania's church and town records.[15][17]
+Anne Bell Shirk was born in Philadelphia on 6 October 1893, according to the Geni, MyHeritage and three Ancestry-derived family trees and to a headstone transcription.[13][14][15][16][17][22] The old profile page in this repository gave the same day and month but the year 1890.[1] Two of the trees record her baptism at Philadelphia on 24 June 1894, citing the Historical Society of Pennsylvania's church and town records.[15][17]
 
 Her father, James Carson Marshall Shirk (1865–1918), also recorded in family records as James Cameron Marshall Shirk, was a Philadelphia architect who had studied at the École des Beaux-Arts in Paris, and the son of the Union naval officer [James Whitehill Shirk](https://theo-armour.github.io/genealogy/#Wiki/James-Whitehill-Shirk-1832-1873/README-James-Whitehill-Shirk-1832-1873.md).[7] One family tree gives the marriage of her parents at Philadelphia on 20 April 1892, citing the same church records.[15]
 
@@ -75,7 +75,7 @@ She died at Ipswich in August 1983. The Geni record gives 22 August 1983; MyHeri
 
 ## Open questions
 
-* **Year of birth.** The profile page, the folder name and the Peeps page give 1890.[1] The Geni record itself, as exported, gives 1893, although the profile page quotes Geni.[13] Every family tree export in this repository, and a headstone transcription, give 6 October 1893.[13][14][15][16][17][22] Two trees give a baptism in June 1894, and one gives her parents' marriage in April 1892, both of which fit 1893 better than 1890.[15][17] No birth record has been seen.
+* **Year of birth.** This repository now uses 1893. Until 25 December 2026 the profile page, the folder name and the Peeps page gave 1890.[1] The Geni record itself, as exported, gives 1893, although the profile page quoted Geni.[13] Every family tree export in this repository, and a headstone transcription, give 6 October 1893.[13][14][15][16][17][22] Two trees give a baptism in June 1894, and one gives her parents' marriage in April 1892, both of which fit 1893 better than 1890.[15][17] No birth record has been seen.
 * **Day of death.** Geni and the profile page give 22 August 1983 (the Cynthia biography follows this); MyHeritage and the headstone transcription give 28 August 1983.[1][13][14][22] The Social Security Death Index, as cited, gives only the month.[15]
 * **Where the Society was founded.** The Society's history page says it was formally organized at her Ipswich home on 23 August 1933; its archives inventory says the first organizational meeting was held in Wenham.[2][3] These may be two different meetings.
 * **"Born into a prominent Boston family."** The *Life* section of the profile page says this.[1] She was born in Philadelphia to a Philadelphia and Arkansas family and married into the Boston Burrage family; the Peeps page says "Married into".[1][6][7]
@@ -91,7 +91,6 @@ She died at Ipswich in August 1983. The Geni record gives 22 August 1983; MyHeri
 
 Points that family knowledge or family papers may settle. Each links to a conflict described above.
 
-* **Year of birth.** Every family-tree export and a headstone transcription give 6 October 1893; the folder name, the profile page and *Peeps* give 1890. Which is right? If it is 1893, the folder `Anne-Bell-Burrage-1890-1983` would be renamed and the links to it updated.
 * **Day of death.** 22 August 1983 (profile page, Geni) or 28 August 1983 (MyHeritage, headstone transcription)? The Cynthia biography currently follows 22 August.
 * **The profile page's "born into a prominent Boston family".** She was born in Philadelphia and married into the Burrages. Should that sentence change?
 * **"She gathered six fellow gardeners."** The Society describes a study group of seven friends without saying who brought them together. Is there a family account that she was the one who gathered them?
@@ -129,7 +128,7 @@ Points that family knowledge or family papers may settle. Each links to a confli
 
 ## Further research
 
-* Her birth record or the 1894 baptism entry (Historic Pennsylvania Church and Town Records, reel 638), to settle 1890 or 1893.
+* Her birth record or the 1894 baptism entry (Historic Pennsylvania Church and Town Records, reel 638), to confirm 1893.
 * Her death record and any obituary of August 1983, in the *Ipswich Chronicle*, the *Boston Globe* or the Herb Society's newsletter.
 * The 1915 wedding reports in the *Boston Evening Transcript* (7 April) and the *Daily Arkansas Gazette* (28 March).
 * Dorothy G. Spencer's history *The Herb Society of America, 1933–1993*, and the founders' and presidents' files in the Society's archives, for her part in the founding and for the Wenham and Ipswich meetings.

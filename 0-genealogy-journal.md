@@ -7,6 +7,16 @@ Newest first. Each one is a tagged snapshot of this repository on GitHub.
 * [v1.1.0](https://github.com/theo-armour/genealogy/releases/tag/v1.1.0) — 2026-12-23 — The Kudashev side moves out: its 162 biographies, documents and GEDCOM file now live in the Koudacheff family repo, with placeholders left here; the master tree has 268 people
 * [v1.0.0](https://github.com/theo-armour/genealogy/releases/tag/v1.0.0) — 2026-11-22 — First numbered snapshot: 66 biographies, the master GEDCOM tree and the ancestor fan chart
 
+## 2026-12-25
+
+* **Anne Bell Burrage was born in 1893.** Her page, *Peeps* and her relatives' pages now say 6 October 1893, not 1890, and her folder is [Anne-Bell-Burrage-1893-1983](Wiki/Anne-Bell-Burrage-1893-1983/README-Anne-Bell-Burrage-1893-1983.md). Five family trees and a headstone transcription agree. Her page keeps a note of the old year, and no birth record has been seen yet
+* **Maria del Pilar Robert's folder renamed.** I assume she has died, so it is now `Maria-del-Pilar-Robert-1919-unknown`, here and in the Koudacheff repo. The master tree and the GEDCOM Viewer's lists have both new folder names
+* **README counts corrected.** 41 full biographies, 22 placeholders and 162 pointers to the Koudacheff wiki. The master tree has 271 people
+* **Achille Pelà's parents.** The README and the agenda said nobody names them. Ferrand does: Alfredo Pela and Elda Chiesa, without dates or places
+* **Private correspondence removed.** An email and a photograph that was shared for my own use only are out of Meredyth Whitehouse's folder
+* **Earhart photo moved.** `Norman-Armour-Amelia-Earhart.jpeg` is now in Norman Armour Sr.'s `images` folder
+* **Four files hidden from the file list.** `404.html`, `AGENTS.md`, `TooToo-MIT-license.txt` and `favicon.ico` no longer show in the site's tree. They are still in the repo. My own `LICENSE` still shows
+
 ## 2026-12-23
 
 * **Maximilian von Nieroth's parents added to the master tree.** Count Gustav Reinhold Johann von Nieroth (1799–1881) and Pauline von Stenger, with their marriage at Gatchina in 1835. Their pages are in the Koudacheff wiki; the GEDCOM Viewer's lists have both

@@ -3,9 +3,10 @@
 
 ## Roadmap
 
+* Add a Google Group for the genealogy project.
 * Start Genealogy Gear organization. genealophilia?
 * Transfer genealogy, Gedcom viewer, and timeline to the organization.
-* Set up Kudashev, Burrage, and Armour organizations.
+* Set up Burrage, and Armour organizations.
 
 
 ## Website
@@ -22,7 +23,7 @@
 
 ## Open Questions
 
-* 2026-11-22: Achille Pelà's parents ~ nothing here names them. Ask Sergio.
+* 2026-11-22: Achille Pelà's parents ~ Ferrand names them, Alfredo Pela and Elda Chiesa, but gives no dates or places. Ask Sergio.
 * 2026-11-22: Ida Watkins Shirk ~ daughter or granddaughter of George C. Watkins? The 1900 parish history and a 1915 newspaper disagree.
 
 ## Opening Prompt README <name>.mds ✅ done 2026-11-22

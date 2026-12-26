@@ -59,7 +59,7 @@ Fulton County, Arkansas, is named for him.[7]
 
 Hempstead wrote in 1890 that three daughters were born of the marriage: Mrs Moorhead Wright, "who is still living"; Mrs James M. Curran, afterwards Mrs George C. Watkins; and Mrs William Hunter. Fulton's name, he added, survived only as a given name among their descendants, "from the failure of any male line to perpetuate it".[4] The Encyclopedia of Arkansas names eight children and says that only Elizabeth, Sophia and Ida lived to be adults.[3]
 
-Sophia Fulton married first James M. Curran, a lawyer, and second Chief Justice George C. Watkins. The parish history of 1900 lists the children of the second marriage as Maria Louise, Elizabeth Wright (died), Georgie Claiborne and Ida Watkins, and adds: "Ida married Marshall Shirk; they have one daughter, Anne Bell Shirk."[5] Anne Bell Shirk, later [Anne Bell Burrage](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md), was Theo Armour's grandmother, the mother of [Cynthia Burrage Hovey](https://theo-armour.github.io/genealogy/#Wiki/Cynthia-Burrage-Hovey-1921-1983/README-Cynthia-Burrage-Hovey-1921-1983.md).[9][12]
+Sophia Fulton married first James M. Curran, a lawyer, and second Chief Justice George C. Watkins. The parish history of 1900 lists the children of the second marriage as Maria Louise, Elizabeth Wright (died), Georgie Claiborne and Ida Watkins, and adds: "Ida married Marshall Shirk; they have one daughter, Anne Bell Shirk."[5] Anne Bell Shirk, later [Anne Bell Burrage](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1893-1983/README-Anne-Bell-Burrage-1893-1983.md), was Theo Armour's grandmother, the mother of [Cynthia Burrage Hovey](https://theo-armour.github.io/genealogy/#Wiki/Cynthia-Burrage-Hovey-1921-1983/README-Cynthia-Burrage-Hovey-1921-1983.md).[9][12]
 
 ## Residences
 
@@ -109,7 +109,7 @@ Points that family knowledge or family papers may settle. Each links to a confli
 9. Ancestry- and FamilySearch-derived family tree, records for William Savin Fulton, Matilda Francis Howland, their children, Sophie Caroline Fulton, George Claiborne Watkins, Ida W Watkins and Anne Bell Shirk. For William it cites Find a Grave, *Appletons' Cyclopaedia of American Biography* and an Alabama marriage index (9 February 1823, Lauderdale); none of these records has been seen directly. `GEDCOM-files/2025/2025-08-28-matthew-family-tree.ged`
 10. "Fulton, William Savin". *Biographical Directory of the United States Congress*. Not seen: the site refused automated access. <https://bioguide.congress.gov/search/bio/F000425>
 11. "File:WSFulton.jpg". Wikimedia Commons. <https://commons.wikimedia.org/wiki/File:WSFulton.jpg>
-12. "Shirk Read Me", `Shirk/README-Shirk.md`, and the biography of Anne Bell Burrage, `Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md`, in this repository.
+12. "Shirk Read Me", `Shirk/README-Shirk.md`, and the biography of Anne Bell Burrage, `Wiki/Anne-Bell-Burrage-1893-1983/README-Anne-Bell-Burrage-1893-1983.md`, in this repository.
 
 ## Further research
 

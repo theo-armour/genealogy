@@ -46,7 +46,7 @@ Her husband died at Rosewood on 15 August 1844 and was buried in Mount Holly Cem
 
 The Encyclopedia of Arkansas names eight children and says that only Elizabeth, Sophia and Ida lived to be adults.[1] Hempstead wrote in 1890 of three daughters: Mrs Moorhead Wright, "who is still living"; Mrs James M. Curran, afterwards Mrs George C. Watkins; and Mrs William Hunter.[1] The Matthew tree's list, with dates that have not been checked, is: Elizabeth Rebecca (died 1894), David Peregrine (1826–1831), Mary Jane (1829–1835), Sophie Caroline (1830–1865), Hickory (1832–1835), Marie Ellen (1836–1839), Mary Juliet, and Ida W. (died 1886).[1][3]
 
-Sophia married first James M. Curran and second Chief Justice George C. Watkins. Their daughter Ida Watkins married Marshall Shirk, and their daughter Anne Bell Shirk, later [Anne Bell Burrage](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md), was Theo Armour's grandmother.[1][2]
+Sophia married first James M. Curran and second Chief Justice George C. Watkins. Their daughter Ida Watkins married Marshall Shirk, and their daughter Anne Bell Shirk, later [Anne Bell Burrage](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1893-1983/README-Anne-Bell-Burrage-1893-1983.md), was Theo Armour's grandmother.[1][2]
 
 ## Open questions
 

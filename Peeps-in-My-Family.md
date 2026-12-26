@@ -91,12 +91,12 @@ Great Uncle Allison was a far more dashing figure than my great-grandfather, Geo
 
 ## Anne Bell Burrage ~ Maternal grandmother
 
-<img src="https://theo-armour.github.io/genealogy/Wiki/Anne-Bell-Burrage-1890-1983/images/anne-burrage.jpg" alt="Anne Burrage" width="300">
-<img src="https://theo-armour.github.io/genealogy/Wiki/Anne-Bell-Burrage-1890-1983/images/1930~-unknown-anne-bell-burrage-in-diving-suit.jpg" alt="Anne Burrage" width="300">
+<img src="https://theo-armour.github.io/genealogy/Wiki/Anne-Bell-Burrage-1893-1983/images/anne-burrage.jpg" alt="Anne Burrage" width="300">
+<img src="https://theo-armour.github.io/genealogy/Wiki/Anne-Bell-Burrage-1893-1983/images/1930~-unknown-anne-bell-burrage-in-diving-suit.jpg" alt="Anne Burrage" width="300">
 
-📖 [More about Anne Bell Burrage in the family wiki →](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md)
+📖 [More about Anne Bell Burrage in the family wiki →](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1893-1983/README-Anne-Bell-Burrage-1893-1983.md)
 
-**1890 – 1983** | Founder of The Herb Society of America
+**1893 – 1983** | Founder of The Herb Society of America
 
 Anne Bell Burrage co-founded and shaped The Herb Society of America, formally established on August 23, 1933, at her home in Ipswich, Massachusetts. Married into a prominent Boston family, she gathered six fellow gardeners and horticulturists to form a society dedicated to the study and research of herbs. From this small gathering grew a national institution whose mission has endured for nearly a century, promoting botanical knowledge and horticultural education.
 
@@ -107,7 +107,7 @@ My grandma used creativity, design, joie de vivre, enthusiasm, imagination, gett
 
 
 ### Links & References
-* 📁 [Family wiki: Anne Bell Burrage](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md)
+* 📁 [Family wiki: Anne Bell Burrage](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1893-1983/README-Anne-Bell-Burrage-1893-1983.md)
 * <https://www.herbsociety.org/about/history.html> — Official Herb Society history
 * <https://www.herbsociety.org/> — The Herb Society of America
 

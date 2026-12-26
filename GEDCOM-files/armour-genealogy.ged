@@ -183,7 +183,7 @@
 1 BIRT
 2 DATE 6 OCT 1893
 2 PLAC Philadelphia, Pennsylvania, USA
-2 NOTE Most sources; the profile page gives 1890.
+2 NOTE Most sources; the old profile page gave 1890.
 1 DEAT
 2 DATE AUG 1983
 2 PLAC Ipswich, Massachusetts, USA
@@ -194,10 +194,10 @@
 1 FAMS @F03@
 1 REFN geni:6000000002789973022
 2 TYPE Geni
-1 REFN Anne-Bell-Burrage-1890-1983
+1 REFN Anne-Bell-Burrage-1893-1983
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1893-1983/README-Anne-Bell-Burrage-1893-1983.md
 0 @I09@ INDI
 1 NAME Albert Cameron /Burrage/ III
 2 GIVN Albert Cameron
@@ -4572,10 +4572,10 @@
 1 FAMC @F71@
 1 FAMS @F72@
 1 NOTE Placeholder: facts from Ferrand's chapter on the family only, not yet checked.
-1 REFN Maria-del-Pilar-Robert-1919
+1 REFN Maria-del-Pilar-Robert-1919-unknown
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Maria-del-Pilar-Robert-1919/README-Maria-del-Pilar-Robert-1919.md
+2 PAGE https://theo-armour.github.io/genealogy/#Wiki/Maria-del-Pilar-Robert-1919-unknown/README-Maria-del-Pilar-Robert-1919-unknown.md
 0 @I183@ INDI
 1 NAME Fernando /Robert/
 2 GIVN Fernando

@@ -6,7 +6,7 @@ My grandmother Anne Bell Burrage was born a Shirk, in Philadelphia. This folder 
 
 * [James Whitehill Shirk](../Wiki/James-Whitehill-Shirk-1832-1873/README-James-Whitehill-Shirk-1832-1873.md) (1832–1873) ~ my 2x-great-grandfather. A Union Navy commander in the Civil War; the destroyer USS Shirk was named after him
 * [James Carson Marshall Shirk](../Wiki/James-Cameron-Marshall-Shirk-1865-1918/README-James-Cameron-Marshall-Shirk-1865-1918.md) (1865–1918) ~ his son, my great-grandfather. An architect in Philadelphia. His middle name is given as Carson or Cameron
-* [Anne Bell Burrage](../Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md), born Shirk ~ his daughter, my grandmother. Her year of birth is uncertain
+* [Anne Bell Burrage](../Wiki/Anne-Bell-Burrage-1893-1983/README-Anne-Bell-Burrage-1893-1983.md), born Shirk ~ his daughter, my grandmother. Her year of birth is uncertain
 
 ## The Watkins and Fulton families
 

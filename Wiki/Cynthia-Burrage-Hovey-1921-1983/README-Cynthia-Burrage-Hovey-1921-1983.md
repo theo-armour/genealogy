@@ -14,7 +14,7 @@
 | **Died** | 12 September 1983 (aged 61)<br>New Haven County, Connecticut (most sources; see Open questions) |
 | **Education** | Beaver Country Day School<br>Mme. Boissier's School, Paris |
 | **Spouses** | [Norman Armour Jr](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Jr-1920-1978/README-Norman-Armour-Jr-1920-1978.md) (married 28 June 1941; divorced 1952)<br>Chandler Hovey Jr |
-| **Parents** | [Albert Cameron Burrage Jr](https://theo-armour.github.io/genealogy/#Wiki/Albert-Cameron-Burrage-Jr-1886-1978/README-Albert-Cameron-Burrage-Jr-1886-1978.md) (1886–1978)<br>[Anne Bell Shirk Burrage](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md) (1890–1983) |
+| **Parents** | [Albert Cameron Burrage Jr](https://theo-armour.github.io/genealogy/#Wiki/Albert-Cameron-Burrage-Jr-1886-1978/README-Albert-Cameron-Burrage-Jr-1886-1978.md) (1886–1978)<br>[Anne Bell Shirk Burrage](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1893-1983/README-Anne-Bell-Burrage-1893-1983.md) (1893–1983) |
 
 ## Family and early life
 
@@ -73,7 +73,7 @@ Points that family knowledge or family papers may settle. Each links to a confli
 * **Place and date of birth.** Boston or Hamilton, Massachusetts? 20 November 1921, as most trees say?
 * **Date and place of death.** 12 September 1983 in New Haven County, or 9 September at Hartford?
 * **Her mother's death.** This page says her mother died on 22 August 1983. Other sources give 28 August; see the Anne Bell Burrage biography.
-* **Her mother's birth year.** The infobox gives 1890 for her mother, following the profile page; the family trees give 1893.
+* **Her mother's birth year.** The infobox gives 1893, following the family trees; the old profile page gave 1890. Anne Bell Burrage's biography discusses this.
 * **Her sister.** Was she known as Anne Bell, Anna Bell or Nancy?
 * **The Hovey marriage.** Was it on 3 January 1961, and in which Middlebury?
 * **Paris.** When was she at Mme. Boissier's School? Was she on the ship that reached New York from Le Havre on 27 April 1939?
@@ -90,7 +90,7 @@ Points that family knowledge or family papers may settle. Each links to a confli
 7. Ancestry-derived family tree, record for Cynthia Sewall Burrage. Cites "Ancestry Family Tree" and an index entry for *The Ottawa Citizen*, 15 May 1941 (not seen). `GEDCOM-files/2025/2025-08-23-carley-armour-family-tree.ged`
 8. Ancestry- and FamilySearch-derived family tree, record for Cynthia Sewall Burrage. Cites the Connecticut Death Index, 1949–2012; Massachusetts Town and Vital Records; the 1930 United States census (Boston, Suffolk, page 7A, enumeration district 0163); and New York passenger lists. None of these records has been seen directly. `GEDCOM-files/2025/2025-08-28-matthew-family-tree.ged`
 9. Ancestry GEDCOM export, record for "Cynthia Burrage Armour". `GEDCOM-files/2025/2025-08-18-ancestry-armour-ferté/2025-08-18-armour-ferte.ged`
-10. "Anne Bell Burrage (1890–1983)". Profile page in this repository. [README-Anne-Bell-Burrage-1890-1983.md](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md)
+10. "Anne Bell Burrage (1893–1983)". Profile page in this repository. [README-Anne-Bell-Burrage-1893-1983.md](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1893-1983/README-Anne-Bell-Burrage-1893-1983.md)
 11. "Albert Cameron Burrage Jr (1886–1978)". Profile page in this repository. [README-Albert-Cameron-Burrage-Jr-1886-1978.md](https://theo-armour.github.io/genealogy/#Wiki/Albert-Cameron-Burrage-Jr-1886-1978/README-Albert-Cameron-Burrage-Jr-1886-1978.md)
 
 ## Further research

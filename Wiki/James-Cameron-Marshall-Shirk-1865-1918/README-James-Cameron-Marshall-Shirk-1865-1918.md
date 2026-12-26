@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=James-Cameron-Marshall-Shirk-1865-1918)
 
-**James C. Marshall Shirk** (23 June 1865 – 24 August 1918), known professionally as J. C. Marshall Shirk, was a Philadelphia architect. He trained in the office of Addison Hutton, studied at the École des Beaux-Arts in Paris, and practised on his own account in Philadelphia from 1893 until his death; he was elected to the American Institute of Architects in 1901.[1][2] His middle name is given as Cameron in some family records and as Carson in most other sources (see Open questions). He was the son of the naval officer [James Whitehill Shirk](https://theo-armour.github.io/genealogy/#Wiki/James-Whitehill-Shirk-1832-1873/README-James-Whitehill-Shirk-1832-1873.md), the father of [Anne Bell Burrage](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md), and Theo Armour's maternal great-grandfather.[1][8][12]
+**James C. Marshall Shirk** (23 June 1865 – 24 August 1918), known professionally as J. C. Marshall Shirk, was a Philadelphia architect. He trained in the office of Addison Hutton, studied at the École des Beaux-Arts in Paris, and practised on his own account in Philadelphia from 1893 until his death; he was elected to the American Institute of Architects in 1901.[1][2] His middle name is given as Cameron in some family records and as Carson in most other sources (see Open questions). He was the son of the naval officer [James Whitehill Shirk](https://theo-armour.github.io/genealogy/#Wiki/James-Whitehill-Shirk-1832-1873/README-James-Whitehill-Shirk-1832-1873.md), the father of [Anne Bell Burrage](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1893-1983/README-Anne-Bell-Burrage-1893-1983.md), and Theo Armour's maternal great-grandfather.[1][8][12]
 
 | **James Cameron Marshall Shirk** | |
 | :--- | :--- |
@@ -10,7 +10,7 @@
 | **Died** | 24 August 1918 (aged 53)<br>Scranton or Philadelphia, Pennsylvania (see Open questions) |
 | **Occupation** | Architect |
 | **Spouse** | [Ida Watkins](https://theo-armour.github.io/genealogy/#Wiki/Ida-Watkins-Shirk-1864-1951/README-Ida-Watkins-Shirk-1864-1951.md) of Little Rock, Arkansas (married 20 April 1892, according to one family tree) |
-| **Children** | [Anne Bell Shirk](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md), later Mrs Albert C. Burrage Jr |
+| **Children** | [Anne Bell Shirk](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1893-1983/README-Anne-Bell-Burrage-1893-1983.md), later Mrs Albert C. Burrage Jr |
 | **Parents** | [James Whitehill Shirk](https://theo-armour.github.io/genealogy/#Wiki/James-Whitehill-Shirk-1832-1873/README-James-Whitehill-Shirk-1832-1873.md) (1832–1873)<br>[Mary W. Marshall](https://theo-armour.github.io/genealogy/#Wiki/Mary-W-Marshall-Shirk-1833-1910/README-Mary-W-Marshall-Shirk-1833-1910.md) (1833–1910) |
 
 ## Genealogy
@@ -39,7 +39,7 @@ The Philadelphia Architects and Buildings database links two projects to him: th
 
 He married Ida Watkins of Little Rock, Arkansas. One family tree gives the marriage at Philadelphia on 20 April 1892, citing Pennsylvania church records and the Philadelphia marriage index, neither of which has been seen.[11] A history of Christ Church parish in Little Rock, published in 1900, lists Ida among the children of Chief Justice George C. Watkins and Sophia Fulton, and says: "Ida married Marshall Shirk; they have one daughter, Anne Bell Shirk."[7] One tree gives Ida's birth as 13 February 1864 at Little Rock and her death as 21 November 1951 at Ipswich, Massachusetts.[11]
 
-Their daughter, Anne Bell Shirk, was born in Philadelphia on 6 October in 1893 or 1890. In April 1915 she married Albert Cameron Burrage Jr of Boston; a Little Rock newspaper gave the bride's address as 1339 Pine Street, Philadelphia. She became a founder and the first president of The Herb Society of America.[8]
+Their daughter, Anne Bell Shirk, was born in Philadelphia on 6 October 1893. In April 1915 she married Albert Cameron Burrage Jr of Boston; a Little Rock newspaper gave the bride's address as 1339 Pine Street, Philadelphia. She became a founder and the first president of The Herb Society of America.[8]
 
 ## Death
 
@@ -65,7 +65,7 @@ His place of burial has not been found. The Erie Cemetery records that list his 
 * **The partnership with Hutton.** The Institute's journal says that Hutton "was later admitted" to the partnership of Hillman and Shirk; Tatman says that in 1892 the partners "formally returned to Hutton as principals in the firm".[1][2]
 * **Brother and sister.** David Marshall Shirk and Fannie Shirk are named only in a census index entry that has not been seen.[10]
 * **"Washington" in 1915.** One tree gives him a residence "about 1915" at "Washington", citing a Knoxville newspaper report of his daughter's wedding that has not been seen.[11]
-* **His daughter's year of birth** (1890 or 1893) and **his wife's parentage** (daughter or granddaughter of Chief Justice Watkins) are discussed in Anne Bell Burrage's biography.[8]
+* **His daughter's year of birth** (1893, though the old profile page gave 1890) and **his wife's parentage** (daughter or granddaughter of Chief Justice Watkins) are discussed in Anne Bell Burrage's biography.[8]
 * **The American Institute of Architects' own directory entry** could not be read for this biography; the profile page cites it.[12]
 
 ## Questions for Theo
@@ -88,7 +88,7 @@ Points that family knowledge or family papers may settle. Each links to a confli
 5. "Shirk, J. C. Marshall". Obituaries, *American Art Annual*, vol. 16 (1919), p. 223. <https://archive.org/details/americanartannua16amer>
 6. *History of Erie County, Pennsylvania*. Chicago: Warner, Beers & Co., 1884. Sketch of James C. Marshall, p. 925. <https://archive.org/details/historyoferiecou00bate>
 7. Cantrell, Ellen Harrell. *The Annals of Christ Church Parish of Little Rock, Arkansas, from 1839 to 1899*. Little Rock, 1900, pp. 57–59. Not read for this biography; quoted from the biography of Anne Bell Burrage (reference 8). <https://archive.org/details/annalsofchristch00cant>
-8. "Anne Bell Shirk Burrage". Biography in this repository, citing the *Daily Arkansas Gazette* of 28 March 1915. [README-Anne-Bell-Burrage-1890-1983.md](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md)
+8. "Anne Bell Shirk Burrage". Biography in this repository, citing the *Daily Arkansas Gazette* of 28 March 1915. [README-Anne-Bell-Burrage-1893-1983.md](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1893-1983/README-Anne-Bell-Burrage-1893-1983.md)
 9. "Erie Cemetery, Erie, Pennsylvania: Surnames Sh–Si". *Interment.net*. Records "acquired from the Erie Cemetery Association on December 2, 2016". <https://www.interment.net/data/us/pa/erie/erie-cemetery/records-sh-si.htm>
 10. Geni and MyHeritage GEDCOM exports. Geni: "James Cameron Marshall Shirk" (geni:6000000187323507829). MyHeritage: "James Carson Marshall Shirk" and "James Carson Marshall", quoting an 1880 census index entry and a passport application index. `GEDCOM-files/2025/2025-08-18-export-geni/export-BloodTree.ged`, `GEDCOM-files/2025/2025-08-30-export-geni/export-Ancestors.ged` and `GEDCOM-files/2025/2025-08-18-myheritage-armour.ged`
 11. Ancestry-derived family trees, records for James Carson Marshall Shirk, Ida Watkins and James Carson Marshall. They cite Pennsylvania and New Jersey church and town records, the Philadelphia marriage index, 1885–1951, and the Knoxville *Journal and Tribune* of 11 April 1915; none of these has been seen. `GEDCOM-files/2025/2025-08-28-matthew-family-tree.ged`, `GEDCOM-files/2025/2025-08-23-carley-armour-family-tree.ged` and `GEDCOM-files/2025/2025-08-18-ancestry-armour-ferté/2025-08-18-armour-ferte.ged`

@@ -10,7 +10,7 @@
 | **Died** | 8 February 1978<br>Ipswich, Massachusetts |
 | **Education** | Harvard College (1908) |
 | **Occupation** | Metallurgist; mining engineer; copper-mining executive |
-| **Spouse** | [Anne Bell Shirk](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md) (1890–1983), married April 1915 |
+| **Spouse** | [Anne Bell Shirk](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1893-1983/README-Anne-Bell-Burrage-1893-1983.md) (1893–1983), married April 1915 |
 | **Children** | [Albert Cameron Burrage III](https://theo-armour.github.io/genealogy/#Wiki/Albert-Cameron-Burrage-III-1919-1944/README-Albert-Cameron-Burrage-III-1919-1944.md) (1919–1944)<br>Anne Bell<br>[Cynthia Sewall](https://theo-armour.github.io/genealogy/#Wiki/Cynthia-Burrage-Hovey-1921-1983/README-Cynthia-Burrage-Hovey-1921-1983.md) (1921–1983) |
 | **Parents** | [Albert Cameron Burrage Sr](https://theo-armour.github.io/genealogy/#Wiki/Albert-Cameron-Burrage-Sr-1859-1931/README-Albert-Cameron-Burrage-Sr-1859-1931.md) (1859–1931)<br>[Alice Hathaway Haskell](https://theo-armour.github.io/genealogy/#Wiki/Alice-Hathaway-Haskell-Burrage-1861-1947/README-Alice-Hathaway-Haskell-Burrage-1861-1947.md) |
 | **Awards** | Large Gold Medal, Massachusetts Horticultural Society (1942) |
@@ -27,7 +27,7 @@ He graduated from Harvard in 1908 and became a metallurgist at Bayonne, New Jers
 
 ## Marriage and children
 
-He married **Anne Bell Shirk** (1890–1983), who was born in Philadelphia, in April 1915.[2][9] One family tree cites reports of the marriage in the *Boston Evening Transcript* of 7 April 1915 and the Knoxville *Journal and Tribune* of 11 April 1915.[7] They had three children:[1]
+He married **Anne Bell Shirk** (1893–1983), who was born in Philadelphia, in April 1915.[2][9] One family tree cites reports of the marriage in the *Boston Evening Transcript* of 7 April 1915 and the Knoxville *Journal and Tribune* of 11 April 1915.[7] They had three children:[1]
 
 * **Albert Cameron Burrage III** (1919–1944), known as Cameron, a captain in the 6th Armored Division, killed in Brittany in August 1944.[10]
 * **Anne Bell**, who by June 1941 was Mrs William B. Chace of Uxbridge.[1][11]
@@ -91,7 +91,7 @@ Points that family knowledge or family papers may settle. Each links to a confli
 6. "Cynthia Sewall Burrage Hovey". Biography in this repository. [README-Cynthia-Burrage-Hovey-1921-1983.md](https://theo-armour.github.io/genealogy/#Wiki/Cynthia-Burrage-Hovey-1921-1983/README-Cynthia-Burrage-Hovey-1921-1983.md)
 7. Ancestry- and FamilySearch-derived family tree, record for Albert C. Burrage Jr. Cites the 1900, 1920, 1930 and 1950 United States censuses; Massachusetts birth records; First and Second World War draft registrations; a 1923 passport application; *Boston Evening Transcript*, 7 April 1915; *The Journal and Tribune* (Knoxville), 11 April 1915; *The Boston Globe*, 6 June 1927 and 10 February 1978; and the Social Security Death Index. None of these has been seen directly. `GEDCOM-files/2025/2025-08-28-matthew-family-tree.ged`
 8. Geni GEDCOM exports, record for Albert Cameron Burrage Jr (geni:6000000002789973029), `GEDCOM-files/2025/2025-08-18-export-geni/export-BloodTree.ged` and `GEDCOM-files/2025/2025-08-30-export-geni/export-Ancestors.ged`; MyHeritage GEDCOM export quoting the Geni World Family Tree, `GEDCOM-files/2025/2025-08-18-myheritage-armour.ged`; Ancestry export, `GEDCOM-files/2025/2025-08-18-ancestry-armour-ferté/2025-08-18-armour-ferte.ged`; and an Ancestry-derived tree, `GEDCOM-files/2025/2025-08-23-carley-armour-family-tree.ged`
-9. "Anne Bell Burrage (1890–1983)". Profile page in this repository. [README-Anne-Bell-Burrage-1890-1983.md](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1890-1983/README-Anne-Bell-Burrage-1890-1983.md)
+9. "Anne Bell Burrage (1893–1983)". Profile page in this repository. [README-Anne-Bell-Burrage-1893-1983.md](https://theo-armour.github.io/genealogy/#Wiki/Anne-Bell-Burrage-1893-1983/README-Anne-Bell-Burrage-1893-1983.md)
 10. "Albert Cameron Burrage III". Biography in this repository. [README-Albert-Cameron-Burrage-III-1919-1944.md](https://theo-armour.github.io/genealogy/#Wiki/Albert-Cameron-Burrage-III-1919-1944/README-Albert-Cameron-Burrage-III-1919-1944.md)
 11. "Cynthia Burrage and N. Armour, Jr., Wed". *Boston Sunday Post*, 29 June 1941, datelined Ipswich, 28 June. Clipping: [The_Boston_Post_29_Jun_1941.jpg](https://theo-armour.github.io/genealogy/Wiki/Cynthia-Burrage-Hovey-1921-1983/images/The_Boston_Post_29_Jun_1941.jpg)
 12. "74 Essex Rd., Ipswich MA". *Historic Ipswich*. <https://historicipswich.net/74-essex-rd/>
