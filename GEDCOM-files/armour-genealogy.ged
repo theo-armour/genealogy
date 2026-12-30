@@ -1586,7 +1586,8 @@
 2 TYPE married
 1 SEX F
 1 BIRT
-2 DATE 1926
+2 DATE 4 FEB 1926
+2 NOTE From the parish register extract: born 4 February 1926 (22 January, Old Style). https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/README-1926-02-04-birth-of-olga.md
 1 FAMC @F25@
 1 FAMS @F29@
 1 DEAT Y
@@ -2303,7 +2304,7 @@
 1 REFN Gustav-Reinhold-Johann-von-Nieroth-1799-1881
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE /Gustav-Reinhold-Johann-von-Nieroth-1799-1881/README-Gustav-Reinhold-Johann-von-Nieroth-1799-1881.md
+2 PAGE https://koudacheff.github.io/#Wiki/Gustav-Reinhold-Johann-von-Nieroth-1799-1881/README-Gustav-Reinhold-Johann-von-Nieroth-1799-1881.md
 0 @I255@ INDI
 1 NAME Pauline Dorothea Elisabeth /von Stenger/
 2 GIVN Pauline Dorothea Elisabeth
@@ -2324,7 +2325,7 @@
 1 REFN Pauline-Dorothea-Elisabeth-von-Stenger-1816-1880
 2 TYPE Wiki
 1 SOUR @S1@
-2 PAGE /Pauline-Dorothea-Elisabeth-von-Stenger-1816-1880/README-Pauline-Dorothea-Elisabeth-von-Stenger-1816-1880.md
+2 PAGE https://koudacheff.github.io/#Wiki/Pauline-Dorothea-Elisabeth-von-Stenger-1816-1880/README-Pauline-Dorothea-Elisabeth-von-Stenger-1816-1880.md
 0 @F01@ FAM
 1 HUSB @I02@
 1 WIFE @I03@
